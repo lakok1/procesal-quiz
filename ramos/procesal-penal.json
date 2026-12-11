@@ -2,6 +2,3105 @@
  "formato": 1,
  "id": "procesal-penal",
  "nombre": "Derecho Procesal Penal",
+ "version": 5,
+ "actualizado": "2026-12-11",
+ "examen": "2026-12-17",
+ "color": "#14213d",
+ "acento": "#e9a23b",
+ "icono": "mazo",
+ "lecciones": [
+  {
+   "id": "l1",
+   "titulo": "El proceso penal y sus sistemas",
+   "sub": "Acusatorio, inquisitivo y Damaska",
+   "icono": "balanza",
+   "pasos": [
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "¡Hola! Soy Birrete y voy a acompañarte en este repaso. Partimos por lo básico: ¿para qué existe el proceso penal?",
+     "arte": "balanza"
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "El Estado no puede castigar a nadie sin un juicio previo. El proceso penal es el camino obligatorio entre la sospecha de un delito y una eventual pena. Por eso Maier dice que es un sismógrafo de la Constitución: muestra cómo trata el Estado a sus ciudadanos.",
+     "arte": "tribunal"
+    },
+    {
+     "t": "clave",
+     "titulo": "Dos modelos históricos",
+     "texto": "En el sistema inquisitivo, un mismo funcionario investiga, acusa y juzga, en secreto y por escrito. En el acusatorio, alguien distinto del juez acusa, y el juicio es oral, público y contradictorio."
+    },
+    {
+     "t": "dialogo",
+     "lineas": [
+      [
+       "juez",
+       "En el Chile de 1906 yo investigaba, acusaba y después dictaba sentencia."
+      ],
+      [
+       "defensa",
+       "¡Y el sumario era secreto! Mis clientes ni sabían de qué se defendían."
+      ],
+      [
+       "fiscal",
+       "Desde el año 2000 investigo yo, y el juez de garantía controla que respete los derechos."
+      ]
+     ]
+    },
+    {
+     "t": "pregunta",
+     "texto": "¿Qué rasgo es propio del sistema inquisitivo?",
+     "opciones": [
+      "Juicio oral y público",
+      "Un juez que investiga, acusa y juzga",
+      "Jurado popular",
+      "Defensa pública fuerte"
+     ],
+     "correcta": 1,
+     "explicacion": "Esa concentración de funciones es la marca del modelo inquisitivo."
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "Damaska propone otra mirada. En un Estado reactivo, el proceso es una contienda entre partes. En un Estado activista, es una herramienta para aplicar políticas públicas. Chile mezcla ambos: el fiscal persigue de oficio, pero existen salidas negociadas.",
+     "arte": "libro"
+    },
+    {
+     "t": "vf",
+     "texto": "Para Damaska, en el Estado reactivo el proceso es una contienda entre partes ante un juez neutral.",
+     "v": true,
+     "explicacion": "En el activista, en cambio, el proceso implementa políticas."
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "Dos autores más para tu repertorio. Nieva mira con escepticismo al jurado: duda de que jueces legos decidan mejor que los profesionales. Y Horvitz advierte sobre un proceso penal de prevención de peligros, que se usa para controlar a sospechosos más que para juzgar hechos.",
+     "arte": "libro"
+    },
+    {
+     "t": "pares",
+     "titulo": "Une cada autor con su idea",
+     "pares": [
+      [
+       "Maier",
+       "El proceso, sismógrafo de la Constitución"
+      ],
+      [
+       "Damaska",
+       "Estado reactivo y activista"
+      ],
+      [
+       "Nieva",
+       "Escepticismo frente al jurado"
+      ],
+      [
+       "Horvitz",
+       "Proceso penal de prevención de peligros"
+      ]
+     ]
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "¡Bien! Recuerda: el proceso penal chileno actual separa al que investiga, al que acusa y al que juzga. Esa idea va a aparecer en todo el curso.",
+     "arte": "mazo"
+    }
+   ]
+  },
+  {
+   "id": "l2",
+   "titulo": "Principios y garantías",
+   "sub": "Presunción de inocencia, defensa y silencio",
+   "icono": "escudo",
+   "pasos": [
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "Ahora vamos con las reglas del juego. Los principios dicen cómo persigue el Estado. Las garantías dicen qué no le puede hacer al imputado.",
+     "arte": "escudo"
+    },
+    {
+     "t": "clave",
+     "titulo": "Presunción de inocencia",
+     "texto": "Tiene dos caras. Como regla de juicio, obliga al Estado a probar y a absolver si hay duda razonable. Como regla de trato, exige tratar al imputado como inocente mientras dura el proceso."
+    },
+    {
+     "t": "dialogo",
+     "lineas": [
+      [
+       "imputado",
+       "¿Tengo que declarar si me citan?"
+      ],
+      [
+       "defensa",
+       "Tienes que ir donde el fiscal, pero no estás obligado a hablar. Puedes guardar silencio, y tu silencio no puede usarse en tu contra."
+      ],
+      [
+       "imputado",
+       "¿Y si quiero contar mi versión?"
+      ],
+      [
+       "defensa",
+       "Puedes, sin juramento, y yo voy a estar contigo."
+      ]
+     ]
+    },
+    {
+     "t": "vf",
+     "texto": "El imputado que decide declarar lo hace bajo juramento.",
+     "v": false,
+     "explicacion": "Declara sin juramento. Es parte del derecho a no autoincriminarse."
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "La defensa técnica es irrenunciable. Si el imputado no tiene abogado, el Estado le da uno. Carbonell y Vogt explican por qué: sin defensa pública no hay igualdad de armas frente a un fiscal con policías y recursos.",
+     "arte": "defensa"
+    },
+    {
+     "t": "clave",
+     "titulo": "La cautela de garantías",
+     "texto": "Si el juez de garantía ve que el imputado no está en condiciones de ejercer sus derechos, puede adoptar de oficio las medidas necesarias para protegerlos, e incluso suspender el procedimiento. Lo dice el artículo 10."
+    },
+    {
+     "t": "pregunta",
+     "texto": "¿Qué mecanismo permite al juez adoptar medidas si el imputado no puede ejercer sus derechos?",
+     "opciones": [
+      "El amparo del artículo 21",
+      "La cautela de garantías del artículo 10",
+      "La revisión",
+      "El recurso de hecho"
+     ],
+     "correcta": 1,
+     "explicacion": "Si las medidas no bastan, el juez puede incluso suspender el procedimiento."
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "Otras tres garantías que debes manejar. El juicio previo: no hay pena sin un juicio legalmente tramitado. El ne bis in idem: nadie puede ser juzgado ni sancionado dos veces por el mismo hecho. Y el juez natural: el tribunal debe estar establecido por la ley antes del hecho.",
+     "arte": "balanza"
+    },
+    {
+     "t": "pares",
+     "titulo": "Une cada garantía con su contenido",
+     "pares": [
+      [
+       "Juicio previo",
+       "No hay pena sin juicio"
+      ],
+      [
+       "Ne bis in idem",
+       "No ser juzgado dos veces por lo mismo"
+      ],
+      [
+       "Juez natural",
+       "Tribunal establecido antes por la ley"
+      ],
+      [
+       "No autoincriminación",
+       "Derecho a guardar silencio"
+      ]
+     ]
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "Perfecto. Las garantías no son adornos: cuando se violan, aparecen la exclusión de prueba, la nulidad y el amparo. Ya los veremos.",
+     "arte": "mazo"
+    }
+   ]
+  },
+  {
+   "id": "l3",
+   "titulo": "Los protagonistas del proceso",
+   "sub": "Fiscal, defensa, víctima y tribunales",
+   "icono": "personas",
+   "pasos": [
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "Conozcamos a los personajes. Cada uno tiene un rol muy definido.",
+     "arte": "personas"
+    },
+    {
+     "t": "dialogo",
+     "lineas": [
+      [
+       "fiscal",
+       "Soy del Ministerio Público. Dirijo la investigación en forma exclusiva y ejerzo la acción penal pública. Debo ser objetivo: investigo también lo que favorece al imputado."
+      ],
+      [
+       "policia",
+       "Yo auxilio al fiscal y cumplo sus órdenes. Solo actúo sin orden en casos como la flagrancia."
+      ],
+      [
+       "juez",
+       "Como juez de garantía, controlo la investigación y protejo los derechos."
+      ]
+     ]
+    },
+    {
+     "t": "clave",
+     "titulo": "Horvitz sobre el Ministerio Público",
+     "texto": "Chile eligió un Ministerio Público autónomo, fuera de los tres poderes. Su gran problema es el déficit de legitimidad democrática, y por eso lo central son sus controles: político, procesal, jerárquico y ciudadano."
+    },
+    {
+     "t": "dialogo",
+     "lineas": [
+      [
+       "victima",
+       "¿Y yo qué papel tengo?"
+      ],
+      [
+       "defensa",
+       "Puedes querellarte y transformarte en parte. Desde ahí puedes pedir diligencias, oponerte a salidas y hasta acusar."
+      ],
+      [
+       "fiscal",
+       "Ojo: hoy el Tribunal Constitucional dice que no puedes acusar si yo no he formalizado."
+      ]
+     ]
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "Riego, sin embargo, mira con preocupación esta expansión de los derechos de la víctima. Crea un sistema con múltiples oportunidades para desafiar al fiscal y tensiona el carácter público de la persecución penal, sin evidencia de que lo haga más eficaz.",
+     "arte": "victima"
+    },
+    {
+     "t": "pregunta",
+     "texto": "Según Riego, ¿cuál es el riesgo de expandir las facultades de la víctima?",
+     "opciones": [
+      "Que el fiscal pierda su sueldo",
+      "Que se tensione el carácter público de la persecución",
+      "Que desaparezca el jurado",
+      "Que no haya defensa pública"
+     ],
+     "correcta": 1,
+     "explicacion": "Advierte un sistema con múltiples oportunidades para desafiar al fiscal, sin evidencia de mayor eficacia."
+    },
+    {
+     "t": "clave",
+     "titulo": "¿Desde cuándo se es imputado?",
+     "texto": "Desde la primera actuación del procedimiento dirigida en contra de una persona, como una detención o una citación, aunque todavía no haya formalización. Lo dice el artículo 7."
+    },
+    {
+     "t": "vf",
+     "texto": "La calidad de imputado se adquiere recién con la formalización.",
+     "v": false,
+     "explicacion": "Se adquiere desde la primera actuación del procedimiento dirigida en contra de la persona (artículo 7)."
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "Y al final del camino está el tribunal de juicio oral en lo penal: tres jueces distintos del juez de garantía, que presencian la prueba y dictan la sentencia.",
+     "arte": "tribunal"
+    },
+    {
+     "t": "pares",
+     "titulo": "Une cada sujeto con su función",
+     "pares": [
+      [
+       "Fiscal",
+       "Investiga y acusa"
+      ],
+      [
+       "Juez de garantía",
+       "Controla la investigación"
+      ],
+      [
+       "Tribunal oral",
+       "Dicta la sentencia del juicio"
+      ],
+      [
+       "Querellante",
+       "Víctima que ejerce la acción penal"
+      ]
+     ]
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "¡Listo! Ya sabes quién es quién. Ahora veamos qué puede hacer la policía.",
+     "arte": "policia"
+    }
+   ]
+  },
+  {
+   "id": "l4",
+   "titulo": "Policía, detención y cautelares",
+   "sub": "Control de identidad, flagrancia y prisión preventiva",
+   "icono": "esposas",
+   "pasos": [
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "Esta unidad es muy preguntada. Partimos por el control de identidad.",
+     "arte": "policia"
+    },
+    {
+     "t": "dialogo",
+     "lineas": [
+      [
+       "policia",
+       "Joven, ¿me muestra su carnet? Lo vi nervioso."
+      ],
+      [
+       "defensa",
+       "Un momento: el artículo 85 exige un indicio objetivo de que cometió o va a cometer un delito. Estar nervioso no es un indicio."
+      ],
+      [
+       "policia",
+       "Entonces es un control preventivo..."
+      ],
+      [
+       "defensa",
+       "Ese no requiere indicio, pero no le permite revisar la mochila."
+      ]
+     ]
+    },
+    {
+     "t": "clave",
+     "titulo": "Flagrancia y plazos",
+     "texto": "Cualquiera puede detener en flagrancia. El detenido debe ser presentado al juez dentro de 24 horas. Desde la Ley 21.845, el «tiempo inmediato» de la flagrancia es de 24 horas si detiene la policía, 48 si la Autoridad Marítima y 12 si un particular."
+    },
+    {
+     "t": "clave",
+     "titulo": "¿Quién la pide?",
+     "texto": "La prisión preventiva nunca se decreta de oficio. Debe pedirla el Ministerio Público o el querellante, y solo después de formalizada la investigación."
+    },
+    {
+     "t": "vf",
+     "texto": "El juez de garantía puede decretar la prisión preventiva de oficio.",
+     "v": false,
+     "explicacion": "Solo a petición del Ministerio Público o del querellante, previa formalización."
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "La prisión preventiva exige tres cosas: antecedentes del delito, antecedentes de participación y una necesidad de cautela, como el peligro de fuga. Y siempre debe ser proporcional.",
+     "arte": "candado"
+    },
+    {
+     "t": "dialogo",
+     "lineas": [
+      [
+       "fiscal",
+       "Para Manzini no hay problema: la presunción de inocencia es una idea absurda."
+      ],
+      [
+       "defensa",
+       "Ferrajoli responde que la prisión preventiva debería desaparecer: castiga antes del juicio."
+      ],
+      [
+       "juez",
+       "Y Dei Vecchi muestra que el debate de fondo es moral: ¿es legítimo encerrar a un inocente por fines procesales?"
+      ]
+     ]
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "La Corte Suprema ha sido exigente con estas resoluciones. Pide una fundamentación reforzada de cada requisito, y que el juez explique por qué no bastan medidas cautelares menos intensas, como el arresto domiciliario.",
+     "arte": "mazo"
+    },
+    {
+     "t": "pregunta",
+     "texto": "¿Qué exige la Corte Suprema al decretar prisión preventiva?",
+     "opciones": [
+      "Nada especial",
+      "Fundamentación reforzada de cada requisito y explicar por qué no bastan medidas menores",
+      "Que lo pida la víctima",
+      "Que haya condena previa"
+     ],
+     "correcta": 1,
+     "explicacion": "Artículo 143 y jurisprudencia de amparo de 2025 y 2026."
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "Una crítica más: Horvitz ve el control de identidad del artículo 85 como la antigua detención por sospecha, renovada con otro nombre.",
+     "arte": "policia"
+    },
+    {
+     "t": "pares",
+     "titulo": "Une cada autor con su postura",
+     "pares": [
+      [
+       "Manzini",
+       "No hay presunción de inocencia"
+      ],
+      [
+       "Ferrajoli",
+       "Abolir la prisión preventiva"
+      ],
+      [
+       "Dei Vecchi",
+       "El debate de fondo es moral"
+      ],
+      [
+       "Horvitz",
+       "El control de identidad es detención por sospecha"
+      ]
+     ]
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "¡Muy bien! Con esto cerraste la materia del parcial. Ahora entramos a lo nuevo: la investigación.",
+     "arte": "esposas"
+    }
+   ]
+  },
+  {
+   "id": "l5",
+   "titulo": "La etapa de investigación",
+   "sub": "Inicio, diligencias y formalización",
+   "icono": "lupa",
+   "pasos": [
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "La investigación es la etapa donde el fiscal junta antecedentes para decidir si acusa. Es informal, y en parte secreta, porque lo que se reúne ahí todavía no es prueba.",
+     "arte": "lupa"
+    },
+    {
+     "t": "dialogo",
+     "lineas": [
+      [
+       "victima",
+       "Quiero que investiguen el robo de mi auto."
+      ],
+      [
+       "fiscal",
+       "Puedes hacer una denuncia ante mí, la policía o un tribunal. Así me informas, pero no entras al proceso."
+      ],
+      [
+       "victima",
+       "¿Y si quiero participar?"
+      ],
+      [
+       "fiscal",
+       "Entonces presentas una querella ante el juez de garantía y te conviertes en interviniente."
+      ]
+     ]
+    },
+    {
+     "t": "clave",
+     "titulo": "Medidas intrusivas",
+     "texto": "Si una diligencia afecta derechos, como entrar a una casa, intervenir un teléfono o tomar muestras del cuerpo, el fiscal necesita autorización judicial previa o el consentimiento del afectado (artículo 9)."
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "Ojo con la policía. Solo puede interrogar por su cuenta al imputado en presencia de su defensor. Si el imputado quiere declarar y el defensor no está, la declaración debe hacerse ante el fiscal.",
+     "arte": "policia"
+    },
+    {
+     "t": "pregunta",
+     "texto": "¿Cuándo puede la policía interrogar autónomamente al imputado?",
+     "opciones": [
+      "Siempre",
+      "Solo en presencia de su defensor",
+      "Nunca",
+      "Si el juez lo autoriza"
+     ],
+     "correcta": 1,
+     "explicacion": "Artículo 91. La Corte Suprema anuló una condena en 2009 porque los policías relataron una confesión obtenida sin defensor."
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "La formalización es la comunicación que hace el fiscal al imputado, frente al juez, de que lo está investigando por hechos determinados. Produce tres efectos: suspende la prescripción, empieza el plazo de dos años y el fiscal ya no puede archivar.",
+     "arte": "documento"
+    },
+    {
+     "t": "dialogo",
+     "lineas": [
+      [
+       "defensa",
+       "Mi cliente fue querellado hace años, pero nunca lo formalizaron. ¿Se suspendió la prescripción?"
+      ],
+      [
+       "juez",
+       "Según la Corte Suprema en 2026, no. Solo la formalización la suspende. La querella no."
+      ]
+     ]
+    },
+    {
+     "t": "clave",
+     "titulo": "Reformalizar",
+     "texto": "Con la reformalización, el fiscal puede modificar, complementar o precisar los hechos ya formalizados, según el artículo 229 bis. Si aparecen hechos completamente nuevos, tiene que formalizar de nuevo."
+    },
+    {
+     "t": "vf",
+     "texto": "La reformalización permite agregar hechos completamente distintos a los formalizados.",
+     "v": false,
+     "explicacion": "Solo permite modificar, complementar o precisar (artículo 229 bis). Para hechos nuevos hay que formalizar de nuevo."
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "Al cerrar la investigación, el fiscal tiene cuatro caminos. Acusar, y el caso va a juicio. Pedir sobreseimiento definitivo, que termina el caso con cosa juzgada. Pedir sobreseimiento temporal, que solo suspende el procedimiento. O no perseverar, que termina la investigación sin cosa juzgada.",
+     "arte": "documento"
+    },
+    {
+     "t": "pares",
+     "titulo": "Une cada salida del cierre con su efecto",
+     "pares": [
+      [
+       "Acusación",
+       "Se va a juicio"
+      ],
+      [
+       "Sobreseimiento definitivo",
+       "Cosa juzgada"
+      ],
+      [
+       "No perseverar",
+       "Termina sin cosa juzgada"
+      ],
+      [
+       "Sobreseimiento temporal",
+       "Suspende el procedimiento"
+      ]
+     ]
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "Excelente. La investigación tiene un límite: dos años desde la formalización. Luego el fiscal tiene diez días para decidir.",
+     "arte": "reloj"
+    }
+   ]
+  },
+  {
+   "id": "l6",
+   "titulo": "Salidas alternativas",
+   "sub": "Oportunidad, suspensión condicional y acuerdos",
+   "icono": "apreton",
+   "pasos": [
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "No todos los casos llegan a juicio. De hecho, la mayoría no llega. Veamos las salidas que ofrece el sistema.",
+     "arte": "apreton"
+    },
+    {
+     "t": "clave",
+     "titulo": "Legalidad y oportunidad",
+     "texto": "La regla es que el fiscal debe perseguir todos los delitos (artículo 166). Las facultades discrecionales son las excepciones: no iniciar, archivar provisionalmente, aplicar el principio de oportunidad y no perseverar."
+    },
+    {
+     "t": "dialogo",
+     "lineas": [
+      [
+       "imputado",
+       "Robé una billetera; nunca había tenido problemas."
+      ],
+      [
+       "fiscal",
+       "Te ofrezco una suspensión condicional: cumples condiciones por un tiempo y, si las cumples, el caso se cierra."
+      ],
+      [
+       "juez",
+       "Yo reviso que se cumplan los requisitos y que aceptes libremente."
+      ]
+     ]
+    },
+    {
+     "t": "dialogo",
+     "lineas": [
+      [
+       "victima",
+       "Me robaron, pero me interesa más que me paguen el daño."
+      ],
+      [
+       "imputado",
+       "Estoy dispuesto a reparar lo que hice."
+      ],
+      [
+       "juez",
+       "Entonces pueden celebrar un acuerdo reparatorio entre ustedes dos. Lo apruebo si los bienes afectados son patrimoniales y disponibles, y si ambos consienten libremente. Cumplido el acuerdo, dicto sobreseimiento definitivo."
+      ]
+     ]
+    },
+    {
+     "t": "clave",
+     "titulo": "Requisitos en una mirada",
+     "texto": "Principio de oportunidad: un delito que no compromete gravemente el interés público. Suspensión condicional: pena probable no superior a tres años. Acuerdo reparatorio: bienes jurídicos disponibles de carácter patrimonial. Archivo provisional: no hay antecedentes para seguir investigando."
+    },
+    {
+     "t": "pregunta",
+     "texto": "¿Entre quiénes es el acuerdo reparatorio?",
+     "opciones": [
+      "Fiscal e imputado",
+      "Imputado y víctima",
+      "Juez y fiscal",
+      "Defensa y policía"
+     ],
+     "correcta": 1,
+     "explicacion": "La suspensión condicional es entre fiscal e imputado; el acuerdo reparatorio, entre imputado y víctima."
+    },
+    {
+     "t": "vf",
+     "texto": "Cumplido el acuerdo reparatorio, se dicta sobreseimiento definitivo.",
+     "v": true,
+     "explicacion": "Se extingue la responsabilidad penal (artículo 242)."
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "Carnevali advierte algo importante: para que una salida sea restaurativa de verdad, el autor debe hacerse responsable y reparar en serio. Pagar no basta.",
+     "arte": "corazon"
+    },
+    {
+     "t": "pares",
+     "titulo": "Une cada salida con su requisito",
+     "pares": [
+      [
+       "Principio de oportunidad",
+       "Delito que no afecte gravemente el interés público"
+      ],
+      [
+       "Suspensión condicional",
+       "Pena probable no mayor a 3 años"
+      ],
+      [
+       "Acuerdo reparatorio",
+       "Bienes jurídicos patrimoniales disponibles"
+      ],
+      [
+       "Archivo provisional",
+       "No hay antecedentes para investigar"
+      ]
+     ]
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "¡Bien hecho! Las salidas alternativas descongestionan el sistema, pero siempre con control del juez.",
+     "arte": "mazo"
+    }
+   ]
+  },
+  {
+   "id": "l7",
+   "titulo": "La etapa intermedia",
+   "sub": "Acusación y audiencia de preparación",
+   "icono": "documento",
+   "pasos": [
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "La etapa intermedia es el puente entre la investigación y el juicio. Aquí se decide qué se juzga, contra quién y con qué prueba.",
+     "arte": "documento"
+    },
+    {
+     "t": "dialogo",
+     "lineas": [
+      [
+       "fiscal",
+       "Presento mi acusación con los hechos, el delito, la pena y mis pruebas."
+      ],
+      [
+       "victima",
+       "Yo puedo adherir a ella o presentar mi propia acusación."
+      ],
+      [
+       "defensa",
+       "Y yo preparo la defensa y pido que se excluya la prueba ilícita."
+      ]
+     ]
+    },
+    {
+     "t": "clave",
+     "titulo": "Las cuatro exclusiones del artículo 276",
+     "texto": "Prueba manifiestamente impertinente, prueba sobre hechos públicos y notorios, prueba sobreabundante con fines dilatorios y prueba ilícita."
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "Si el juez de garantía excluye prueba por ser ilícita, solo el Ministerio Público puede apelar de esa decisión, según el artículo 277. La defensa, en cambio, debe esperar al recurso de nulidad si la prueba ilícita llega a usarse en el juicio.",
+     "arte": "candado"
+    },
+    {
+     "t": "pregunta",
+     "texto": "Si el juez excluye prueba por ilícita, ¿quién puede apelar?",
+     "opciones": [
+      "Cualquiera",
+      "Solo la defensa",
+      "Solo el Ministerio Público",
+      "Nadie"
+     ],
+     "correcta": 2,
+     "explicacion": "Artículo 277. La defensa, en cambio, debe esperar al recurso de nulidad."
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "López, el profesor del curso, explica por qué la prueba ilícita se excluye antes del juicio: si los jueces la conocen, ya no pueden olvidarla.",
+     "arte": "juez"
+    },
+    {
+     "t": "clave",
+     "titulo": "Convenciones y auto de apertura",
+     "texto": "Las partes pueden acordar que ciertos hechos no se discutan en el juicio: son las convenciones probatorias, y el juez de garantía las aprueba. Al terminar la audiencia, el juez dicta el auto de apertura del juicio oral, que fija los hechos que se juzgarán y la prueba que se rendirá."
+    },
+    {
+     "t": "vf",
+     "texto": "Las convenciones probatorias son acuerdos sobre hechos que no se discutirán en el juicio.",
+     "v": true,
+     "explicacion": "Las aprueba el juez de garantía (artículo 275)."
+    },
+    {
+     "t": "pares",
+     "titulo": "Une cada concepto",
+     "pares": [
+      [
+       "Auto de apertura",
+       "Fija el juicio y la prueba"
+      ],
+      [
+       "Acusación particular",
+       "La presenta el querellante"
+      ],
+      [
+       "Convención probatoria",
+       "Hechos que no se discuten"
+      ],
+      [
+       "Exclusión",
+       "Prueba que no entra al juicio"
+      ]
+     ]
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "Perfecto. Con el auto de apertura, el caso pasa al tribunal de juicio oral.",
+     "arte": "tribunal"
+    }
+   ]
+  },
+  {
+   "id": "l8",
+   "titulo": "La prueba",
+   "sub": "Sana crítica y duda razonable",
+   "icono": "balanza",
+   "pasos": [
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "Llegamos a uno de los temas favoritos de la cátedra: la prueba.",
+     "arte": "balanza"
+    },
+    {
+     "t": "clave",
+     "titulo": "Investigar no es probar",
+     "texto": "Los actos de investigación producen antecedentes y justifican decisiones con probabilidad. Los actos de prueba se producen en el juicio y fundan la sentencia con certeza."
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "En Chile el juez valora la prueba con libertad, pero sin contradecir la lógica, las máximas de la experiencia ni los conocimientos científicos. Eso es la sana crítica, del artículo 297.",
+     "arte": "libro"
+    },
+    {
+     "t": "dialogo",
+     "lineas": [
+      [
+       "juez",
+       "Creo a la testigo porque las personas mayores siempre dicen la verdad."
+      ],
+      [
+       "defensa",
+       "Eso es una máxima de experiencia que es puro prejuicio. Taruffo advierte justamente sobre esas generalizaciones."
+      ]
+     ]
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "Para la concepción racionalista, el estándar de prueba no mide cuán convencido está el juez. Es una decisión sobre cómo distribuir el riesgo de error: como condenar a un inocente es peor que absolver a un culpable, la exigencia para condenar es alta.",
+     "arte": "balanza"
+    },
+    {
+     "t": "pregunta",
+     "texto": "Para la concepción racionalista, el estándar de prueba sirve para...",
+     "opciones": [
+      "Medir la convicción del juez",
+      "Distribuir el riesgo de error",
+      "Acelerar el juicio",
+      "Proteger a la víctima"
+     ],
+     "correcta": 1,
+     "explicacion": "Condenar a un inocente es peor que absolver a un culpable, y el estándar refleja esa decisión."
+    },
+    {
+     "t": "dialogo",
+     "lineas": [
+      [
+       "fiscal",
+       "¿Cuándo hay duda razonable?"
+      ],
+      [
+       "juez",
+       "Para Ferrer y Accatino, cuando la prueba no logra descartar una explicación plausible compatible con la inocencia."
+      ]
+     ]
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "Ferrer rechaza la inferencia a la mejor explicación como estándar penal, porque la mejor explicación disponible puede ser igual de mala. Etcheberry, por su parte, propuso exigir unanimidad para condenar: si un juez duda fundadamente, ya hay duda razonable.",
+     "arte": "libro"
+    },
+    {
+     "t": "vf",
+     "texto": "Ferrer acepta la inferencia a la mejor explicación como estándar penal.",
+     "v": false,
+     "explicacion": "La rechaza: la mejor explicación disponible puede ser mala."
+    },
+    {
+     "t": "pares",
+     "titulo": "Une cada autor con su idea",
+     "pares": [
+      [
+       "Ferrer",
+       "Rechaza la mejor explicación como estándar"
+      ],
+      [
+       "Etcheberry",
+       "Unanimidad para condenar"
+      ],
+      [
+       "Taruffo",
+       "Máximas de experiencia como prejuicios"
+      ],
+      [
+       "Sana crítica",
+       "Lógica, experiencia y ciencia"
+      ]
+     ]
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "¡Muy bien! Recuerda: no basta que el juez esté convencido; su convicción tiene que estar justificada.",
+     "arte": "mazo"
+    }
+   ]
+  },
+  {
+   "id": "l9",
+   "titulo": "La prueba ilícita",
+   "sub": "La lectura de López, paso a paso",
+   "icono": "candado",
+   "pasos": [
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "Este tema es clave: el autor de la lectura es tu profesor. Pon atención.",
+     "arte": "candado"
+    },
+    {
+     "t": "clave",
+     "titulo": "Concepto de López",
+     "texto": "Prueba ilícita es la obtenida con inobservancia de garantías fundamentales durante la investigación. Si solo se infringe una norma legal sin afectar garantías, es prueba irregular."
+    },
+    {
+     "t": "dialogo",
+     "lineas": [
+      [
+       "fiscal",
+       "¡Pero el arma existe! ¿Por qué no puedo usarla?"
+      ],
+      [
+       "defensa",
+       "Porque entraron a la casa sin orden ni consentimiento. El Estado no puede condenar usando su propia ilegalidad."
+      ],
+      [
+       "juez",
+       "Así lo resolvió la Corte Suprema en 2007: la orden de detención no autorizaba a registrar la casa."
+      ]
+     ]
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "López da tres fundamentos. Confiabilidad, que considera superado. Integridad judicial: los tribunales no pueden ser cómplices. Y prevención: quitarle a la policía el incentivo para infringir garantías.",
+     "arte": "escudo"
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "La regla de exclusión viene de Estados Unidos. En Weeks, de 1914, se excluyó la prueba ilícita en los tribunales federales, y Mapp, de 1961, extendió la regla a los estados. En Silverthorne Lumber, de 1920, nació la doctrina del fruto del árbol envenenado: tampoco vale la prueba derivada de la ilícita. El nombre se lo dio después el caso Nardone.",
+     "arte": "libro"
+    },
+    {
+     "t": "pregunta",
+     "texto": "¿En qué caso nace la doctrina del fruto del árbol envenenado?",
+     "opciones": [
+      "Mapp",
+      "Silverthorne Lumber",
+      "Leon",
+      "Miranda"
+     ],
+     "correcta": 1,
+     "explicacion": "Silverthorne Lumber, de 1920. El nombre \"fruto del árbol envenenado\" se acuñó después, en el caso Nardone."
+    },
+    {
+     "t": "clave",
+     "titulo": "Las excepciones",
+     "texto": "Fuente independiente: la prueba también se obtuvo por una vía lícita. Descubrimiento inevitable, del caso Nix contra Williams de 1984: igual se habría encontrado. Vínculo atenuado, del caso Wong Sun de 1963: la conexión con la ilegalidad es muy débil. Buena fe, del caso Leon de 1984: la policía confió razonablemente en una orden judicial que resultó inválida."
+    },
+    {
+     "t": "vf",
+     "texto": "En la doctrina del descubrimiento inevitable, la prueba derivada se admite si igual se habría encontrado.",
+     "v": true,
+     "explicacion": "Nix contra Williams, de 1984."
+    },
+    {
+     "t": "pares",
+     "titulo": "Une cada caso con su doctrina",
+     "pares": [
+      [
+       "Weeks 1914",
+       "Exclusión en tribunales federales"
+      ],
+      [
+       "Mapp 1961",
+       "Exclusión en los estados"
+      ],
+      [
+       "Leon 1984",
+       "Excepción de buena fe"
+      ],
+      [
+       "Wong Sun 1963",
+       "Vínculo atenuado"
+      ]
+     ]
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "Excelente. Si te preguntan por prueba ilícita, cita a López: la exclusión antes del juicio es la única con efecto real.",
+     "arte": "mazo"
+    }
+   ]
+  },
+  {
+   "id": "l10",
+   "titulo": "El juicio oral",
+   "sub": "Principios, interrogatorios y sentencia",
+   "icono": "tribunal",
+   "pasos": [
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "Bienvenido al juicio oral: la etapa más importante, aunque resuelve menos del uno por ciento de los casos.",
+     "arte": "tribunal"
+    },
+    {
+     "t": "clave",
+     "titulo": "Seis principios",
+     "texto": "Imparcialidad, publicidad, oralidad, inmediación, continuidad y contradicción. Cada uno tiene su motivo de nulidad si se infringe."
+    },
+    {
+     "t": "dialogo",
+     "lineas": [
+      [
+       "fiscal",
+       "Testigo, ¿es cierto que vio al acusado con el cuchillo?"
+      ],
+      [
+       "defensa",
+       "¡Objeción! Es una pregunta sugestiva en el interrogatorio de su propio testigo."
+      ],
+      [
+       "juez",
+       "Ha lugar. Reformule la pregunta."
+      ]
+     ]
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "En el interrogatorio de tu propio testigo no se permiten preguntas sugestivas. La excepción es el testigo hostil: si tu propio testigo se vuelve en tu contra, hoy puedes sugerirle, según el artículo 330 bis.",
+     "arte": "juez"
+    },
+    {
+     "t": "vf",
+     "texto": "Las sugestivas se permiten con el testigo propio cuando es hostil.",
+     "v": true,
+     "explicacion": "Artículo 330 bis, agregado por la Ley 21.694."
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "Las declaraciones ante la policía no se pueden leer en el juicio, ni siquiera para ayudar la memoria del testigo. Solo las prestadas ante el fiscal o el juez.",
+     "arte": "documento"
+    },
+    {
+     "t": "clave",
+     "titulo": "Congruencia",
+     "texto": "La sentencia no puede condenar por hechos distintos de los de la acusación. Y si el tribunal cree que los hechos admiten una calificación jurídica que nadie discutió, debe advertirlo a las partes y reabrir el debate, según el artículo 341."
+    },
+    {
+     "t": "pregunta",
+     "texto": "Si el tribunal quiere condenar por una calificación jurídica no debatida, debe...",
+     "opciones": [
+      "Hacerlo igual",
+      "Reabrir el debate",
+      "Absolver",
+      "Llamar al fiscal regional"
+     ],
+     "correcta": 1,
+     "explicacion": "Artículo 341: congruencia y contradicción."
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "Cada principio en una frase. Inmediación: los mismos jueces presencian todo el juicio. Publicidad: la audiencia es abierta al público. Oralidad: la prueba se rinde de viva voz y no se leen registros policiales. Contradicción: cada parte puede contrainterrogar y controvertir la prueba de la otra.",
+     "arte": "tribunal"
+    },
+    {
+     "t": "pares",
+     "titulo": "Une cada principio con su regla",
+     "pares": [
+      [
+       "Inmediación",
+       "Jueces presentes todo el juicio"
+      ],
+      [
+       "Publicidad",
+       "Audiencia abierta al público"
+      ],
+      [
+       "Oralidad",
+       "No se leen registros policiales"
+      ],
+      [
+       "Contradicción",
+       "Derecho a contrainterrogar"
+      ]
+     ]
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "¡Gran trabajo! El veredicto se da al final de la audiencia y la sentencia se redacta en diez días.",
+     "arte": "mazo"
+    }
+   ]
+  },
+  {
+   "id": "l11",
+   "titulo": "Procedimientos especiales",
+   "sub": "Simplificado, abreviado y las lecturas",
+   "icono": "reloj",
+   "pasos": [
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "La mayoría de las condenas no salen de un juicio oral, sino de procedimientos rápidos. El criterio es la pena que pide el fiscal.",
+     "arte": "reloj"
+    },
+    {
+     "t": "dialogo",
+     "lineas": [
+      [
+       "fiscal",
+       "Si aceptas los hechos, pido seis años y vamos a abreviado."
+      ],
+      [
+       "imputado",
+       "¿Y si voy a juicio?"
+      ],
+      [
+       "fiscal",
+       "Ahí pediré doce."
+      ],
+      [
+       "defensa",
+       "Esa diferencia de penas es justo lo que critica Langbein."
+      ]
+     ]
+    },
+    {
+     "t": "clave",
+     "titulo": "Langbein: tortura y plea bargaining",
+     "texto": "Compara la negociación de penas con la tortura medieval: en ambos el sistema deja de probar y presiona para obtener la confesión. Lo que cambia es el medio, no la estructura."
+    },
+    {
+     "t": "clave",
+     "titulo": "Límites del abreviado",
+     "texto": "En el abreviado el imputado acepta los hechos, pero el juez no puede imponer una pena superior a la que pidió el fiscal. Y la condena no puede fundarse solo en esa aceptación: los antecedentes de la investigación deben bastar."
+    },
+    {
+     "t": "pregunta",
+     "texto": "En el abreviado, ¿puede el juez imponer una pena mayor a la pedida?",
+     "opciones": [
+      "Sí",
+      "No",
+      "Solo con querellante",
+      "Solo si hay agravantes"
+     ],
+     "correcta": 1,
+     "explicacion": "Artículo 412. Además, la condena no puede fundarse solo en la aceptación de los hechos."
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "Duce estudió condenas erróneas en Chile: muchas venían de abreviados y simplificados, con casos de suplantación de identidad y defensas débiles.",
+     "arte": "lupa"
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "Completemos el mapa. El monitorio es para faltas castigadas solo con multa. El simplificado, para penas bajas: si el imputado admite responsabilidad, el juez dicta sentencia de inmediato, y la pena tampoco puede superar la pedida. El abreviado sirve hasta diez años si el imputado acepta los hechos. Y la acción privada es para delitos como las injurias y calumnias, donde solo la víctima puede acusar.",
+     "arte": "reloj"
+    },
+    {
+     "t": "vf",
+     "texto": "En el simplificado, si el imputado admite responsabilidad, la pena no puede superar la pedida.",
+     "v": true,
+     "explicacion": "Artículo 395."
+    },
+    {
+     "t": "pares",
+     "titulo": "Une cada procedimiento con su ámbito",
+     "pares": [
+      [
+       "Monitorio",
+       "Faltas con multa"
+      ],
+      [
+       "Simplificado",
+       "Penas bajas"
+      ],
+      [
+       "Abreviado",
+       "Hasta 10 años con acuerdo"
+      ],
+      [
+       "Acción privada",
+       "Injurias y calumnias"
+      ]
+     ]
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "¡Bien! Recuerda la crítica: eficiencia sí, pero no a costa de condenar inocentes.",
+     "arte": "balanza"
+    }
+   ]
+  },
+  {
+   "id": "l12",
+   "titulo": "Recursos y amparo",
+   "sub": "Nulidad, revisión y control de la libertad",
+   "icono": "flecha",
+   "pasos": [
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "Última lección. ¿Qué pasa si la sentencia tiene un error grave?",
+     "arte": "flecha"
+    },
+    {
+     "t": "clave",
+     "titulo": "No hay apelación contra el juicio oral",
+     "texto": "Como los jueces vieron la prueba en directo, la Corte no la vuelve a valorar. En su lugar existe el recurso de nulidad, con causales específicas."
+    },
+    {
+     "t": "dialogo",
+     "lineas": [
+      [
+       "defensa",
+       "El tribunal no me dejó contrainterrogar. ¿Qué hago?"
+      ],
+      [
+       "juez",
+       "Recurso de nulidad dentro de 15 días, por infracción de garantías del artículo 373 letra a. Conoce la Corte Suprema."
+      ]
+     ]
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "Además de las causales del artículo 373, el artículo 374 contiene motivos absolutos de nulidad. Uno de los más usados es la letra e: la sentencia omitió la valoración de la prueba que exigen los artículos 297 y 342. Es la causal que protege la fundamentación.",
+     "arte": "documento"
+    },
+    {
+     "t": "pregunta",
+     "texto": "¿Qué motivo absoluto protege la fundamentación de la sentencia?",
+     "opciones": [
+      "374 a",
+      "374 c",
+      "374 e",
+      "374 g"
+     ],
+     "correcta": 2,
+     "explicacion": "Omisión de la valoración exigida por los artículos 297 y 342."
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "Escobar critica el artículo 387: si el primer juicio fue condenatorio y el segundo también, el condenado se queda sin recurso. El Tribunal Constitucional lo ha declarado inaplicable.",
+     "arte": "libro"
+    },
+    {
+     "t": "dialogo",
+     "lineas": [
+      [
+       "imputado",
+       "Me tienen en prisión preventiva con una resolución de dos líneas."
+      ],
+      [
+       "defensa",
+       "Además de apelar, podemos ir de amparo: la Corte Suprema exige una fundamentación reforzada."
+      ]
+     ]
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "Ojo con la diferencia. La apelación permite revisar el mérito de la decisión, es decir, si el juez acertó. El amparo, en cambio, controla que exista una fundamentación suficiente.",
+     "arte": "escudo"
+    },
+    {
+     "t": "vf",
+     "texto": "El amparo controla el mérito de la decisión, igual que la apelación.",
+     "v": false,
+     "explicacion": "El amparo controla la existencia de fundamentación; la apelación, el mérito."
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "Dos vías más. La revisión permite anular una condena firme cuando aparece que se condenó a un inocente. Y el recurso de hecho procede cuando el juez deniega una apelación que debía conceder, o la concede cuando no correspondía.",
+     "arte": "flecha"
+    },
+    {
+     "t": "pares",
+     "titulo": "Une cada vía con su uso",
+     "pares": [
+      [
+       "Nulidad",
+       "Atacar la sentencia del juicio oral"
+      ],
+      [
+       "Revisión",
+       "Condena firme de un inocente"
+      ],
+      [
+       "Recurso de hecho",
+       "Apelación mal denegada"
+      ],
+      [
+       "Amparo",
+       "Libertad afectada sin fundamento"
+      ]
+     ]
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "¡Felicitaciones! Terminaste todas las lecciones. Ahora ve a Evaluaciones y pon a prueba lo aprendido. ¡Éxito en el examen!",
+     "arte": "estrella"
+    }
+   ]
+  }
+ ],
+ "evaluaciones": [
+  {
+   "id": 1,
+   "titulo": "Investigación",
+   "sub": "Formalización, cierre y declaraciones",
+   "tipo": "unidad",
+   "preguntas": [
+    [
+     "¿Cuál es el plazo legal máximo para cerrar la investigación?",
+     [
+      "Dos años desde la formalización",
+      "Dos años desde la denuncia",
+      "Un año desde la formalización",
+      "Seis meses desde la primera actuación"
+     ],
+     0,
+     "Art. 247. Se suspende durante la suspensión condicional, el sobreseimiento temporal o desde que hay acuerdo reparatorio."
+    ],
+    [
+     "¿Por cuánto tiempo puede el fiscal decretar el secreto de actuaciones respecto de los intervinientes?",
+     [
+      "Hasta 10 días, sin prórroga",
+      "Hasta 40 días, ampliables por igual plazo una sola vez",
+      "Hasta 6 meses renovables",
+      "Mientras dure la investigación"
+     ],
+     1,
+     "Art. 182 inc. 3°. Nunca puede ser secreta la declaración del imputado ni las actuaciones en que intervino o tuvo derecho a intervenir."
+    ],
+    [
+     "¿Cuál NO es un efecto de la formalización (art. 233)?",
+     [
+      "Suspende la prescripción",
+      "Inicia el plazo de dos años del art. 247",
+      "El fiscal pierde la facultad de archivar provisionalmente",
+      "Produce cosa juzgada"
+     ],
+     3,
+     "La formalización es una comunicación del fiscal, no una decisión de fondo. Sus efectos son los otros tres."
+    ],
+    [
+     "Según la Corte Suprema hoy (Rol 48.438-2026), ¿qué suspende la prescripción?",
+     [
+      "La querella nominativa",
+      "Solo la formalización (o el requerimiento)",
+      "La denuncia",
+      "La solicitud de audiencia de formalización"
+     ],
+     1,
+     "Asimilar la querella sería analogía prohibida (art. 5° CPP). En 2017 la Corte había dicho lo contrario."
+    ],
+    [
+     "¿Cuándo puede la policía interrogar autónomamente al imputado?",
+     [
+      "Siempre que le lea sus derechos",
+      "Solo en presencia de su defensor",
+      "Nunca",
+      "Solo con autorización del juez"
+     ],
+     1,
+     "Art. 91. Sin defensor, debe declarar ante el fiscal o, si no es posible, la policía consigna sus dichos con autorización del fiscal."
+    ],
+    [
+     "Para apoyo de memoria (art. 332), ¿qué declaraciones anteriores NO pueden leerse?",
+     [
+      "Ante el fiscal",
+      "Ante el juez de garantía",
+      "Ante la policía",
+      "Ante el abogado asistente del fiscal"
+     ],
+     2,
+     "El art. 332 omite las declaraciones policiales, en línea con el art. 334."
+    ],
+    [
+     "¿Qué recurso procede contra la resolución que ADMITE una querella?",
+     [
+      "Apelación devolutiva",
+      "Apelación en ambos efectos",
+      "Ninguno: es inapelable",
+      "Nulidad"
+     ],
+     2,
+     "Art. 115. La que la declara inadmisible sí es apelable, en el solo efecto devolutivo."
+    ],
+    [
+     "¿Qué efecto NO produce la decisión de no perseverar?",
+     [
+      "Deja sin efecto la formalización",
+      "Obliga a revocar las cautelares",
+      "La prescripción sigue corriendo",
+      "Produce cosa juzgada"
+     ],
+     3,
+     "Es una decisión administrativa del fiscal. El querellante puede pedir forzar la acusación (art. 258)."
+    ],
+    [
+     "La reformalización (art. 229 bis) permite...",
+     [
+      "Agregar hechos nuevos y distintos",
+      "Modificar, complementar o precisar, respetando los elementos centrales",
+      "Reiniciar el plazo del art. 247",
+      "Cambiar al imputado"
+     ],
+     1,
+     "CS Rol 46.747-2026: agregar un hecho distinto excede el art. 229 bis y se corrige por amparo."
+    ],
+    [
+     "Cerrada la investigación, ¿qué plazo tiene el fiscal para acusar, pedir sobreseimiento o no perseverar?",
+     [
+      "3 días",
+      "5 días",
+      "10 días",
+      "15 días"
+     ],
+     2,
+     "Art. 248. También son 10 días para pedir la reapertura (art. 257)."
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "titulo": "Salidas alternativas",
+   "sub": "Oportunidad, archivo, SCP y acuerdos",
+   "tipo": "unidad",
+   "preguntas": [
+    [
+     "¿Qué principio consagra el art. 166 inc. 2°?",
+     [
+      "Oportunidad",
+      "Legalidad procesal",
+      "Objetividad",
+      "Congruencia"
+     ],
+     1,
+     "Conocido un hecho con caracteres de delito, el fiscal debe perseguirlo, salvo los casos legales."
+    ],
+    [
+     "¿Cuál es el requisito de pena para aplicar el principio de oportunidad (art. 170)?",
+     [
+      "Pena mínima que no exceda de presidio menor en su grado mínimo",
+      "Pena probable de hasta 3 años",
+      "Pena máxima de 5 años",
+      "Solo faltas"
+     ],
+     0,
+     "Además: que no comprometa gravemente el interés público y que no sea delito de funcionario en el ejercicio de sus funciones."
+    ],
+    [
+     "¿Qué diferencia al principio de oportunidad del archivo provisional?",
+     [
+      "El archivo requiere aprobación judicial",
+      "La oportunidad extingue la acción penal; el archivo no",
+      "El archivo procede solo en faltas",
+      "No hay diferencia"
+     ],
+     1,
+     "El archivo puede dejarse sin efecto si aparecen antecedentes; la oportunidad, firme, extingue la acción."
+    ],
+    [
+     "La suspensión condicional del procedimiento es un acuerdo entre...",
+     [
+      "Imputado y víctima",
+      "Fiscal e imputado",
+      "Fiscal y víctima",
+      "Juez e imputado"
+     ],
+     1,
+     "El acuerdo reparatorio, en cambio, es entre imputado y víctima."
+    ],
+    [
+     "¿Qué pena probable permite, como regla, la suspensión condicional?",
+     [
+      "Hasta 541 días",
+      "No superior a 3 años",
+      "No superior a 5 años",
+      "Cualquiera"
+     ],
+     1,
+     "Art. 237, y que el imputado no haya sido condenado previamente por crimen o simple delito ni tenga otra SCP vigente."
+    ],
+    [
+     "¿Qué tipo de control hace el juez al aprobar una suspensión condicional?",
+     [
+      "De mérito y conveniencia",
+      "De legalidad y voluntariedad",
+      "Ninguno",
+      "Solo de la pena"
+     ],
+     1,
+     "La Corte Suprema (Rol 41.311-2025) ha dicho que no revisa la conveniencia, sino los requisitos legales."
+    ],
+    [
+     "¿Respecto de qué hechos proceden los acuerdos reparatorios?",
+     [
+      "Cualquier delito",
+      "Bienes jurídicos disponibles de carácter patrimonial, lesiones menos graves y cuasidelitos",
+      "Solo faltas",
+      "Solo delitos sexuales"
+     ],
+     1,
+     "Art. 241. El juez puede rechazarlo si hay un interés público prevalente en la persecución."
+    ],
+    [
+     "¿Qué ocurre si se cumple el acuerdo reparatorio?",
+     [
+      "Se dicta condena",
+      "Sobreseimiento definitivo",
+      "Archivo provisional",
+      "Sobreseimiento temporal"
+     ],
+     1,
+     "Cumplido o garantizado, se extingue la responsabilidad penal y se sobresee definitivamente (art. 242)."
+    ],
+    [
+     "Para Carnevali, una respuesta restaurativa legítima exige...",
+     [
+      "Solo pago a la víctima",
+      "Responsabilización del autor y reparación genuina",
+      "Pena de cárcel",
+      "Acuerdo del fiscal"
+     ],
+     1,
+     "Lectura 6. Un acuerdo solo pecuniario, sin reconocimiento ni compromiso, no basta."
+    ],
+    [
+     "La facultad de no iniciar la investigación (art. 168) procede cuando...",
+     [
+      "Los hechos no son constitutivos de delito o la responsabilidad está extinguida",
+      "No hay pistas",
+      "El delito es leve",
+      "La víctima lo pide"
+     ],
+     0,
+     "Se ejerce antes de la intervención del juez y queda sujeta a control judicial y de la víctima."
+    ]
+   ]
+  },
+  {
+   "id": 3,
+   "titulo": "Etapa intermedia",
+   "sub": "Acusación, APJO y exclusión",
+   "tipo": "unidad",
+   "preguntas": [
+    [
+     "¿Cuántas causales de exclusión de prueba contempla el art. 276?",
+     [
+      "Dos",
+      "Tres",
+      "Cuatro",
+      "Seis"
+     ],
+     2,
+     "Impertinencia manifiesta, hechos públicos y notorios, efectos dilatorios e ilicitud."
+    ],
+    [
+     "¿Quién puede apelar del auto de apertura del juicio oral?",
+     [
+      "Cualquier interviniente",
+      "Solo la defensa",
+      "Solo el Ministerio Público, por exclusión de prueba ilícita",
+      "Nadie"
+     ],
+     2,
+     "Art. 277, en ambos efectos. La defensa debe esperar el recurso de nulidad (art. 373 a)."
+    ],
+    [
+     "¿Qué son las convenciones probatorias?",
+     [
+      "Acuerdos para dar por acreditados ciertos hechos",
+      "Acuerdos sobre la pena",
+      "Acuerdos para excluir prueba",
+      "Pactos con el juez"
+     ],
+     0,
+     "Art. 275: acuerdos entre intervinientes, aprobados por el juez, sobre hechos que no se discutirán en el juicio."
+    ],
+    [
+     "¿Puede el juez de garantía excluir prueba ilícita de oficio?",
+     [
+      "No, solo a petición de parte",
+      "Sí, el art. 276 dice que 'excluirá'",
+      "Solo si la víctima consiente",
+      "Solo en el juicio"
+     ],
+     1,
+     "La exclusión es imperativa."
+    ],
+    [
+     "¿Controla el juez de garantía el mérito de la acusación?",
+     [
+      "Sí, puede rechazarla por falta de fundamento",
+      "No: controla forma y prueba, no el mérito",
+      "Solo en delitos graves",
+      "Solo si lo pide la defensa"
+     ],
+     1,
+     "El CPP opta por un modelo acusatorio formal. El filtro de mérito es el 'fundamento serio' del fiscal."
+    ],
+    [
+     "¿La declaración de ilegalidad de la detención produce cosa juzgada sobre la exclusión de prueba?",
+     [
+      "Sí",
+      "No",
+      "Solo si la apela el fiscal",
+      "Depende del delito"
+     ],
+     1,
+     "Art. 132 inc. final: la exclusión se discute de nuevo en la audiencia de preparación."
+    ],
+    [
+     "Según López, ¿por qué debe excluirse la prueba ilícita antes del juicio?",
+     [
+      "Por economía procesal",
+      "Porque el juez que la conoce no puede suprimirla mentalmente",
+      "Porque lo exige la CADH",
+      "Porque el fiscal lo pide"
+     ],
+     1,
+     "Damaska: la mente humana no procesa información de manera compartimentalizada."
+    ],
+    [
+     "Hasta cuándo puede la víctima deducir acusación particular o adherir a la del fiscal?",
+     [
+      "Hasta 15 días antes de la audiencia de preparación",
+      "Hasta el juicio oral",
+      "Dentro de 3 días",
+      "Hasta la sentencia"
+     ],
+     0,
+     "Art. 261. Lo mismo vale para la demanda civil."
+    ],
+    [
+     "¿Qué es el auto de apertura del juicio oral?",
+     [
+      "La resolución que fija tribunal, acusación, prueba admitida y demás contenidos del juicio",
+      "La primera resolución del juicio",
+      "La acusación del fiscal",
+      "La sentencia"
+     ],
+     0,
+     "Art. 277. Es el único antecedente que recibe el tribunal de juicio oral (art. 281)."
+    ],
+    [
+     "Si hay vicios formales en la acusación, el juez...",
+     [
+      "Sobresee de inmediato",
+      "Ordena subsanarlos; si no se subsanan, puede llevar a sobreseimiento",
+      "Los ignora",
+      "Absuelve"
+     ],
+     1,
+     "Art. 270: si el fiscal no subsana, se decreta el sobreseimiento definitivo."
+    ]
+   ]
+  },
+  {
+   "id": 4,
+   "titulo": "La prueba",
+   "sub": "Valoración y estándar",
+   "tipo": "unidad",
+   "preguntas": [
+    [
+     "Los actos de investigación...",
+     [
+      "Fundan la sentencia",
+      "Justifican con probabilidad decisiones intermedias",
+      "Son prueba en el juicio",
+      "Los realiza el tribunal oral"
+     ],
+     1,
+     "Los actos de prueba, en cambio, fundan la sentencia con certeza."
+    ],
+    [
+     "¿Qué sistema de valoración rige en el CPP?",
+     [
+      "Prueba legal",
+      "Íntima convicción",
+      "Sana crítica",
+      "Libre arbitrio"
+     ],
+     2,
+     "Art. 297: libertad limitada por la lógica, las máximas de experiencia y los conocimientos científicos."
+    ],
+    [
+     "¿Qué motivo absoluto de nulidad protege la fundamentación de la sentencia?",
+     [
+      "Art. 374 a)",
+      "Art. 374 c)",
+      "Art. 374 e)",
+      "Art. 374 g)"
+     ],
+     2,
+     "Omisión de requisitos del art. 342 c), d) o e)."
+    ],
+    [
+     "Para Taruffo, las máximas de la experiencia...",
+     [
+      "Son siempre fiables",
+      "Suelen ser toscas generalizaciones y deben explicitarse",
+      "No pueden usarse",
+      "Son leyes científicas"
+     ],
+     1,
+     "Por eso deben hacerse explícitas en la sentencia para poder controlarlas."
+    ],
+    [
+     "¿Cuál es la lectura de la razón suficiente más útil para un recurso (CS Rol 2481-2019)?",
+     [
+      "Es inaplicable",
+      "Es solo deber de motivar",
+      "La prueba existe, dice lo que el fallo afirma y permite la inferencia",
+      "Es un problema de forma"
+     ],
+     2,
+     "Evita los saltos argumentativos."
+    ],
+    [
+     "Para la concepción racionalista, el estándar de prueba...",
+     [
+      "Mide la convicción del juez",
+      "Distribuye el riesgo de error",
+      "Es irrelevante",
+      "Solo rige en lo civil"
+     ],
+     1,
+     "Una condena errónea es peor que una absolución errónea."
+    ],
+    [
+     "Según Ferrer, para condenar debe...",
+     [
+      "Haber la mejor explicación disponible",
+      "Explicar coherentemente los datos y refutarse toda hipótesis plausible compatible con la inocencia",
+      "Haber confesión",
+      "Convencerse el juez"
+     ],
+     1,
+     "Rechaza la inferencia a la mejor explicación como estándar penal."
+    ],
+    [
+     "Para Accatino, ¿cómo se 'elimina' una hipótesis de la defensa?",
+     [
+      "Con prueba nueva que ella no puede explicar",
+      "Ignorándola",
+      "Con la convicción del juez",
+      "Por votación"
+     ],
+     0,
+     "Ej.: el video que muestra al acusado recibiendo las joyas elimina la tesis de que repelía el asalto."
+    ],
+    [
+     "¿Qué propuso Etcheberry respecto del estándar?",
+     [
+      "Bajarlo",
+      "Exigir unanimidad para condenar",
+      "Eliminarlo",
+      "Usar jurados"
+     ],
+     1,
+     "Si un juez duda fundadamente, hay duda razonable. Accatino responde que no resuelve la indeterminación."
+    ],
+    [
+     "¿Qué es la prueba anticipada?",
+     [
+      "Prueba que se rinde ante el juez de garantía cuando no podrá rendirse en el juicio",
+      "La prueba del fiscal",
+      "Prueba nueva en el juicio",
+      "Una convención probatoria"
+     ],
+     0,
+     "Arts. 191 y 280; Ley 21.057 para niños víctimas."
+    ]
+   ]
+  },
+  {
+   "id": 5,
+   "titulo": "Prueba ilícita",
+   "sub": "López y la regla de exclusión",
+   "tipo": "unidad",
+   "preguntas": [
+    [
+     "Para López, la prueba ilícita es la obtenida...",
+     [
+      "Con infracción de cualquier norma legal",
+      "Con inobservancia de garantías fundamentales durante la investigación",
+      "En el juicio oral",
+      "Por particulares"
+     ],
+     1,
+     "Concepción restrictiva. La infracción legal sin afectar garantías es prueba irregular."
+    ],
+    [
+     "¿Qué caso extendió la regla de exclusión a los estados en EE.UU.?",
+     [
+      "Weeks (1914)",
+      "Mapp v. Ohio (1961)",
+      "Boyd (1886)",
+      "Leon (1984)"
+     ],
+     1,
+     "Weeks la impuso en la jurisdicción federal."
+    ],
+    [
+     "¿Qué fundamento de la exclusión considera López reduccionista y abandonado?",
+     [
+      "Integridad judicial",
+      "Prevención",
+      "Confiabilidad",
+      "Debido proceso"
+     ],
+     2,
+     "Tolera toda infracción que no afecte la credibilidad de la prueba."
+    ],
+    [
+     "La teoría del fruto del árbol envenenado se formula clásicamente en...",
+     [
+      "Silverthorne Lumber (1920)",
+      "Nix v. Williams",
+      "Wolf v. Colorado",
+      "Rochin"
+     ],
+     0,
+     "La prueba así adquirida no puede usarse en absoluto."
+    ],
+    [
+     "¿Qué doctrina limita la exclusión si la prueba se habría descubierto igual por una investigación ya en curso?",
+     [
+      "Fuente independiente",
+      "Vínculo atenuado",
+      "Descubrimiento inevitable",
+      "Buena fe"
+     ],
+     2,
+     "Nix v. Williams (1984)."
+    ],
+    [
+     "La excepción de buena fe viene de...",
+     [
+      "United States v. Leon (1984)",
+      "Mapp v. Ohio",
+      "Nardone",
+      "Wong Sun"
+     ],
+     0,
+     "Droga incautada con una orden judicial que resultó inválida."
+    ],
+    [
+     "En CS Rol 678-07, ¿por qué se anuló el juicio?",
+     [
+      "Por falta de defensor",
+      "La policía entró al domicilio sin orden, consentimiento ni flagrancia",
+      "Por prueba nueva",
+      "Por veredicto tardío"
+     ],
+     1,
+     "La orden de detención se agotó con la detención: la entrada vulneró la inviolabilidad del hogar."
+    ],
+    [
+     "En CS Rol 1836-07 (la secretaria que copió un CD), la prueba obtenida después por la policía con orden judicial...",
+     [
+      "Se excluyó como derivada",
+      "No se consideró derivada",
+      "Se anuló el juicio entero",
+      "Se ignoró"
+     ],
+     1,
+     "Se obtuvo bajo control judicial: lógica de fuente independiente."
+    ],
+    [
+     "¿Quién dijo que 'nuestro gobierno es el potente y omnipresente profesor'?",
+     [
+      "Frankfurter en Rochin",
+      "Brandeis en Olmstead",
+      "Cardozo",
+      "Murphy en Wolf"
+     ],
+     1,
+     "Base del fundamento de integridad judicial."
+    ],
+    [
+     "¿Qué expresa la cita de Cardozo?",
+     [
+      "El criminal queda libre porque el policía se equivocó",
+      "La verdad no tiene precio",
+      "El juez es la boca de la ley",
+      "Más vale prevenir"
+     ],
+     0,
+     "Es el mejor argumento de quienes defienden la eficacia de la prueba ilícita."
+    ]
+   ]
+  },
+  {
+   "id": 6,
+   "titulo": "Juicio oral",
+   "sub": "Principios, prueba y sentencia",
+   "tipo": "unidad",
+   "preguntas": [
+    [
+     "¿Qué único antecedente recibe el tribunal de juicio oral?",
+     [
+      "La carpeta del fiscal",
+      "El auto de apertura",
+      "La formalización",
+      "El parte policial"
+     ],
+     1,
+     "Art. 281: garantía de imparcialidad."
+    ],
+    [
+     "¿Cuántas veces puede suspenderse el juicio, como regla?",
+     [
+      "Una",
+      "Dos",
+      "Tres",
+      "Ilimitadas"
+     ],
+     1,
+     "Arts. 282-283. Más de 10 días de suspensión impide continuarlo."
+    ],
+    [
+     "¿Cuándo pueden hacerse preguntas sugestivas al testigo propio?",
+     [
+      "Nunca",
+      "Siempre",
+      "Cuando es hostil (art. 330 bis)",
+      "Solo en el contrainterrogatorio de la defensa"
+     ],
+     2,
+     "Introducido por la Ley 21.694."
+    ],
+    [
+     "¿Qué recurso procede contra la resolución de una objeción?",
+     [
+      "Apelación",
+      "Reposición",
+      "Ninguno",
+      "Nulidad inmediata"
+     ],
+     2,
+     "Art. 290. Por eso hay que reclamar en el momento para preparar la nulidad."
+    ],
+    [
+     "¿Plazo máximo de redacción de la sentencia, como regla?",
+     [
+      "3 días",
+      "5 días",
+      "10 días",
+      "30 días"
+     ],
+     2,
+     "Más un día por cada dos de exceso si el juicio duró más de cinco días."
+    ],
+    [
+     "Si pasan dos días desde el vencimiento sin leer la sentencia...",
+     [
+      "No pasa nada",
+      "Se anula el juicio, salvo absolución",
+      "Se condena",
+      "Se reabre el debate"
+     ],
+     1,
+     "Art. 344."
+    ],
+    [
+     "Si el tribunal ve posible una calificación jurídica no debatida, debe...",
+     [
+      "Aplicarla igual",
+      "Reabrir el debate",
+      "Absolver",
+      "Remitir al fiscal"
+     ],
+     1,
+     "Art. 341 inc. final: congruencia y contradicción."
+    ],
+    [
+     "Para Wigmore, el contrainterrogatorio es...",
+     [
+      "Una formalidad",
+      "La mejor máquina de la verdad jamás inventada",
+      "Un abuso",
+      "Prescindible"
+     ],
+     1,
+     "Núcleo del principio de contradicción."
+    ],
+    [
+     "¿Quién tiene la última palabra en el juicio?",
+     [
+      "El fiscal",
+      "El querellante",
+      "El acusado",
+      "El defensor"
+     ],
+     2,
+     "Art. 338."
+    ],
+    [
+     "¿Pueden los jueces hacer preguntas a los testigos?",
+     [
+      "Libremente",
+      "Solo para aclarar sus dichos",
+      "Nunca",
+      "Solo el presidente"
+     ],
+     1,
+     "Art. 329. Excederse puede infringir la imparcialidad y fundar nulidad."
+    ]
+   ]
+  },
+  {
+   "id": 7,
+   "titulo": "Procedimientos especiales",
+   "sub": "Simplificado, abreviado y lecturas",
+   "tipo": "unidad",
+   "preguntas": [
+    [
+     "¿Qué determina el procedimiento aplicable?",
+     [
+      "La pena legal en abstracto",
+      "La pena requerida en concreto por el fiscal",
+      "La víctima",
+      "El juez"
+     ],
+     1,
+     "Por eso el fiscal concentra mucho poder."
+    ],
+    [
+     "Pena requerida máxima para el procedimiento abreviado:",
+     [
+      "5 años",
+      "10 años de presidio mayor en su grado mínimo",
+      "Presidio menor en su grado mínimo",
+      "Cualquiera"
+     ],
+     1,
+     "Art. 406, ampliado por la Ley 21.694."
+    ],
+    [
+     "En el abreviado, ¿puede el juez imponer una pena mayor a la requerida?",
+     [
+      "Sí",
+      "No",
+      "Solo si hay agravantes",
+      "Solo con querellante"
+     ],
+     1,
+     "Art. 412. Tampoco puede fundar la condena solo en la aceptación de los hechos."
+    ],
+    [
+     "¿Qué recurso procede contra la sentencia del abreviado?",
+     [
+      "Nulidad",
+      "Apelación",
+      "Ninguno",
+      "Casación"
+     ],
+     1,
+     "Art. 414, en ambos efectos."
+    ],
+    [
+     "En el simplificado, si el imputado admite responsabilidad (art. 395)...",
+     [
+      "Se hace juicio igual",
+      "Se dicta sentencia inmediata sin superar la pena pedida",
+      "Se archiva",
+      "Se suspende"
+     ],
+     1,
+     "Si no la admite, se va a juicio simplificado."
+    ],
+    [
+     "El procedimiento monitorio se aplica a...",
+     [
+      "Faltas con solo multa",
+      "Simples delitos",
+      "Crímenes",
+      "Delitos de acción privada"
+     ],
+     0,
+     "Pagando dentro de 15 días hay rebaja."
+    ],
+    [
+     "Para Langbein, el plea bargaining se parece a...",
+     [
+      "Un contrato civil",
+      "La tortura medieval",
+      "El jurado",
+      "La casación"
+     ],
+     1,
+     "Ambos renuncian a probar y presionan para obtener la confesión."
+    ],
+    [
+     "¿Qué caso usa Langbein para mostrar a alguien que se declara culpable afirmando su inocencia?",
+     [
+      "Santobello",
+      "North Carolina v. Alford",
+      "Mapp",
+      "Leon"
+     ],
+     1,
+     "Lo compara con la carta del burgomaestre de Bamberg torturado."
+    ],
+    [
+     "Según Duce, ¿qué error aparece con frecuencia en las revisiones acogidas?",
+     [
+      "Error de pena",
+      "Suplantación de identidad",
+      "Prescripción",
+      "Incompetencia"
+     ],
+     1,
+     "Y problemas de calidad de la defensa en delitos menores."
+    ],
+    [
+     "¿Qué porcentaje aproximado de sentencias en EE.UU. viene de declaraciones de culpabilidad?",
+     [
+      "50%",
+      "75%",
+      "95%",
+      "20%"
+     ],
+     2,
+     "Dato que motiva el estudio de Duce."
+    ]
+   ]
+  },
+  {
+   "id": 8,
+   "titulo": "Recursos",
+   "sub": "Apelación, nulidad, revisión",
+   "tipo": "unidad",
+   "preguntas": [
+    [
+     "¿Son apelables las resoluciones del tribunal de juicio oral?",
+     [
+      "Sí",
+      "No (art. 364)",
+      "Solo la sentencia",
+      "Solo las cautelares"
+     ],
+     1,
+     "Fundamento: la inmediación."
+    ],
+    [
+     "¿Qué resoluciones del juez de garantía son apelables (art. 370)?",
+     [
+      "Todas",
+      "Las que terminan o suspenden el procedimiento por más de 30 días, o si la ley lo dice",
+      "Ninguna",
+      "Solo las sentencias"
+     ],
+     1,
+     "Ej.: prisión preventiva (art. 149)."
+    ],
+    [
+     "¿Ante quién se conoce la causal del art. 373 a)?",
+     [
+      "Corte de Apelaciones",
+      "Corte Suprema",
+      "Tribunal oral",
+      "Juez de garantía"
+     ],
+     1,
+     "Infracción sustancial de garantías."
+    ],
+    [
+     "Plazo para interponer el recurso de nulidad:",
+     [
+      "5 días",
+      "10 días",
+      "15 días",
+      "30 días"
+     ],
+     2,
+     "Desde la notificación de la sentencia."
+    ],
+    [
+     "¿Suspende el recurso de nulidad la sentencia?",
+     [
+      "Siempre",
+      "Solo la condenatoria",
+      "Nunca",
+      "Solo la absolutoria"
+     ],
+     1,
+     "Art. 379."
+    ],
+    [
+     "¿Qué es preparar el recurso (art. 377)?",
+     [
+      "Pagar consignación",
+      "Haber reclamado oportunamente del vicio",
+      "Pedir audiencia",
+      "Anunciarlo en el juicio"
+     ],
+     1,
+     "Con excepciones, como los vicios en la sentencia."
+    ],
+    [
+     "Si se acoge la nulidad, ¿qué es lo normal?",
+     [
+      "Sentencia de reemplazo",
+      "Nuevo juicio ante tribunal no inhabilitado",
+      "Absolución",
+      "Archivo"
+     ],
+     1,
+     "La sentencia de reemplazo procede solo en hipótesis favorables al acusado (art. 385)."
+    ],
+    [
+     "¿Qué declaró inaplicable el TC según Escobar?",
+     [
+      "El art. 373 a)",
+      "El art. 387 inc. 2°",
+      "El art. 364",
+      "El art. 277"
+     ],
+     1,
+     "Deja sin recurso al condenado en el segundo juicio si el primero fue condenatorio."
+    ],
+    [
+     "La revisión procede contra...",
+     [
+      "Cualquier sentencia",
+      "Sentencias condenatorias firmes",
+      "Absoluciones",
+      "Autos"
+     ],
+     1,
+     "En cualquier tiempo, ante la Corte Suprema (art. 473)."
+    ],
+    [
+     "¿Puede la Corte Suprema rechazar de plano una revisión?",
+     [
+      "Sí, por mayoría",
+      "Sí, solo por unanimidad",
+      "No",
+      "Solo el pleno"
+     ],
+     1,
+     "Art. 476."
+    ]
+   ]
+  },
+  {
+   "id": 9,
+   "titulo": "Amparo",
+   "sub": "Art. 95 CPP y art. 21 CPR",
+   "tipo": "unidad",
+   "preguntas": [
+    [
+     "¿Qué controla el amparo, a diferencia de la apelación?",
+     [
+      "El mérito",
+      "La existencia de fundamentación",
+      "La pena",
+      "La prueba"
+     ],
+     1,
+     "CS Rol 15.648-2025 (caso Monsalve)."
+    ],
+    [
+     "¿Procede el amparo del art. 95 contra una privación ordenada por resolución judicial?",
+     [
+      "Sí",
+      "No: se impugna por los medios procesales ante el tribunal que la dictó",
+      "Solo si es ilegal",
+      "Solo en faltas"
+     ],
+     1,
+     "Queda a salvo el art. 21 CPR."
+    ],
+    [
+     "¿Qué artículo exige expresar 'claramente' los antecedentes de la prisión preventiva?",
+     [
+      "Art. 140",
+      "Art. 143",
+      "Art. 149",
+      "Art. 155"
+     ],
+     1,
+     "Base del estándar reforzado de fundamentación."
+    ],
+    [
+     "¿Basta un veredicto condenatorio no firme para fundar la prisión preventiva?",
+     [
+      "Sí",
+      "No, según la Corte Suprema",
+      "Solo en crímenes",
+      "Solo con querellante"
+     ],
+     1,
+     "Es una de las hipótesis típicas de amparos acogidos."
+    ],
+    [
+     "En el caso Mery, ¿qué hizo la Corte Suprema?",
+     [
+      "Rechazó el amparo",
+      "Anuló el allanamiento e incautación por falta de motivación",
+      "Ordenó prisión preventiva",
+      "Remitió al TC"
+     ],
+     1,
+     "El amparo cubre afectaciones directas y consecuenciales de la libertad."
+    ],
+    [
+     "En el caso Huneeus, ¿qué se declaró ilegal?",
+     [
+      "Una detención",
+      "La interceptación de comunicaciones de una testigo sin cumplir el art. 222",
+      "Un abreviado",
+      "Una reformalización"
+     ],
+     1,
+     "Se eliminaron las diligencias derivadas."
+    ],
+    [
+     "En el caso Junaeb, ¿qué debe hacer el juez al autorizar extraer un celular?",
+     [
+      "Nada especial",
+      "Fijar plazo, ordenar eliminar lo irrelevante y resolver sobre devolución",
+      "Prohibir la extracción",
+      "Entregar el celular a la víctima"
+     ],
+     1,
+     "Riley v. California y el derecho alemán a la integridad de los sistemas informáticos."
+    ],
+    [
+     "En el caso Factop, ¿por qué se acogió el amparo?",
+     [
+      "Porque la Corte de Apelaciones revocó una SCP con una agravante no alegada",
+      "Por detención ilegal",
+      "Por prescripción",
+      "Por falta de defensor"
+     ],
+     0,
+     "Ultra petita y vulneración del principio acusatorio."
+    ],
+    [
+     "¿Qué vía se usó para declarar prescrita la acción en el Rol 48.438-2026?",
+     [
+      "Nulidad",
+      "Amparo",
+      "Revisión",
+      "Apelación"
+     ],
+     1,
+     "Mantener un proceso por una acción prescrita amenaza la libertad."
+    ],
+    [
+     "¿Ante qué tribunal se deduce el amparo constitucional?",
+     [
+      "Juez de garantía",
+      "Corte de Apelaciones, con apelación a la Suprema",
+      "Tribunal Constitucional",
+      "Tribunal oral"
+     ],
+     1,
+     "Art. 21 CPR."
+    ]
+   ]
+  },
+  {
+   "id": 10,
+   "titulo": "Repaso del parcial",
+   "sub": "Sistemas, sujetos y cautelares",
+   "tipo": "unidad",
+   "preguntas": [
+    [
+     "Para Damaska, en el Estado reactivo el proceso es...",
+     [
+      "Un instrumento de políticas",
+      "Una contienda entre partes",
+      "Secreto",
+      "Escrito"
+     ],
+     1,
+     "En el activista, es un instrumento para implementar políticas."
+    ],
+    [
+     "¿Qué lectura es escéptica del jurado?",
+     [
+      "Blanco y otros",
+      "Nieva",
+      "Duce",
+      "Riego"
+     ],
+     1,
+     "Blanco y otros lo defienden, y prefieren el modelo clásico."
+    ],
+    [
+     "El control de identidad preventivo (art. 12 Ley 20.931)...",
+     [
+      "Requiere indicio",
+      "No requiere indicio y no permite registro",
+      "Dura 8 horas",
+      "Aplica a menores"
+     ],
+     1,
+     "Solo mayores de 18, máximo una hora."
+    ],
+    [
+     "Para Manzini, la presunción de inocencia es...",
+     [
+      "Un derecho fundamental",
+      "Burdamente paradójica e irracional",
+      "Una regla de juicio",
+      "Una garantía absoluta"
+     ],
+     1,
+     "El interés del proceso es represivo."
+    ],
+    [
+     "Para Ferrajoli, la prisión preventiva...",
+     [
+      "Es legítima",
+      "Debe desaparecer",
+      "Es una pena",
+      "Es inevitable"
+     ],
+     1,
+     "El peligro de fuga se debe en gran parte al temor a la propia prisión preventiva."
+    ],
+    [
+     "¿Quién puede pedir la prisión preventiva?",
+     [
+      "El juez de oficio",
+      "El Ministerio Público o el querellante",
+      "La policía",
+      "Solo la víctima"
+     ],
+     1,
+     "Además requiere formalización y audiencia."
+    ],
+    [
+     "Plazo para presentar al detenido en flagrancia ante el juez:",
+     [
+      "12 horas",
+      "24 horas",
+      "48 horas",
+      "5 días"
+     ],
+     1,
+     "La policía informa al fiscal dentro de 12 horas (art. 131)."
+    ],
+    [
+     "Según la Ley 21.845, el 'tiempo inmediato' de la flagrancia si detiene la policía es...",
+     [
+      "12 horas",
+      "24 horas",
+      "48 horas",
+      "72 horas"
+     ],
+     1,
+     "48 si detiene la Autoridad Marítima, 12 si detiene otra persona."
+    ],
+    [
+     "¿En qué cuarto momento de la jurisprudencia del TC se encuentra la acción de la víctima?",
+     [
+      "Víctima por sobre el fiscal",
+      "Primacía de la oficialidad",
+      "Equilibrio",
+      "Retorno al Rol 815"
+     ],
+     1,
+     "Desde el Rol 13.269-22."
+    ],
+    [
+     "Para Horvitz, el control de identidad del art. 85 es...",
+     [
+      "Una garantía",
+      "La antigua detención por sospecha renovada",
+      "Inofensivo",
+      "Una medida cautelar"
+     ],
+     1,
+     "Lectura 4: el proceso penal de prevención de peligros."
+    ]
+   ]
+  },
+  {
+   "id": 11,
+   "titulo": "Desafío final",
+   "sub": "Mezcla de toda la materia",
+   "tipo": "desafio",
+   "preguntas": [
+    [
+     "Un policía relata en juicio lo que el imputado le confesó sin defensor ni autorización del fiscal. Eso es...",
+     [
+      "Prueba válida",
+      "Prueba ilícita (CS 2009)",
+      "Prueba irregular",
+      "Prueba anticipada"
+     ],
+     1,
+     "Infracción de los arts. 91 y 93 y del art. 19 N° 3 CPR."
+    ],
+    [
+     "El fiscal no formaliza y el querellante quiere acusar. Hoy, según el TC...",
+     [
+      "Puede acusar solo",
+      "No puede acusar sin formalización previa",
+      "Puede pedir revisión",
+      "Debe ir a la Corte Suprema"
+     ],
+     1,
+     "Cuarto momento: primacía de la oficialidad. Puede usar el art. 186."
+    ],
+    [
+     "La defensa no logró excluir prueba ilícita en la APJO. ¿Qué hace?",
+     [
+      "Apela",
+      "Espera y recurre de nulidad por el art. 373 a)",
+      "Pide revisión",
+      "Nada"
+     ],
+     1,
+     "El art. 277 solo da apelación al Ministerio Público."
+    ],
+    [
+     "El tribunal condena con un razonamiento que da por probado algo que la prueba no dice. Vía:",
+     [
+      "Art. 374 e)",
+      "Art. 374 a)",
+      "Revisión",
+      "Apelación"
+     ],
+     0,
+     "Infracción del art. 342 c) en relación con el art. 297."
+    ],
+    [
+     "El imputado en abreviado alega que lo presionaron. ¿Qué artículo exige verificar la voluntariedad?",
+     [
+      "Art. 406",
+      "Art. 409",
+      "Art. 412",
+      "Art. 414"
+     ],
+     1,
+     "El juez debe verificar que el acuerdo se prestó con conocimiento y libremente."
+    ],
+    [
+     "La prisión preventiva se decretó con frases de estilo. Además de apelar, se puede...",
+     [
+      "Pedir revisión",
+      "Deducir amparo por falta de fundamentación",
+      "Pedir nulidad",
+      "Nada"
+     ],
+     1,
+     "Control de fundamentación, no de mérito."
+    ],
+    [
+     "En el juicio, el fiscal intenta leer el parte policial. La defensa objeta por...",
+     [
+      "Art. 334",
+      "Art. 276",
+      "Art. 341",
+      "Art. 387"
+     ],
+     0,
+     "Prohibición de leer registros de la policía y del Ministerio Público."
+    ],
+    [
+     "Una absolución anulada termina en un segundo juicio que condena. ¿Hay recurso?",
+     [
+      "No",
+      "Sí: el art. 387 inc. 2° lo permite",
+      "Solo revisión",
+      "Solo amparo"
+     ],
+     1,
+     "El problema que analiza Escobar es el caso inverso."
+    ],
+    [
+     "Distinción central entre denuncia y querella:",
+     [
+      "La denuncia se hace ante el juez",
+      "La querella convierte al querellante en interviniente",
+      "La denuncia es escrita",
+      "No hay diferencia"
+     ],
+     1,
+     "El denunciante no adquiere derecho a intervenir (art. 178)."
+    ],
+    [
+     "La cautela de garantías del art. 10 puede llevar a...",
+     [
+      "Condena",
+      "Suspensión del procedimiento (sobreseimiento temporal)",
+      "Prisión preventiva",
+      "Abreviado"
+     ],
+     1,
+     "Si las medidas no bastan para evitar una afectación sustancial."
+    ]
+   ]
+  },
+  {
+   "id": 12,
+   "titulo": "Casos I · Investigación y salidas",
+   "sub": "Resolución de casos",
+   "tipo": "casos",
+   "preguntas": [
+    [
+     "Carabineros detienen en flagrancia a Pedro por un robo. En el furgón, sin defensor, le preguntan dónde dejó el celular robado; Pedro indica una casa vecina, donde lo encuentran. En el juicio, el fiscal ofrece la declaración del carabinero sobre lo que dijo Pedro. ¿Qué debe alegar la defensa?",
+     [
+      "Nada: la confesión espontánea siempre es válida",
+      "Que la declaración se obtuvo infringiendo el art. 91 y es prueba ilícita; y discutir el celular como prueba derivada",
+      "Que el carabinero es testigo de oídas y por eso es inadmisible",
+      "Que debe leerse el parte policial en vez del testimonio"
+     ],
+     1,
+     "Sin defensor ni autorización del fiscal, el interrogatorio policial infringe el art. 91 (CS 2009). El celular es prueba derivada: el fiscal podría alegar descubrimiento inevitable o fuente independiente."
+    ],
+    [
+     "El Servicio de Impuestos Internos se querelló nominativamente contra Ana en 2022 por hechos de 2018, con plazo de prescripción de 5 años. El fiscal nunca formaliza. En 2024 la citan a declarar como imputada. ¿Qué vía y argumento tiene la defensa?",
+     [
+      "Ninguno: la querella suspendió la prescripción",
+      "Amparo constitucional: solo la formalización suspende la prescripción, por lo que la acción prescribió",
+      "Recurso de nulidad contra la querella",
+      "Pedir revisión de la querella"
+     ],
+     1,
+     "Es el caso del Rol 48.438-2026: la Corte Suprema acogió el amparo porque ni la querella nominativa ni la solicitud de formalización suspenden la prescripción."
+    ],
+    [
+     "Formalizado por lesiones a su pareja, Juan es reformalizado meses después agregándole maltrato habitual por hechos de años anteriores. ¿Qué puede hacer la defensa?",
+     [
+      "Nada, el art. 229 bis permite cualquier cambio",
+      "Alegar que se agregan hechos nuevos y distintos, lo que excede el art. 229 bis, vía amparo",
+      "Pedir sobreseimiento definitivo inmediato",
+      "Apelar la formalización original"
+     ],
+     1,
+     "La reformalización solo permite modificar, complementar o precisar respetando los elementos centrales (CS Rol 14.376-2025 y Rol 46.747-2026). Para hechos distintos se requiere nueva formalización."
+    ],
+    [
+     "Un imputado sin condenas previas, formalizado por hurto con pena probable de 541 días, acuerda con el fiscal una suspensión condicional. El querellante se opone porque quiere una condena. ¿Qué resuelve el juez?",
+     [
+      "Debe rechazarla porque el querellante se opone",
+      "Puede aprobarla si se cumplen los requisitos del art. 237; el querellante es oído y puede apelar",
+      "Debe consultar al fiscal regional",
+      "Debe derivar el caso a juicio oral"
+     ],
+     1,
+     "La oposición del querellante no es vinculante. El juez controla legalidad y voluntariedad, no mérito (CS Rol 41.311-2025)."
+    ],
+    [
+     "Vicente rayó el auto de su vecino (daños simples) y acuerda con él pagarle la reparación. El fiscal se opone porque Vicente tiene muchas causas similares. ¿Qué puede hacer el juez?",
+     [
+      "Aprobar siempre, porque la víctima consiente",
+      "Rechazar el acuerdo si existe un interés público prevalente en la continuación de la persecución",
+      "Rechazarlo porque los daños no admiten acuerdo",
+      "Exigir confesión de Vicente"
+     ],
+     1,
+     "Art. 241 inc. 3°: la reiteración de hechos similares es justamente un ejemplo de interés público prevalente."
+    ],
+    [
+     "El fiscal comunica la decisión de no perseverar en un caso de estafa antes de formalizar a nadie. La víctima querellante quiere seguir. ¿Qué puede hacer?",
+     [
+      "Nada",
+      "Pedir al juez que la autorice a acusar (art. 258), aunque hoy el TC exige formalización previa",
+      "Recurrir de nulidad",
+      "Pedir sobreseimiento"
+     ],
+     1,
+     "El forzamiento de la acusación es el instrumento legal, pero según el cuarto momento del TC el querellante no puede acusar sin formalización previa; puede pedir al juez que fije plazo para formalizar (art. 186)."
+    ],
+    [
+     "La investigación de un robo lleva 25 meses desde la formalización y el fiscal no la cierra. ¿Qué puede pedir el defensor?",
+     [
+      "Que el juez aperciba al fiscal; si no cierra, sobreseimiento definitivo",
+      "Prisión preventiva del fiscal",
+      "Nulidad de la formalización",
+      "Que se reformalice"
+     ],
+     0,
+     "Art. 247: apercibimiento, plazo de 2 días, comunicación al fiscal regional y, si no cierra o no acusa en plazo, sobreseimiento definitivo."
+    ],
+    [
+     "La policía, investigando un tráfico de drogas, quiere fotografiar a escondidas el interior de una bodega cerrada con una cámara oculta. ¿Qué necesita?",
+     [
+      "Nada: las fotografías son facultad general del fiscal",
+      "Autorización judicial conforme al art. 226 (captación subrepticia en lugar cerrado)",
+      "Solo la orden del fiscal",
+      "Consentimiento del dueño"
+     ],
+     1,
+     "Las fotos abiertas son facultad del fiscal (art. 181), pero la captación subrepticia en lugares cerrados es medida intrusiva del art. 226 (Ley 21.577)."
+    ]
+   ]
+  },
+  {
+   "id": 13,
+   "titulo": "Casos II · Intermedia y prueba",
+   "sub": "Resolución de casos",
+   "tipo": "casos",
+   "preguntas": [
+    [
+     "En la audiencia de preparación, la defensa pide excluir un arma porque se encontró al entrar a la casa sin orden ni consentimiento, cumpliendo solo una orden de detención por otro caso. ¿Qué resuelve el juez?",
+     [
+      "La admite: había orden de detención",
+      "La excluye por inobservancia de garantías (inviolabilidad del hogar), art. 276 inc. 3°",
+      "La admite pero con menor valor",
+      "La remite al tribunal oral"
+     ],
+     1,
+     "CS Rol 678-07: la orden de detención se agota con la detención y no autoriza la entrada y registro."
+    ],
+    [
+     "El juez excluye por ilícita la grabación clave del fiscal. ¿Qué puede hacer el Ministerio Público?",
+     [
+      "Nada",
+      "Apelar del auto de apertura, en ambos efectos (art. 277)",
+      "Recurrir de nulidad de inmediato",
+      "Reponer ante el tribunal oral"
+     ],
+     1,
+     "Es la única apelación que admite el auto de apertura."
+    ],
+    [
+     "El juez NO excluye una prueba que la defensa considera ilícita. ¿Qué hace la defensa?",
+     [
+      "Apela del auto de apertura",
+      "Deja constancia y, si hay condena, recurre de nulidad por el art. 373 a)",
+      "Pide amparo ante el tribunal oral",
+      "Nada"
+     ],
+     1,
+     "El art. 277 no da apelación a la defensa: su vía es la nulidad."
+    ],
+    [
+     "La secretaria de un empresario copia sin permiso archivos de su computador personal en la oficina y los entrega al fiscal, quien luego obtiene orden judicial y la policía incauta el computador. ¿Qué prueba se excluye?",
+     [
+      "Toda",
+      "La copia entregada por la secretaria; lo incautado con orden judicial no se considera derivado",
+      "Ninguna, porque la obtuvo un particular",
+      "Solo lo incautado por la policía"
+     ],
+     1,
+     "CS Rol 1836-07: la oficina reservada es 'hogar'; lo obtenido luego bajo control judicial se trató como independiente."
+    ],
+    [
+     "El fiscal quiere que una testigo que se va a vivir al extranjero declare antes del juicio. ¿Qué debe pedir?",
+     [
+      "Que se lea su declaración ante la policía en el juicio",
+      "Prueba anticipada ante el juez de garantía",
+      "Una convención probatoria",
+      "Nada: declarará por escrito"
+     ],
+     1,
+     "Arts. 191 y 280. Luego su registro puede leerse en el juicio (art. 331 a)."
+    ],
+    [
+     "En el juicio, la única prueba de participación es un carabinero que relata lo que le dijo un coimputado que nunca declaró en el juicio. ¿Qué argumento usa la defensa en la clausura?",
+     [
+      "Que el testimonio es inadmisible",
+      "Que el testimonio de oídas, sin posibilidad de contrainterrogar a la fuente, no basta para superar la duda razonable",
+      "Que el carabinero mintió",
+      "Que debe leerse el parte"
+     ],
+     1,
+     "TJOP La Serena 2003: se valoró como insuficiente por falta de contradicción."
+    ],
+    [
+     "El tribunal condena diciendo que 'la víctima es creíble porque las mujeres no mienten sobre estos hechos', sin otra razón. ¿Qué vicio hay?",
+     [
+      "Ninguno",
+      "Uso de una máxima de experiencia que es un prejuicio, sin fundamentación suficiente: art. 374 e) en relación con los arts. 297 y 342 c)",
+      "Incompetencia",
+      "Falta de publicidad"
+     ],
+     1,
+     "Taruffo advierte que las máximas de experiencia a menudo son generalizaciones toscas o prejuicios."
+    ],
+    [
+     "La defensa plantea que el acusado empuñaba el arma para repeler el asalto a la joyería. El fiscal presenta un video donde recibe las joyas de la vendedora. Según Accatino, ¿qué ocurre con la hipótesis de la defensa?",
+     [
+      "Queda refutada",
+      "Queda eliminada: la prueba nueva es incompatible con ella",
+      "Sigue en pie como duda razonable",
+      "Es una hipótesis ad hoc"
+     ],
+     1,
+     "Eliminar es aportar un dato que la hipótesis no puede explicar; refutar es mostrar que no ocurrió algo que debía ocurrir si fuera cierta."
+    ]
+   ]
+  },
+  {
+   "id": 14,
+   "titulo": "Casos III · Juicio oral y especiales",
+   "sub": "Resolución de casos",
+   "tipo": "casos",
+   "preguntas": [
+    [
+     "Durante el juicio, el testigo de cargo dice no recordar. El fiscal lee su declaración prestada ante Carabineros para refrescarle la memoria. ¿Qué hace la defensa?",
+     [
+      "Nada, es lícito",
+      "Objeta: el art. 332 solo permite leer declaraciones ante el fiscal, su asistente o el juez",
+      "Pide la nulidad de inmediato",
+      "Pide suspender el juicio"
+     ],
+     1,
+     "Las declaraciones policiales no sirven ni para apoyo de memoria."
+    ],
+    [
+     "El fiscal presenta un testigo propio que, al declarar, se muestra abiertamente favorable al acusado. ¿Qué puede hacer?",
+     [
+      "Nada",
+      "Pedir que se lo declare hostil y formular preguntas sugestivas (art. 330 bis)",
+      "Retirar el testimonio",
+      "Leer su declaración anterior"
+     ],
+     1,
+     "El art. 330 bis (Ley 21.694) permite preguntas sugestivas al testigo propio hostil."
+    ],
+    [
+     "Acusado por homicidio calificado, en la deliberación el tribunal estima que es homicidio simple. Nadie lo debatió. ¿Qué debe hacer?",
+     [
+      "Condenar por simple sin más",
+      "Reabrir el debate para que las partes discutan la recalificación (art. 341 inc. final)",
+      "Absolver",
+      "Remitir al fiscal"
+     ],
+     1,
+     "Así se respeta la congruencia y la contradicción. Omitirlo puede fundar nulidad (art. 374 f)."
+    ],
+    [
+     "El veredicto condenatorio se comunicó, pero la sentencia no se leyó y pasaron 2 días desde el vencimiento del plazo de redacción. ¿Qué ocurre?",
+     [
+      "Se lee después sin consecuencias",
+      "Se produce la nulidad del juicio (art. 344), salvo que fuera absolutoria",
+      "Se dicta sentencia de reemplazo",
+      "Se conmuta la pena"
+     ],
+     1,
+     "Es una sanción automática por incumplir el plazo de lectura."
+    ],
+    [
+     "Un juez del tribunal se ausentó media mañana del juicio y luego participó en la sentencia. ¿Qué recurso y causal?",
+     [
+      "Apelación",
+      "Nulidad por el motivo absoluto del art. 374 a): falta de presencia ininterrumpida",
+      "Revisión",
+      "Amparo"
+     ],
+     1,
+     "La inmediación exige la presencia ininterrumpida de los jueces (art. 284)."
+    ],
+    [
+     "El fiscal pide 7 años por robo con violencia y ofrece abreviado. El querellante acusó por robo con homicidio pidiendo presidio perpetuo y se opone. ¿Procede la oposición?",
+     [
+      "No, el querellante nunca puede oponerse",
+      "Sí: su calificación es sustancialmente distinta y la pena pedida excede el límite del art. 406 (art. 408)",
+      "Sí, siempre que haya víctima",
+      "Solo si el juez lo estima conveniente"
+     ],
+     1,
+     "La oposición solo procede en esa hipótesis."
+    ],
+    [
+     "En un abreviado, el único antecedente de participación es la aceptación del imputado. ¿Qué debe hacer el juez?",
+     [
+      "Condenar",
+      "Absolver o rechazar el abreviado: la condena no puede fundarse solo en la aceptación (art. 412)",
+      "Pedir más pruebas a la policía",
+      "Suspender el procedimiento"
+     ],
+     1,
+     "Además, debe verificar que los antecedentes sean suficientes (art. 410)."
+    ],
+    [
+     "En un simplificado por hurto falta, el imputado admite responsabilidad. El fiscal había pedido multa; el juez cree que corresponde prisión. ¿Qué puede imponer?",
+     [
+      "Prisión",
+      "Como máximo la pena pedida por el fiscal (art. 395)",
+      "Lo que pida el querellante",
+      "Nada: debe hacer juicio"
+     ],
+     1,
+     "La admisión de responsabilidad fija el techo de la pena en lo requerido."
+    ]
+   ]
+  },
+  {
+   "id": 15,
+   "titulo": "Casos IV · Recursos y amparo",
+   "sub": "Resolución de casos",
+   "tipo": "casos",
+   "preguntas": [
+    [
+     "El juez de garantía decreta prisión preventiva diciendo solo que 'concurren los requisitos del art. 140'. La defensa apeló y perdió. ¿Qué más puede hacer?",
+     [
+      "Nada",
+      "Amparo constitucional por falta de fundamentación (art. 143; CS Rol 37.976-2025)",
+      "Revisión",
+      "Recurso de nulidad"
+     ],
+     1,
+     "El amparo controla la existencia de fundamentación, no el mérito."
+    ],
+    [
+     "El tribunal oral condena; la defensa estima que el tribunal infringió el derecho a defensa al impedirle contrainterrogar. ¿Ante quién recurre y en qué plazo?",
+     [
+      "Corte de Apelaciones, 5 días",
+      "Corte Suprema, 15 días, por el art. 373 a) (o motivo absoluto del art. 374 c)",
+      "Corte Suprema, 30 días",
+      "Tribunal oral, 3 días"
+     ],
+     1,
+     "Si se invocan conjuntamente 373 a) y 374 c), conoce la Corte Suprema (art. 376)."
+    ],
+    [
+     "Un hombre fue condenado por homicidio y está preso. Años después la 'víctima' aparece viva. ¿Qué acción procede?",
+     [
+      "Recurso de nulidad",
+      "Revisión ante la Corte Suprema (art. 473 b), en cualquier tiempo",
+      "Apelación",
+      "Amparo"
+     ],
+     1,
+     "Si se acredita la inocencia, sentencia de reemplazo e indemnización por error judicial (art. 19 N° 7 i)."
+    ],
+    [
+     "Un condenado descubre que lo procesaron con su identidad por delitos que cometió otra persona que dio su nombre. ¿Qué acción procede?",
+     [
+      "Ninguna",
+      "Revisión por hecho o documento nuevo (art. 473 d)",
+      "Recurso de hecho",
+      "Nulidad procesal"
+     ],
+     1,
+     "Es la hipótesis típica de suplantación que estudia Duce."
+    ],
+    [
+     "Condenado en primer juicio, Mario obtuvo nulidad; en el segundo juicio vuelve a ser condenado con graves vicios. El art. 387 inc. 2° le niega recurso. ¿Qué puede hacer?",
+     [
+      "Nada",
+      "Requerir inaplicabilidad ante el Tribunal Constitucional (Escobar)",
+      "Apelar",
+      "Pedir revisión"
+     ],
+     1,
+     "El TC ha declarado inaplicable el art. 387 inc. 2° por vulnerar la igualdad y el debido proceso."
+    ],
+    [
+     "El juez autorizó extraer todo el contenido del celular de un testigo, sin límites de tiempo ni materia. ¿Qué puede pedir el afectado?",
+     [
+      "Nada",
+      "Amparo para que se limite la extracción, se elimine lo irrelevante y se resuelva la devolución",
+      "Revisión",
+      "Nulidad del juicio"
+     ],
+     1,
+     "Caso Junaeb (2026), con Riley v. California como referencia."
+    ],
+    [
+     "El juez de garantía declara inadmisible la apelación del fiscal contra una resolución que sí era apelable. ¿Qué recurso tiene el fiscal?",
+     [
+      "Nulidad",
+      "Recurso de hecho dentro de 3 días ante la Corte de Apelaciones (verdadero recurso de hecho)",
+      "Reposición",
+      "Amparo"
+     ],
+     1,
+     "Art. 369."
+    ],
+    [
+     "Se acoge un recurso de nulidad porque el hecho no era delito. ¿Qué debe hacer la Corte?",
+     [
+      "Ordenar un nuevo juicio",
+      "Dictar sentencia de reemplazo absolutoria (art. 385)",
+      "Remitir al fiscal",
+      "Rebajar la pena"
+     ],
+     1,
+     "La sentencia de reemplazo procede en tres hipótesis favorables al acusado."
+    ]
+   ]
+  },
+  {
+   "id": 16,
+   "titulo": "Casos V · Policía y cautelares",
+   "sub": "Resolución de casos (materia del parcial)",
+   "tipo": "casos",
+   "preguntas": [
+    [
+     "Carabineros controlan la identidad de un joven de 19 años en la calle 'porque andaba nervioso' y revisan su mochila, donde encuentran droga. ¿Qué argumenta la defensa?",
+     [
+      "Nada: es control preventivo",
+      "No había indicio objetivo (art. 85) y el control preventivo no permite registro; la droga es prueba ilícita",
+      "Que es menor de edad",
+      "Que la droga no era suya"
+     ],
+     1,
+     "La Corte Suprema exige un indicio objetivo y verificable, no una sospecha."
+    ],
+    [
+     "Diez horas después de un robo, un vecino reconoce al autor en la calle, todavía con los objetos robados, y lo retiene hasta que llega Carabineros. ¿Hubo flagrancia?",
+     [
+      "No, porque no detuvo la policía",
+      "Sí: cualquier persona puede detener en flagrancia, y si detiene un particular el 'tiempo inmediato' es de 12 horas (Ley 21.845)",
+      "No, porque pasaron más de 4 horas",
+      "Solo si hubo violencia"
+     ],
+     1,
+     "Art. 130 y Ley 21.845: 24 horas si detiene la policía, 48 si la Autoridad Marítima y 12 si otra persona."
+    ],
+    [
+     "Un detenido en flagrancia es presentado al juez 30 horas después de la detención. ¿Qué debe declarar el juez?",
+     [
+      "Nada",
+      "Ilegal la detención, por exceder 24 horas (art. 131)",
+      "Ampliar la detención",
+      "Prisión preventiva automática"
+     ],
+     1,
+     "La declaración de ilegalidad no produce cosa juzgada sobre la exclusión de prueba."
+    ],
+    [
+     "El fiscal pide prisión preventiva solo porque el delito tiene pena de crimen, sin otros antecedentes de necesidad de cautela. ¿Qué argumento usa la defensa?",
+     [
+      "Que no procede porque es crimen",
+      "Que faltan antecedentes calificados de necesidad de cautela (art. 140 c) y que debe preferirse una cautelar menos gravosa (proporcionalidad)",
+      "Que la prisión preventiva es inconstitucional",
+      "Que el juez no puede decretarla"
+     ],
+     1,
+     "Además debe explicar por qué las medidas del art. 155 no bastan."
+    ],
+    [
+     "El querellante pide prisión preventiva, pero el fiscal no la solicita. ¿Puede el juez decretarla?",
+     [
+      "No, solo puede pedirla el fiscal",
+      "Sí, a petición del querellante, cumpliéndose los requisitos",
+      "Solo de oficio",
+      "Solo con acuerdo del defensor"
+     ],
+     1,
+     "El juez no puede decretarla de oficio, pero sí a petición del Ministerio Público o del querellante (art. 140)."
+    ],
+    [
+     "Un imputado por amenazas a su ex pareja queda libre. ¿Qué medida del art. 155 resguarda mejor a la víctima?",
+     [
+      "Arresto domiciliario nocturno",
+      "Prohibición de acercarse al ofendido",
+      "Firma mensual",
+      "Arraigo nacional"
+     ],
+     1,
+     "Es la cautelar personal general idónea para ese peligro específico."
+    ],
+    [
+     "El fiscal no formaliza al imputado, pero pide que se le prohíba salir del país. ¿Qué debe hacer el juez?",
+     [
+      "Decretarla",
+      "Rechazarla: las cautelares personales requieren formalización previa",
+      "Pedir informe policial",
+      "Derivar a la Corte"
+     ],
+     1,
+     "La formalización es requisito de las cautelares personales (arts. 140 y 155)."
+    ],
+    [
+     "Un imputado sostiene que lo mantienen preso sin haber sido puesto a disposición de ningún juez. ¿Qué acción procede ante el juez de garantía?",
+     [
+      "Recurso de hecho",
+      "Amparo del art. 95 CPP",
+      "Revisión",
+      "Nulidad procesal"
+     ],
+     1,
+     "El juez examina la legalidad de la privación y puede ordenar la libertad."
+    ]
+   ]
+  }
+ ]
+}{
+ "formato": 1,
+ "id": "procesal-penal",
+ "nombre": "Derecho Procesal Penal",
  "version": 4,
  "actualizado": "2026-12-11",
  "examen": "2026-12-17",
