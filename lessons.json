@@ -1,0 +1,1293 @@
+{
+ "version": 2,
+ "updated": "2026-12-11",
+ "lessons": [
+  {
+   "id": 1,
+   "title": "Investigación",
+   "sub": "Formalización, cierre y declaraciones",
+   "q": [
+    [
+     "¿Cuál es el plazo legal máximo para cerrar la investigación?",
+     [
+      "Dos años desde la formalización",
+      "Dos años desde la denuncia",
+      "Un año desde la formalización",
+      "Seis meses desde la primera actuación"
+     ],
+     0,
+     "Art. 247. Se suspende durante la suspensión condicional, el sobreseimiento temporal o desde que hay acuerdo reparatorio."
+    ],
+    [
+     "¿Por cuánto tiempo puede el fiscal decretar el secreto de actuaciones respecto de los intervinientes?",
+     [
+      "Hasta 10 días, sin prórroga",
+      "Hasta 40 días, ampliables por igual plazo una sola vez",
+      "Hasta 6 meses renovables",
+      "Mientras dure la investigación"
+     ],
+     1,
+     "Art. 182 inc. 3°. Nunca puede ser secreta la declaración del imputado ni las actuaciones en que intervino o tuvo derecho a intervenir."
+    ],
+    [
+     "¿Cuál NO es un efecto de la formalización (art. 233)?",
+     [
+      "Suspende la prescripción",
+      "Inicia el plazo de dos años del art. 247",
+      "El fiscal pierde la facultad de archivar provisionalmente",
+      "Produce cosa juzgada"
+     ],
+     3,
+     "La formalización es una comunicación del fiscal, no una decisión de fondo. Sus efectos son los otros tres."
+    ],
+    [
+     "Según la Corte Suprema hoy (Rol 48.438-2026), ¿qué suspende la prescripción?",
+     [
+      "La querella nominativa",
+      "Solo la formalización (o el requerimiento)",
+      "La denuncia",
+      "La solicitud de audiencia de formalización"
+     ],
+     1,
+     "Asimilar la querella sería analogía prohibida (art. 5° CPP). En 2017 la Corte había dicho lo contrario."
+    ],
+    [
+     "¿Cuándo puede la policía interrogar autónomamente al imputado?",
+     [
+      "Siempre que le lea sus derechos",
+      "Solo en presencia de su defensor",
+      "Nunca",
+      "Solo con autorización del juez"
+     ],
+     1,
+     "Art. 91. Sin defensor, debe declarar ante el fiscal o, si no es posible, la policía consigna sus dichos con autorización del fiscal."
+    ],
+    [
+     "Para apoyo de memoria (art. 332), ¿qué declaraciones anteriores NO pueden leerse?",
+     [
+      "Ante el fiscal",
+      "Ante el juez de garantía",
+      "Ante la policía",
+      "Ante el abogado asistente del fiscal"
+     ],
+     2,
+     "El art. 332 omite las declaraciones policiales, en línea con el art. 334."
+    ],
+    [
+     "¿Qué recurso procede contra la resolución que ADMITE una querella?",
+     [
+      "Apelación devolutiva",
+      "Apelación en ambos efectos",
+      "Ninguno: es inapelable",
+      "Nulidad"
+     ],
+     2,
+     "Art. 115. La que la declara inadmisible sí es apelable, en el solo efecto devolutivo."
+    ],
+    [
+     "¿Qué efecto NO produce la decisión de no perseverar?",
+     [
+      "Deja sin efecto la formalización",
+      "Obliga a revocar las cautelares",
+      "La prescripción sigue corriendo",
+      "Produce cosa juzgada"
+     ],
+     3,
+     "Es una decisión administrativa del fiscal. El querellante puede pedir forzar la acusación (art. 258)."
+    ],
+    [
+     "La reformalización (art. 229 bis) permite...",
+     [
+      "Agregar hechos nuevos y distintos",
+      "Modificar, complementar o precisar, respetando los elementos centrales",
+      "Reiniciar el plazo del art. 247",
+      "Cambiar al imputado"
+     ],
+     1,
+     "CS Rol 46.747-2026: agregar un hecho distinto excede el art. 229 bis y se corrige por amparo."
+    ],
+    [
+     "Cerrada la investigación, ¿qué plazo tiene el fiscal para acusar, pedir sobreseimiento o no perseverar?",
+     [
+      "3 días",
+      "5 días",
+      "10 días",
+      "15 días"
+     ],
+     2,
+     "Art. 248. También son 10 días para pedir la reapertura (art. 257)."
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "title": "Salidas alternativas",
+   "sub": "Oportunidad, archivo, SCP y acuerdos",
+   "q": [
+    [
+     "¿Qué principio consagra el art. 166 inc. 2°?",
+     [
+      "Oportunidad",
+      "Legalidad procesal",
+      "Objetividad",
+      "Congruencia"
+     ],
+     1,
+     "Conocido un hecho con caracteres de delito, el fiscal debe perseguirlo, salvo los casos legales."
+    ],
+    [
+     "¿Cuál es el requisito de pena para aplicar el principio de oportunidad (art. 170)?",
+     [
+      "Pena mínima que no exceda de presidio menor en su grado mínimo",
+      "Pena probable de hasta 3 años",
+      "Pena máxima de 5 años",
+      "Solo faltas"
+     ],
+     0,
+     "Además: que no comprometa gravemente el interés público y que no sea delito de funcionario en el ejercicio de sus funciones."
+    ],
+    [
+     "¿Qué diferencia al principio de oportunidad del archivo provisional?",
+     [
+      "El archivo requiere aprobación judicial",
+      "La oportunidad extingue la acción penal; el archivo no",
+      "El archivo procede solo en faltas",
+      "No hay diferencia"
+     ],
+     1,
+     "El archivo puede dejarse sin efecto si aparecen antecedentes; la oportunidad, firme, extingue la acción."
+    ],
+    [
+     "La suspensión condicional del procedimiento es un acuerdo entre...",
+     [
+      "Imputado y víctima",
+      "Fiscal e imputado",
+      "Fiscal y víctima",
+      "Juez e imputado"
+     ],
+     1,
+     "El acuerdo reparatorio, en cambio, es entre imputado y víctima."
+    ],
+    [
+     "¿Qué pena probable permite, como regla, la suspensión condicional?",
+     [
+      "Hasta 541 días",
+      "No superior a 3 años",
+      "No superior a 5 años",
+      "Cualquiera"
+     ],
+     1,
+     "Art. 237, y que el imputado no haya sido condenado previamente por crimen o simple delito ni tenga otra SCP vigente."
+    ],
+    [
+     "¿Qué tipo de control hace el juez al aprobar una suspensión condicional?",
+     [
+      "De mérito y conveniencia",
+      "De legalidad y voluntariedad",
+      "Ninguno",
+      "Solo de la pena"
+     ],
+     1,
+     "La Corte Suprema (Rol 41.311-2025) ha dicho que no revisa la conveniencia, sino los requisitos legales."
+    ],
+    [
+     "¿Respecto de qué hechos proceden los acuerdos reparatorios?",
+     [
+      "Cualquier delito",
+      "Bienes jurídicos disponibles de carácter patrimonial, lesiones menos graves y cuasidelitos",
+      "Solo faltas",
+      "Solo delitos sexuales"
+     ],
+     1,
+     "Art. 241. El juez puede rechazarlo si hay un interés público prevalente en la persecución."
+    ],
+    [
+     "¿Qué ocurre si se cumple el acuerdo reparatorio?",
+     [
+      "Se dicta condena",
+      "Sobreseimiento definitivo",
+      "Archivo provisional",
+      "Sobreseimiento temporal"
+     ],
+     1,
+     "Cumplido o garantizado, se extingue la responsabilidad penal y se sobresee definitivamente (art. 242)."
+    ],
+    [
+     "Para Carnevali, una respuesta restaurativa legítima exige...",
+     [
+      "Solo pago a la víctima",
+      "Responsabilización del autor y reparación genuina",
+      "Pena de cárcel",
+      "Acuerdo del fiscal"
+     ],
+     1,
+     "Lectura 6. Un acuerdo solo pecuniario, sin reconocimiento ni compromiso, no basta."
+    ],
+    [
+     "La facultad de no iniciar la investigación (art. 168) procede cuando...",
+     [
+      "Los hechos no son constitutivos de delito o la responsabilidad está extinguida",
+      "No hay pistas",
+      "El delito es leve",
+      "La víctima lo pide"
+     ],
+     0,
+     "Se ejerce antes de la intervención del juez y queda sujeta a control judicial y de la víctima."
+    ]
+   ]
+  },
+  {
+   "id": 3,
+   "title": "Etapa intermedia",
+   "sub": "Acusación, APJO y exclusión",
+   "q": [
+    [
+     "¿Cuántas causales de exclusión de prueba contempla el art. 276?",
+     [
+      "Dos",
+      "Tres",
+      "Cuatro",
+      "Seis"
+     ],
+     2,
+     "Impertinencia manifiesta, hechos públicos y notorios, efectos dilatorios e ilicitud."
+    ],
+    [
+     "¿Quién puede apelar del auto de apertura del juicio oral?",
+     [
+      "Cualquier interviniente",
+      "Solo la defensa",
+      "Solo el Ministerio Público, por exclusión de prueba ilícita",
+      "Nadie"
+     ],
+     2,
+     "Art. 277, en ambos efectos. La defensa debe esperar el recurso de nulidad (art. 373 a)."
+    ],
+    [
+     "¿Qué son las convenciones probatorias?",
+     [
+      "Acuerdos para dar por acreditados ciertos hechos",
+      "Acuerdos sobre la pena",
+      "Acuerdos para excluir prueba",
+      "Pactos con el juez"
+     ],
+     0,
+     "Art. 275: acuerdos entre intervinientes, aprobados por el juez, sobre hechos que no se discutirán en el juicio."
+    ],
+    [
+     "¿Puede el juez de garantía excluir prueba ilícita de oficio?",
+     [
+      "No, solo a petición de parte",
+      "Sí, el art. 276 dice que 'excluirá'",
+      "Solo si la víctima consiente",
+      "Solo en el juicio"
+     ],
+     1,
+     "La exclusión es imperativa."
+    ],
+    [
+     "¿Controla el juez de garantía el mérito de la acusación?",
+     [
+      "Sí, puede rechazarla por falta de fundamento",
+      "No: controla forma y prueba, no el mérito",
+      "Solo en delitos graves",
+      "Solo si lo pide la defensa"
+     ],
+     1,
+     "El CPP opta por un modelo acusatorio formal. El filtro de mérito es el 'fundamento serio' del fiscal."
+    ],
+    [
+     "¿La declaración de ilegalidad de la detención produce cosa juzgada sobre la exclusión de prueba?",
+     [
+      "Sí",
+      "No",
+      "Solo si la apela el fiscal",
+      "Depende del delito"
+     ],
+     1,
+     "Art. 132 inc. final: la exclusión se discute de nuevo en la audiencia de preparación."
+    ],
+    [
+     "Según López, ¿por qué debe excluirse la prueba ilícita antes del juicio?",
+     [
+      "Por economía procesal",
+      "Porque el juez que la conoce no puede suprimirla mentalmente",
+      "Porque lo exige la CADH",
+      "Porque el fiscal lo pide"
+     ],
+     1,
+     "Damaska: la mente humana no procesa información de manera compartimentalizada."
+    ],
+    [
+     "Hasta cuándo puede la víctima deducir acusación particular o adherir a la del fiscal?",
+     [
+      "Hasta 15 días antes de la audiencia de preparación",
+      "Hasta el juicio oral",
+      "Dentro de 3 días",
+      "Hasta la sentencia"
+     ],
+     0,
+     "Art. 261. Lo mismo vale para la demanda civil."
+    ],
+    [
+     "¿Qué es el auto de apertura del juicio oral?",
+     [
+      "La resolución que fija tribunal, acusación, prueba admitida y demás contenidos del juicio",
+      "La primera resolución del juicio",
+      "La acusación del fiscal",
+      "La sentencia"
+     ],
+     0,
+     "Art. 277. Es el único antecedente que recibe el tribunal de juicio oral (art. 281)."
+    ],
+    [
+     "Si hay vicios formales en la acusación, el juez...",
+     [
+      "Sobresee de inmediato",
+      "Ordena subsanarlos; si no se subsanan, puede llevar a sobreseimiento",
+      "Los ignora",
+      "Absuelve"
+     ],
+     1,
+     "Art. 270: si el fiscal no subsana, se decreta el sobreseimiento definitivo."
+    ]
+   ]
+  },
+  {
+   "id": 4,
+   "title": "La prueba",
+   "sub": "Valoración y estándar",
+   "q": [
+    [
+     "Los actos de investigación...",
+     [
+      "Fundan la sentencia",
+      "Justifican con probabilidad decisiones intermedias",
+      "Son prueba en el juicio",
+      "Los realiza el tribunal oral"
+     ],
+     1,
+     "Los actos de prueba, en cambio, fundan la sentencia con certeza."
+    ],
+    [
+     "¿Qué sistema de valoración rige en el CPP?",
+     [
+      "Prueba legal",
+      "Íntima convicción",
+      "Sana crítica",
+      "Libre arbitrio"
+     ],
+     2,
+     "Art. 297: libertad limitada por la lógica, las máximas de experiencia y los conocimientos científicos."
+    ],
+    [
+     "¿Qué motivo absoluto de nulidad protege la fundamentación de la sentencia?",
+     [
+      "Art. 374 a)",
+      "Art. 374 c)",
+      "Art. 374 e)",
+      "Art. 374 g)"
+     ],
+     2,
+     "Omisión de requisitos del art. 342 c), d) o e)."
+    ],
+    [
+     "Para Taruffo, las máximas de la experiencia...",
+     [
+      "Son siempre fiables",
+      "Suelen ser toscas generalizaciones y deben explicitarse",
+      "No pueden usarse",
+      "Son leyes científicas"
+     ],
+     1,
+     "Por eso deben hacerse explícitas en la sentencia para poder controlarlas."
+    ],
+    [
+     "¿Cuál es la lectura de la razón suficiente más útil para un recurso (CS Rol 2481-2019)?",
+     [
+      "Es inaplicable",
+      "Es solo deber de motivar",
+      "La prueba existe, dice lo que el fallo afirma y permite la inferencia",
+      "Es un problema de forma"
+     ],
+     2,
+     "Evita los saltos argumentativos."
+    ],
+    [
+     "Para la concepción racionalista, el estándar de prueba...",
+     [
+      "Mide la convicción del juez",
+      "Distribuye el riesgo de error",
+      "Es irrelevante",
+      "Solo rige en lo civil"
+     ],
+     1,
+     "Una condena errónea es peor que una absolución errónea."
+    ],
+    [
+     "Según Ferrer, para condenar debe...",
+     [
+      "Haber la mejor explicación disponible",
+      "Explicar coherentemente los datos y refutarse toda hipótesis plausible compatible con la inocencia",
+      "Haber confesión",
+      "Convencerse el juez"
+     ],
+     1,
+     "Rechaza la inferencia a la mejor explicación como estándar penal."
+    ],
+    [
+     "Para Accatino, ¿cómo se 'elimina' una hipótesis de la defensa?",
+     [
+      "Con prueba nueva que ella no puede explicar",
+      "Ignorándola",
+      "Con la convicción del juez",
+      "Por votación"
+     ],
+     0,
+     "Ej.: el video que muestra al acusado recibiendo las joyas elimina la tesis de que repelía el asalto."
+    ],
+    [
+     "¿Qué propuso Etcheberry respecto del estándar?",
+     [
+      "Bajarlo",
+      "Exigir unanimidad para condenar",
+      "Eliminarlo",
+      "Usar jurados"
+     ],
+     1,
+     "Si un juez duda fundadamente, hay duda razonable. Accatino responde que no resuelve la indeterminación."
+    ],
+    [
+     "¿Qué es la prueba anticipada?",
+     [
+      "Prueba que se rinde ante el juez de garantía cuando no podrá rendirse en el juicio",
+      "La prueba del fiscal",
+      "Prueba nueva en el juicio",
+      "Una convención probatoria"
+     ],
+     0,
+     "Arts. 191 y 280; Ley 21.057 para niños víctimas."
+    ]
+   ]
+  },
+  {
+   "id": 5,
+   "title": "Prueba ilícita",
+   "sub": "López y la regla de exclusión",
+   "q": [
+    [
+     "Para López, la prueba ilícita es la obtenida...",
+     [
+      "Con infracción de cualquier norma legal",
+      "Con inobservancia de garantías fundamentales durante la investigación",
+      "En el juicio oral",
+      "Por particulares"
+     ],
+     1,
+     "Concepción restrictiva. La infracción legal sin afectar garantías es prueba irregular."
+    ],
+    [
+     "¿Qué caso extendió la regla de exclusión a los estados en EE.UU.?",
+     [
+      "Weeks (1914)",
+      "Mapp v. Ohio (1961)",
+      "Boyd (1886)",
+      "Leon (1984)"
+     ],
+     1,
+     "Weeks la impuso en la jurisdicción federal."
+    ],
+    [
+     "¿Qué fundamento de la exclusión considera López reduccionista y abandonado?",
+     [
+      "Integridad judicial",
+      "Prevención",
+      "Confiabilidad",
+      "Debido proceso"
+     ],
+     2,
+     "Tolera toda infracción que no afecte la credibilidad de la prueba."
+    ],
+    [
+     "La teoría del fruto del árbol envenenado se formula clásicamente en...",
+     [
+      "Silverthorne Lumber (1920)",
+      "Nix v. Williams",
+      "Wolf v. Colorado",
+      "Rochin"
+     ],
+     0,
+     "La prueba así adquirida no puede usarse en absoluto."
+    ],
+    [
+     "¿Qué doctrina limita la exclusión si la prueba se habría descubierto igual por una investigación ya en curso?",
+     [
+      "Fuente independiente",
+      "Vínculo atenuado",
+      "Descubrimiento inevitable",
+      "Buena fe"
+     ],
+     2,
+     "Nix v. Williams (1984)."
+    ],
+    [
+     "La excepción de buena fe viene de...",
+     [
+      "United States v. Leon (1984)",
+      "Mapp v. Ohio",
+      "Nardone",
+      "Wong Sun"
+     ],
+     0,
+     "Droga incautada con una orden judicial que resultó inválida."
+    ],
+    [
+     "En CS Rol 678-07, ¿por qué se anuló el juicio?",
+     [
+      "Por falta de defensor",
+      "La policía entró al domicilio sin orden, consentimiento ni flagrancia",
+      "Por prueba nueva",
+      "Por veredicto tardío"
+     ],
+     1,
+     "La orden de detención se agotó con la detención: la entrada vulneró la inviolabilidad del hogar."
+    ],
+    [
+     "En CS Rol 1836-07 (la secretaria que copió un CD), la prueba obtenida después por la policía con orden judicial...",
+     [
+      "Se excluyó como derivada",
+      "No se consideró derivada",
+      "Se anuló el juicio entero",
+      "Se ignoró"
+     ],
+     1,
+     "Se obtuvo bajo control judicial: lógica de fuente independiente."
+    ],
+    [
+     "¿Quién dijo que 'nuestro gobierno es el potente y omnipresente profesor'?",
+     [
+      "Frankfurter en Rochin",
+      "Brandeis en Olmstead",
+      "Cardozo",
+      "Murphy en Wolf"
+     ],
+     1,
+     "Base del fundamento de integridad judicial."
+    ],
+    [
+     "¿Qué expresa la cita de Cardozo?",
+     [
+      "El criminal queda libre porque el policía se equivocó",
+      "La verdad no tiene precio",
+      "El juez es la boca de la ley",
+      "Más vale prevenir"
+     ],
+     0,
+     "Es el mejor argumento de quienes defienden la eficacia de la prueba ilícita."
+    ]
+   ]
+  },
+  {
+   "id": 6,
+   "title": "Juicio oral",
+   "sub": "Principios, prueba y sentencia",
+   "q": [
+    [
+     "¿Qué único antecedente recibe el tribunal de juicio oral?",
+     [
+      "La carpeta del fiscal",
+      "El auto de apertura",
+      "La formalización",
+      "El parte policial"
+     ],
+     1,
+     "Art. 281: garantía de imparcialidad."
+    ],
+    [
+     "¿Cuántas veces puede suspenderse el juicio, como regla?",
+     [
+      "Una",
+      "Dos",
+      "Tres",
+      "Ilimitadas"
+     ],
+     1,
+     "Arts. 282-283. Más de 10 días de suspensión impide continuarlo."
+    ],
+    [
+     "¿Cuándo pueden hacerse preguntas sugestivas al testigo propio?",
+     [
+      "Nunca",
+      "Siempre",
+      "Cuando es hostil (art. 330 bis)",
+      "Solo en el contrainterrogatorio de la defensa"
+     ],
+     2,
+     "Introducido por la Ley 21.694."
+    ],
+    [
+     "¿Qué recurso procede contra la resolución de una objeción?",
+     [
+      "Apelación",
+      "Reposición",
+      "Ninguno",
+      "Nulidad inmediata"
+     ],
+     2,
+     "Art. 290. Por eso hay que reclamar en el momento para preparar la nulidad."
+    ],
+    [
+     "¿Plazo máximo de redacción de la sentencia, como regla?",
+     [
+      "3 días",
+      "5 días",
+      "10 días",
+      "30 días"
+     ],
+     2,
+     "Más un día por cada dos de exceso si el juicio duró más de cinco días."
+    ],
+    [
+     "Si pasan dos días desde el vencimiento sin leer la sentencia...",
+     [
+      "No pasa nada",
+      "Se anula el juicio, salvo absolución",
+      "Se condena",
+      "Se reabre el debate"
+     ],
+     1,
+     "Art. 344."
+    ],
+    [
+     "Si el tribunal ve posible una calificación jurídica no debatida, debe...",
+     [
+      "Aplicarla igual",
+      "Reabrir el debate",
+      "Absolver",
+      "Remitir al fiscal"
+     ],
+     1,
+     "Art. 341 inc. final: congruencia y contradicción."
+    ],
+    [
+     "Para Wigmore, el contrainterrogatorio es...",
+     [
+      "Una formalidad",
+      "La mejor máquina de la verdad jamás inventada",
+      "Un abuso",
+      "Prescindible"
+     ],
+     1,
+     "Núcleo del principio de contradicción."
+    ],
+    [
+     "¿Quién tiene la última palabra en el juicio?",
+     [
+      "El fiscal",
+      "El querellante",
+      "El acusado",
+      "El defensor"
+     ],
+     2,
+     "Art. 338."
+    ],
+    [
+     "¿Pueden los jueces hacer preguntas a los testigos?",
+     [
+      "Libremente",
+      "Solo para aclarar sus dichos",
+      "Nunca",
+      "Solo el presidente"
+     ],
+     1,
+     "Art. 329. Excederse puede infringir la imparcialidad y fundar nulidad."
+    ]
+   ]
+  },
+  {
+   "id": 7,
+   "title": "Procedimientos especiales",
+   "sub": "Simplificado, abreviado y lecturas",
+   "q": [
+    [
+     "¿Qué determina el procedimiento aplicable?",
+     [
+      "La pena legal en abstracto",
+      "La pena requerida en concreto por el fiscal",
+      "La víctima",
+      "El juez"
+     ],
+     1,
+     "Por eso el fiscal concentra mucho poder."
+    ],
+    [
+     "Pena requerida máxima para el procedimiento abreviado:",
+     [
+      "5 años",
+      "10 años de presidio mayor en su grado mínimo",
+      "Presidio menor en su grado mínimo",
+      "Cualquiera"
+     ],
+     1,
+     "Art. 406, ampliado por la Ley 21.694."
+    ],
+    [
+     "En el abreviado, ¿puede el juez imponer una pena mayor a la requerida?",
+     [
+      "Sí",
+      "No",
+      "Solo si hay agravantes",
+      "Solo con querellante"
+     ],
+     1,
+     "Art. 412. Tampoco puede fundar la condena solo en la aceptación de los hechos."
+    ],
+    [
+     "¿Qué recurso procede contra la sentencia del abreviado?",
+     [
+      "Nulidad",
+      "Apelación",
+      "Ninguno",
+      "Casación"
+     ],
+     1,
+     "Art. 414, en ambos efectos."
+    ],
+    [
+     "En el simplificado, si el imputado admite responsabilidad (art. 395)...",
+     [
+      "Se hace juicio igual",
+      "Se dicta sentencia inmediata sin superar la pena pedida",
+      "Se archiva",
+      "Se suspende"
+     ],
+     1,
+     "Si no la admite, se va a juicio simplificado."
+    ],
+    [
+     "El procedimiento monitorio se aplica a...",
+     [
+      "Faltas con solo multa",
+      "Simples delitos",
+      "Crímenes",
+      "Delitos de acción privada"
+     ],
+     0,
+     "Pagando dentro de 15 días hay rebaja."
+    ],
+    [
+     "Para Langbein, el plea bargaining se parece a...",
+     [
+      "Un contrato civil",
+      "La tortura medieval",
+      "El jurado",
+      "La casación"
+     ],
+     1,
+     "Ambos renuncian a probar y presionan para obtener la confesión."
+    ],
+    [
+     "¿Qué caso usa Langbein para mostrar a alguien que se declara culpable afirmando su inocencia?",
+     [
+      "Santobello",
+      "North Carolina v. Alford",
+      "Mapp",
+      "Leon"
+     ],
+     1,
+     "Lo compara con la carta del burgomaestre de Bamberg torturado."
+    ],
+    [
+     "Según Duce, ¿qué error aparece con frecuencia en las revisiones acogidas?",
+     [
+      "Error de pena",
+      "Suplantación de identidad",
+      "Prescripción",
+      "Incompetencia"
+     ],
+     1,
+     "Y problemas de calidad de la defensa en delitos menores."
+    ],
+    [
+     "¿Qué porcentaje aproximado de sentencias en EE.UU. viene de declaraciones de culpabilidad?",
+     [
+      "50%",
+      "75%",
+      "95%",
+      "20%"
+     ],
+     2,
+     "Dato que motiva el estudio de Duce."
+    ]
+   ]
+  },
+  {
+   "id": 8,
+   "title": "Recursos",
+   "sub": "Apelación, nulidad, revisión",
+   "q": [
+    [
+     "¿Son apelables las resoluciones del tribunal de juicio oral?",
+     [
+      "Sí",
+      "No (art. 364)",
+      "Solo la sentencia",
+      "Solo las cautelares"
+     ],
+     1,
+     "Fundamento: la inmediación."
+    ],
+    [
+     "¿Qué resoluciones del juez de garantía son apelables (art. 370)?",
+     [
+      "Todas",
+      "Las que terminan o suspenden el procedimiento por más de 30 días, o si la ley lo dice",
+      "Ninguna",
+      "Solo las sentencias"
+     ],
+     1,
+     "Ej.: prisión preventiva (art. 149)."
+    ],
+    [
+     "¿Ante quién se conoce la causal del art. 373 a)?",
+     [
+      "Corte de Apelaciones",
+      "Corte Suprema",
+      "Tribunal oral",
+      "Juez de garantía"
+     ],
+     1,
+     "Infracción sustancial de garantías."
+    ],
+    [
+     "Plazo para interponer el recurso de nulidad:",
+     [
+      "5 días",
+      "10 días",
+      "15 días",
+      "30 días"
+     ],
+     2,
+     "Desde la notificación de la sentencia."
+    ],
+    [
+     "¿Suspende el recurso de nulidad la sentencia?",
+     [
+      "Siempre",
+      "Solo la condenatoria",
+      "Nunca",
+      "Solo la absolutoria"
+     ],
+     1,
+     "Art. 379."
+    ],
+    [
+     "¿Qué es preparar el recurso (art. 377)?",
+     [
+      "Pagar consignación",
+      "Haber reclamado oportunamente del vicio",
+      "Pedir audiencia",
+      "Anunciarlo en el juicio"
+     ],
+     1,
+     "Con excepciones, como los vicios en la sentencia."
+    ],
+    [
+     "Si se acoge la nulidad, ¿qué es lo normal?",
+     [
+      "Sentencia de reemplazo",
+      "Nuevo juicio ante tribunal no inhabilitado",
+      "Absolución",
+      "Archivo"
+     ],
+     1,
+     "La sentencia de reemplazo procede solo en hipótesis favorables al acusado (art. 385)."
+    ],
+    [
+     "¿Qué declaró inaplicable el TC según Escobar?",
+     [
+      "El art. 373 a)",
+      "El art. 387 inc. 2°",
+      "El art. 364",
+      "El art. 277"
+     ],
+     1,
+     "Deja sin recurso al condenado en el segundo juicio si el primero fue condenatorio."
+    ],
+    [
+     "La revisión procede contra...",
+     [
+      "Cualquier sentencia",
+      "Sentencias condenatorias firmes",
+      "Absoluciones",
+      "Autos"
+     ],
+     1,
+     "En cualquier tiempo, ante la Corte Suprema (art. 473)."
+    ],
+    [
+     "¿Puede la Corte Suprema rechazar de plano una revisión?",
+     [
+      "Sí, por mayoría",
+      "Sí, solo por unanimidad",
+      "No",
+      "Solo el pleno"
+     ],
+     1,
+     "Art. 476."
+    ]
+   ]
+  },
+  {
+   "id": 9,
+   "title": "Amparo",
+   "sub": "Art. 95 CPP y art. 21 CPR",
+   "q": [
+    [
+     "¿Qué controla el amparo, a diferencia de la apelación?",
+     [
+      "El mérito",
+      "La existencia de fundamentación",
+      "La pena",
+      "La prueba"
+     ],
+     1,
+     "CS Rol 15.648-2025 (caso Monsalve)."
+    ],
+    [
+     "¿Procede el amparo del art. 95 contra una privación ordenada por resolución judicial?",
+     [
+      "Sí",
+      "No: se impugna por los medios procesales ante el tribunal que la dictó",
+      "Solo si es ilegal",
+      "Solo en faltas"
+     ],
+     1,
+     "Queda a salvo el art. 21 CPR."
+    ],
+    [
+     "¿Qué artículo exige expresar 'claramente' los antecedentes de la prisión preventiva?",
+     [
+      "Art. 140",
+      "Art. 143",
+      "Art. 149",
+      "Art. 155"
+     ],
+     1,
+     "Base del estándar reforzado de fundamentación."
+    ],
+    [
+     "¿Basta un veredicto condenatorio no firme para fundar la prisión preventiva?",
+     [
+      "Sí",
+      "No, según la Corte Suprema",
+      "Solo en crímenes",
+      "Solo con querellante"
+     ],
+     1,
+     "Es una de las hipótesis típicas de amparos acogidos."
+    ],
+    [
+     "En el caso Mery, ¿qué hizo la Corte Suprema?",
+     [
+      "Rechazó el amparo",
+      "Anuló el allanamiento e incautación por falta de motivación",
+      "Ordenó prisión preventiva",
+      "Remitió al TC"
+     ],
+     1,
+     "El amparo cubre afectaciones directas y consecuenciales de la libertad."
+    ],
+    [
+     "En el caso Huneeus, ¿qué se declaró ilegal?",
+     [
+      "Una detención",
+      "La interceptación de comunicaciones de una testigo sin cumplir el art. 222",
+      "Un abreviado",
+      "Una reformalización"
+     ],
+     1,
+     "Se eliminaron las diligencias derivadas."
+    ],
+    [
+     "En el caso Junaeb, ¿qué debe hacer el juez al autorizar extraer un celular?",
+     [
+      "Nada especial",
+      "Fijar plazo, ordenar eliminar lo irrelevante y resolver sobre devolución",
+      "Prohibir la extracción",
+      "Entregar el celular a la víctima"
+     ],
+     1,
+     "Riley v. California y el derecho alemán a la integridad de los sistemas informáticos."
+    ],
+    [
+     "En el caso Factop, ¿por qué se acogió el amparo?",
+     [
+      "Porque la Corte de Apelaciones revocó una SCP con una agravante no alegada",
+      "Por detención ilegal",
+      "Por prescripción",
+      "Por falta de defensor"
+     ],
+     0,
+     "Ultra petita y vulneración del principio acusatorio."
+    ],
+    [
+     "¿Qué vía se usó para declarar prescrita la acción en el Rol 48.438-2026?",
+     [
+      "Nulidad",
+      "Amparo",
+      "Revisión",
+      "Apelación"
+     ],
+     1,
+     "Mantener un proceso por una acción prescrita amenaza la libertad."
+    ],
+    [
+     "¿Ante qué tribunal se deduce el amparo constitucional?",
+     [
+      "Juez de garantía",
+      "Corte de Apelaciones, con apelación a la Suprema",
+      "Tribunal Constitucional",
+      "Tribunal oral"
+     ],
+     1,
+     "Art. 21 CPR."
+    ]
+   ]
+  },
+  {
+   "id": 10,
+   "title": "Repaso del parcial",
+   "sub": "Sistemas, sujetos y cautelares",
+   "q": [
+    [
+     "Para Damaska, en el Estado reactivo el proceso es...",
+     [
+      "Un instrumento de políticas",
+      "Una contienda entre partes",
+      "Secreto",
+      "Escrito"
+     ],
+     1,
+     "En el activista, es un instrumento para implementar políticas."
+    ],
+    [
+     "¿Qué lectura es escéptica del jurado?",
+     [
+      "Blanco y otros",
+      "Nieva",
+      "Duce",
+      "Riego"
+     ],
+     1,
+     "Blanco y otros lo defienden, y prefieren el modelo clásico."
+    ],
+    [
+     "El control de identidad preventivo (art. 12 Ley 20.931)...",
+     [
+      "Requiere indicio",
+      "No requiere indicio y no permite registro",
+      "Dura 8 horas",
+      "Aplica a menores"
+     ],
+     1,
+     "Solo mayores de 18, máximo una hora."
+    ],
+    [
+     "Para Manzini, la presunción de inocencia es...",
+     [
+      "Un derecho fundamental",
+      "Burdamente paradójica e irracional",
+      "Una regla de juicio",
+      "Una garantía absoluta"
+     ],
+     1,
+     "El interés del proceso es represivo."
+    ],
+    [
+     "Para Ferrajoli, la prisión preventiva...",
+     [
+      "Es legítima",
+      "Debe desaparecer",
+      "Es una pena",
+      "Es inevitable"
+     ],
+     1,
+     "El peligro de fuga se debe en gran parte al temor a la propia prisión preventiva."
+    ],
+    [
+     "¿Quién puede pedir la prisión preventiva?",
+     [
+      "El juez de oficio",
+      "El Ministerio Público o el querellante",
+      "La policía",
+      "Solo la víctima"
+     ],
+     1,
+     "Además requiere formalización y audiencia."
+    ],
+    [
+     "Plazo para presentar al detenido en flagrancia ante el juez:",
+     [
+      "12 horas",
+      "24 horas",
+      "48 horas",
+      "5 días"
+     ],
+     1,
+     "La policía informa al fiscal dentro de 12 horas (art. 131)."
+    ],
+    [
+     "Según la Ley 21.845, el 'tiempo inmediato' de la flagrancia si detiene la policía es...",
+     [
+      "12 horas",
+      "24 horas",
+      "48 horas",
+      "72 horas"
+     ],
+     1,
+     "48 si detiene la Autoridad Marítima, 12 si detiene otra persona."
+    ],
+    [
+     "¿En qué cuarto momento de la jurisprudencia del TC se encuentra la acción de la víctima?",
+     [
+      "Víctima por sobre el fiscal",
+      "Primacía de la oficialidad",
+      "Equilibrio",
+      "Retorno al Rol 815"
+     ],
+     1,
+     "Desde el Rol 13.269-22."
+    ],
+    [
+     "Para Horvitz, el control de identidad del art. 85 es...",
+     [
+      "Una garantía",
+      "La antigua detención por sospecha renovada",
+      "Inofensivo",
+      "Una medida cautelar"
+     ],
+     1,
+     "Lectura 4: el proceso penal de prevención de peligros."
+    ]
+   ]
+  },
+  {
+   "id": 11,
+   "title": "Desafío final",
+   "sub": "Mezcla de toda la materia",
+   "q": [
+    [
+     "Un policía relata en juicio lo que el imputado le confesó sin defensor ni autorización del fiscal. Eso es...",
+     [
+      "Prueba válida",
+      "Prueba ilícita (CS 2009)",
+      "Prueba irregular",
+      "Prueba anticipada"
+     ],
+     1,
+     "Infracción de los arts. 91 y 93 y del art. 19 N° 3 CPR."
+    ],
+    [
+     "El fiscal no formaliza y el querellante quiere acusar. Hoy, según el TC...",
+     [
+      "Puede acusar solo",
+      "No puede acusar sin formalización previa",
+      "Puede pedir revisión",
+      "Debe ir a la Corte Suprema"
+     ],
+     1,
+     "Cuarto momento: primacía de la oficialidad. Puede usar el art. 186."
+    ],
+    [
+     "La defensa no logró excluir prueba ilícita en la APJO. ¿Qué hace?",
+     [
+      "Apela",
+      "Espera y recurre de nulidad por el art. 373 a)",
+      "Pide revisión",
+      "Nada"
+     ],
+     1,
+     "El art. 277 solo da apelación al Ministerio Público."
+    ],
+    [
+     "El tribunal condena con un razonamiento que da por probado algo que la prueba no dice. Vía:",
+     [
+      "Art. 374 e)",
+      "Art. 374 a)",
+      "Revisión",
+      "Apelación"
+     ],
+     0,
+     "Infracción del art. 342 c) en relación con el art. 297."
+    ],
+    [
+     "El imputado en abreviado alega que lo presionaron. ¿Qué artículo exige verificar la voluntariedad?",
+     [
+      "Art. 406",
+      "Art. 409",
+      "Art. 412",
+      "Art. 414"
+     ],
+     1,
+     "El juez debe verificar que el acuerdo se prestó con conocimiento y libremente."
+    ],
+    [
+     "La prisión preventiva se decretó con frases de estilo. Además de apelar, se puede...",
+     [
+      "Pedir revisión",
+      "Deducir amparo por falta de fundamentación",
+      "Pedir nulidad",
+      "Nada"
+     ],
+     1,
+     "Control de fundamentación, no de mérito."
+    ],
+    [
+     "En el juicio, el fiscal intenta leer el parte policial. La defensa objeta por...",
+     [
+      "Art. 334",
+      "Art. 276",
+      "Art. 341",
+      "Art. 387"
+     ],
+     0,
+     "Prohibición de leer registros de la policía y del Ministerio Público."
+    ],
+    [
+     "Una absolución anulada termina en un segundo juicio que condena. ¿Hay recurso?",
+     [
+      "No",
+      "Sí: el art. 387 inc. 2° lo permite",
+      "Solo revisión",
+      "Solo amparo"
+     ],
+     1,
+     "El problema que analiza Escobar es el caso inverso."
+    ],
+    [
+     "Distinción central entre denuncia y querella:",
+     [
+      "La denuncia se hace ante el juez",
+      "La querella convierte al querellante en interviniente",
+      "La denuncia es escrita",
+      "No hay diferencia"
+     ],
+     1,
+     "El denunciante no adquiere derecho a intervenir (art. 178)."
+    ],
+    [
+     "La cautela de garantías del art. 10 puede llevar a...",
+     [
+      "Condena",
+      "Suspensión del procedimiento (sobreseimiento temporal)",
+      "Prisión preventiva",
+      "Abreviado"
+     ],
+     1,
+     "Si las medidas no bastan para evitar una afectación sustancial."
+    ]
+   ]
+  }
+ ]
+}
