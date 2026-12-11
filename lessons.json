@@ -1,5 +1,5 @@
 {
- "version": 2,
+ "version": 3,
  "updated": "2026-12-11",
  "lessons": [
   {
@@ -1286,6 +1286,486 @@
      ],
      1,
      "Si las medidas no bastan para evitar una afectación sustancial."
+    ]
+   ]
+  },
+  {
+   "id": 12,
+   "title": "Casos I · Investigación y salidas",
+   "sub": "Resolución de casos",
+   "section": "casos",
+   "q": [
+    [
+     "Carabineros detienen en flagrancia a Pedro por un robo. En el furgón, sin defensor, le preguntan dónde dejó el celular robado; Pedro indica una casa vecina, donde lo encuentran. En el juicio, el fiscal ofrece la declaración del carabinero sobre lo que dijo Pedro. ¿Qué debe alegar la defensa?",
+     [
+      "Nada: la confesión espontánea siempre es válida",
+      "Que la declaración se obtuvo infringiendo el art. 91 y es prueba ilícita; y discutir el celular como prueba derivada",
+      "Que el carabinero es testigo de oídas y por eso es inadmisible",
+      "Que debe leerse el parte policial en vez del testimonio"
+     ],
+     1,
+     "Sin defensor ni autorización del fiscal, el interrogatorio policial infringe el art. 91 (CS 2009). El celular es prueba derivada: el fiscal podría alegar descubrimiento inevitable o fuente independiente."
+    ],
+    [
+     "El Servicio de Impuestos Internos se querelló nominativamente contra Ana en 2022 por hechos de 2018, con plazo de prescripción de 5 años. El fiscal nunca formaliza. En 2024 la citan a declarar como imputada. ¿Qué vía y argumento tiene la defensa?",
+     [
+      "Ninguno: la querella suspendió la prescripción",
+      "Amparo constitucional: solo la formalización suspende la prescripción, por lo que la acción prescribió",
+      "Recurso de nulidad contra la querella",
+      "Pedir revisión de la querella"
+     ],
+     1,
+     "Es el caso del Rol 48.438-2026: la Corte Suprema acogió el amparo porque ni la querella nominativa ni la solicitud de formalización suspenden la prescripción."
+    ],
+    [
+     "Formalizado por lesiones a su pareja, Juan es reformalizado meses después agregándole maltrato habitual por hechos de años anteriores. ¿Qué puede hacer la defensa?",
+     [
+      "Nada, el art. 229 bis permite cualquier cambio",
+      "Alegar que se agregan hechos nuevos y distintos, lo que excede el art. 229 bis, vía amparo",
+      "Pedir sobreseimiento definitivo inmediato",
+      "Apelar la formalización original"
+     ],
+     1,
+     "La reformalización solo permite modificar, complementar o precisar respetando los elementos centrales (CS Rol 14.376-2025 y Rol 46.747-2026). Para hechos distintos se requiere nueva formalización."
+    ],
+    [
+     "Un imputado sin condenas previas, formalizado por hurto con pena probable de 541 días, acuerda con el fiscal una suspensión condicional. El querellante se opone porque quiere una condena. ¿Qué resuelve el juez?",
+     [
+      "Debe rechazarla porque el querellante se opone",
+      "Puede aprobarla si se cumplen los requisitos del art. 237; el querellante es oído y puede apelar",
+      "Debe consultar al fiscal regional",
+      "Debe derivar el caso a juicio oral"
+     ],
+     1,
+     "La oposición del querellante no es vinculante. El juez controla legalidad y voluntariedad, no mérito (CS Rol 41.311-2025)."
+    ],
+    [
+     "Vicente rayó el auto de su vecino (daños simples) y acuerda con él pagarle la reparación. El fiscal se opone porque Vicente tiene muchas causas similares. ¿Qué puede hacer el juez?",
+     [
+      "Aprobar siempre, porque la víctima consiente",
+      "Rechazar el acuerdo si existe un interés público prevalente en la continuación de la persecución",
+      "Rechazarlo porque los daños no admiten acuerdo",
+      "Exigir confesión de Vicente"
+     ],
+     1,
+     "Art. 241 inc. 3°: la reiteración de hechos similares es justamente un ejemplo de interés público prevalente."
+    ],
+    [
+     "El fiscal comunica la decisión de no perseverar en un caso de estafa antes de formalizar a nadie. La víctima querellante quiere seguir. ¿Qué puede hacer?",
+     [
+      "Nada",
+      "Pedir al juez que la autorice a acusar (art. 258), aunque hoy el TC exige formalización previa",
+      "Recurrir de nulidad",
+      "Pedir sobreseimiento"
+     ],
+     1,
+     "El forzamiento de la acusación es el instrumento legal, pero según el cuarto momento del TC el querellante no puede acusar sin formalización previa; puede pedir al juez que fije plazo para formalizar (art. 186)."
+    ],
+    [
+     "La investigación de un robo lleva 25 meses desde la formalización y el fiscal no la cierra. ¿Qué puede pedir el defensor?",
+     [
+      "Que el juez aperciba al fiscal; si no cierra, sobreseimiento definitivo",
+      "Prisión preventiva del fiscal",
+      "Nulidad de la formalización",
+      "Que se reformalice"
+     ],
+     0,
+     "Art. 247: apercibimiento, plazo de 2 días, comunicación al fiscal regional y, si no cierra o no acusa en plazo, sobreseimiento definitivo."
+    ],
+    [
+     "La policía, investigando un tráfico de drogas, quiere fotografiar a escondidas el interior de una bodega cerrada con una cámara oculta. ¿Qué necesita?",
+     [
+      "Nada: las fotografías son facultad general del fiscal",
+      "Autorización judicial conforme al art. 226 (captación subrepticia en lugar cerrado)",
+      "Solo la orden del fiscal",
+      "Consentimiento del dueño"
+     ],
+     1,
+     "Las fotos abiertas son facultad del fiscal (art. 181), pero la captación subrepticia en lugares cerrados es medida intrusiva del art. 226 (Ley 21.577)."
+    ]
+   ]
+  },
+  {
+   "id": 13,
+   "title": "Casos II · Intermedia y prueba",
+   "sub": "Resolución de casos",
+   "section": "casos",
+   "q": [
+    [
+     "En la audiencia de preparación, la defensa pide excluir un arma porque se encontró al entrar a la casa sin orden ni consentimiento, cumpliendo solo una orden de detención por otro caso. ¿Qué resuelve el juez?",
+     [
+      "La admite: había orden de detención",
+      "La excluye por inobservancia de garantías (inviolabilidad del hogar), art. 276 inc. 3°",
+      "La admite pero con menor valor",
+      "La remite al tribunal oral"
+     ],
+     1,
+     "CS Rol 678-07: la orden de detención se agota con la detención y no autoriza la entrada y registro."
+    ],
+    [
+     "El juez excluye por ilícita la grabación clave del fiscal. ¿Qué puede hacer el Ministerio Público?",
+     [
+      "Nada",
+      "Apelar del auto de apertura, en ambos efectos (art. 277)",
+      "Recurrir de nulidad de inmediato",
+      "Reponer ante el tribunal oral"
+     ],
+     1,
+     "Es la única apelación que admite el auto de apertura."
+    ],
+    [
+     "El juez NO excluye una prueba que la defensa considera ilícita. ¿Qué hace la defensa?",
+     [
+      "Apela del auto de apertura",
+      "Deja constancia y, si hay condena, recurre de nulidad por el art. 373 a)",
+      "Pide amparo ante el tribunal oral",
+      "Nada"
+     ],
+     1,
+     "El art. 277 no da apelación a la defensa: su vía es la nulidad."
+    ],
+    [
+     "La secretaria de un empresario copia sin permiso archivos de su computador personal en la oficina y los entrega al fiscal, quien luego obtiene orden judicial y la policía incauta el computador. ¿Qué prueba se excluye?",
+     [
+      "Toda",
+      "La copia entregada por la secretaria; lo incautado con orden judicial no se considera derivado",
+      "Ninguna, porque la obtuvo un particular",
+      "Solo lo incautado por la policía"
+     ],
+     1,
+     "CS Rol 1836-07: la oficina reservada es 'hogar'; lo obtenido luego bajo control judicial se trató como independiente."
+    ],
+    [
+     "El fiscal quiere que una testigo que se va a vivir al extranjero declare antes del juicio. ¿Qué debe pedir?",
+     [
+      "Que se lea su declaración ante la policía en el juicio",
+      "Prueba anticipada ante el juez de garantía",
+      "Una convención probatoria",
+      "Nada: declarará por escrito"
+     ],
+     1,
+     "Arts. 191 y 280. Luego su registro puede leerse en el juicio (art. 331 a)."
+    ],
+    [
+     "En el juicio, la única prueba de participación es un carabinero que relata lo que le dijo un coimputado que nunca declaró en el juicio. ¿Qué argumento usa la defensa en la clausura?",
+     [
+      "Que el testimonio es inadmisible",
+      "Que el testimonio de oídas, sin posibilidad de contrainterrogar a la fuente, no basta para superar la duda razonable",
+      "Que el carabinero mintió",
+      "Que debe leerse el parte"
+     ],
+     1,
+     "TJOP La Serena 2003: se valoró como insuficiente por falta de contradicción."
+    ],
+    [
+     "El tribunal condena diciendo que 'la víctima es creíble porque las mujeres no mienten sobre estos hechos', sin otra razón. ¿Qué vicio hay?",
+     [
+      "Ninguno",
+      "Uso de una máxima de experiencia que es un prejuicio, sin fundamentación suficiente: art. 374 e) en relación con los arts. 297 y 342 c)",
+      "Incompetencia",
+      "Falta de publicidad"
+     ],
+     1,
+     "Taruffo advierte que las máximas de experiencia a menudo son generalizaciones toscas o prejuicios."
+    ],
+    [
+     "La defensa plantea que el acusado empuñaba el arma para repeler el asalto a la joyería. El fiscal presenta un video donde recibe las joyas de la vendedora. Según Accatino, ¿qué ocurre con la hipótesis de la defensa?",
+     [
+      "Queda refutada",
+      "Queda eliminada: la prueba nueva es incompatible con ella",
+      "Sigue en pie como duda razonable",
+      "Es una hipótesis ad hoc"
+     ],
+     1,
+     "Eliminar es aportar un dato que la hipótesis no puede explicar; refutar es mostrar que no ocurrió algo que debía ocurrir si fuera cierta."
+    ]
+   ]
+  },
+  {
+   "id": 14,
+   "title": "Casos III · Juicio oral y especiales",
+   "sub": "Resolución de casos",
+   "section": "casos",
+   "q": [
+    [
+     "Durante el juicio, el testigo de cargo dice no recordar. El fiscal lee su declaración prestada ante Carabineros para refrescarle la memoria. ¿Qué hace la defensa?",
+     [
+      "Nada, es lícito",
+      "Objeta: el art. 332 solo permite leer declaraciones ante el fiscal, su asistente o el juez",
+      "Pide la nulidad de inmediato",
+      "Pide suspender el juicio"
+     ],
+     1,
+     "Las declaraciones policiales no sirven ni para apoyo de memoria."
+    ],
+    [
+     "El fiscal presenta un testigo propio que, al declarar, se muestra abiertamente favorable al acusado. ¿Qué puede hacer?",
+     [
+      "Nada",
+      "Pedir que se lo declare hostil y formular preguntas sugestivas (art. 330 bis)",
+      "Retirar el testimonio",
+      "Leer su declaración anterior"
+     ],
+     1,
+     "El art. 330 bis (Ley 21.694) permite preguntas sugestivas al testigo propio hostil."
+    ],
+    [
+     "Acusado por homicidio calificado, en la deliberación el tribunal estima que es homicidio simple. Nadie lo debatió. ¿Qué debe hacer?",
+     [
+      "Condenar por simple sin más",
+      "Reabrir el debate para que las partes discutan la recalificación (art. 341 inc. final)",
+      "Absolver",
+      "Remitir al fiscal"
+     ],
+     1,
+     "Así se respeta la congruencia y la contradicción. Omitirlo puede fundar nulidad (art. 374 f)."
+    ],
+    [
+     "El veredicto condenatorio se comunicó, pero la sentencia no se leyó y pasaron 2 días desde el vencimiento del plazo de redacción. ¿Qué ocurre?",
+     [
+      "Se lee después sin consecuencias",
+      "Se produce la nulidad del juicio (art. 344), salvo que fuera absolutoria",
+      "Se dicta sentencia de reemplazo",
+      "Se conmuta la pena"
+     ],
+     1,
+     "Es una sanción automática por incumplir el plazo de lectura."
+    ],
+    [
+     "Un juez del tribunal se ausentó media mañana del juicio y luego participó en la sentencia. ¿Qué recurso y causal?",
+     [
+      "Apelación",
+      "Nulidad por el motivo absoluto del art. 374 a): falta de presencia ininterrumpida",
+      "Revisión",
+      "Amparo"
+     ],
+     1,
+     "La inmediación exige la presencia ininterrumpida de los jueces (art. 284)."
+    ],
+    [
+     "El fiscal pide 7 años por robo con violencia y ofrece abreviado. El querellante acusó por robo con homicidio pidiendo presidio perpetuo y se opone. ¿Procede la oposición?",
+     [
+      "No, el querellante nunca puede oponerse",
+      "Sí: su calificación es sustancialmente distinta y la pena pedida excede el límite del art. 406 (art. 408)",
+      "Sí, siempre que haya víctima",
+      "Solo si el juez lo estima conveniente"
+     ],
+     1,
+     "La oposición solo procede en esa hipótesis."
+    ],
+    [
+     "En un abreviado, el único antecedente de participación es la aceptación del imputado. ¿Qué debe hacer el juez?",
+     [
+      "Condenar",
+      "Absolver o rechazar el abreviado: la condena no puede fundarse solo en la aceptación (art. 412)",
+      "Pedir más pruebas a la policía",
+      "Suspender el procedimiento"
+     ],
+     1,
+     "Además, debe verificar que los antecedentes sean suficientes (art. 410)."
+    ],
+    [
+     "En un simplificado por hurto falta, el imputado admite responsabilidad. El fiscal había pedido multa; el juez cree que corresponde prisión. ¿Qué puede imponer?",
+     [
+      "Prisión",
+      "Como máximo la pena pedida por el fiscal (art. 395)",
+      "Lo que pida el querellante",
+      "Nada: debe hacer juicio"
+     ],
+     1,
+     "La admisión de responsabilidad fija el techo de la pena en lo requerido."
+    ]
+   ]
+  },
+  {
+   "id": 15,
+   "title": "Casos IV · Recursos y amparo",
+   "sub": "Resolución de casos",
+   "section": "casos",
+   "q": [
+    [
+     "El juez de garantía decreta prisión preventiva diciendo solo que 'concurren los requisitos del art. 140'. La defensa apeló y perdió. ¿Qué más puede hacer?",
+     [
+      "Nada",
+      "Amparo constitucional por falta de fundamentación (art. 143; CS Rol 37.976-2025)",
+      "Revisión",
+      "Recurso de nulidad"
+     ],
+     1,
+     "El amparo controla la existencia de fundamentación, no el mérito."
+    ],
+    [
+     "El tribunal oral condena; la defensa estima que el tribunal infringió el derecho a defensa al impedirle contrainterrogar. ¿Ante quién recurre y en qué plazo?",
+     [
+      "Corte de Apelaciones, 5 días",
+      "Corte Suprema, 15 días, por el art. 373 a) (o motivo absoluto del art. 374 c)",
+      "Corte Suprema, 30 días",
+      "Tribunal oral, 3 días"
+     ],
+     1,
+     "Si se invocan conjuntamente 373 a) y 374 c), conoce la Corte Suprema (art. 376)."
+    ],
+    [
+     "Un hombre fue condenado por homicidio y está preso. Años después la 'víctima' aparece viva. ¿Qué acción procede?",
+     [
+      "Recurso de nulidad",
+      "Revisión ante la Corte Suprema (art. 473 b), en cualquier tiempo",
+      "Apelación",
+      "Amparo"
+     ],
+     1,
+     "Si se acredita la inocencia, sentencia de reemplazo e indemnización por error judicial (art. 19 N° 7 i)."
+    ],
+    [
+     "Un condenado descubre que lo procesaron con su identidad por delitos que cometió otra persona que dio su nombre. ¿Qué acción procede?",
+     [
+      "Ninguna",
+      "Revisión por hecho o documento nuevo (art. 473 d)",
+      "Recurso de hecho",
+      "Nulidad procesal"
+     ],
+     1,
+     "Es la hipótesis típica de suplantación que estudia Duce."
+    ],
+    [
+     "Condenado en primer juicio, Mario obtuvo nulidad; en el segundo juicio vuelve a ser condenado con graves vicios. El art. 387 inc. 2° le niega recurso. ¿Qué puede hacer?",
+     [
+      "Nada",
+      "Requerir inaplicabilidad ante el Tribunal Constitucional (Escobar)",
+      "Apelar",
+      "Pedir revisión"
+     ],
+     1,
+     "El TC ha declarado inaplicable el art. 387 inc. 2° por vulnerar la igualdad y el debido proceso."
+    ],
+    [
+     "El juez autorizó extraer todo el contenido del celular de un testigo, sin límites de tiempo ni materia. ¿Qué puede pedir el afectado?",
+     [
+      "Nada",
+      "Amparo para que se limite la extracción, se elimine lo irrelevante y se resuelva la devolución",
+      "Revisión",
+      "Nulidad del juicio"
+     ],
+     1,
+     "Caso Junaeb (2026), con Riley v. California como referencia."
+    ],
+    [
+     "El juez de garantía declara inadmisible la apelación del fiscal contra una resolución que sí era apelable. ¿Qué recurso tiene el fiscal?",
+     [
+      "Nulidad",
+      "Recurso de hecho dentro de 3 días ante la Corte de Apelaciones (verdadero recurso de hecho)",
+      "Reposición",
+      "Amparo"
+     ],
+     1,
+     "Art. 369."
+    ],
+    [
+     "Se acoge un recurso de nulidad porque el hecho no era delito. ¿Qué debe hacer la Corte?",
+     [
+      "Ordenar un nuevo juicio",
+      "Dictar sentencia de reemplazo absolutoria (art. 385)",
+      "Remitir al fiscal",
+      "Rebajar la pena"
+     ],
+     1,
+     "La sentencia de reemplazo procede en tres hipótesis favorables al acusado."
+    ]
+   ]
+  },
+  {
+   "id": 16,
+   "title": "Casos V · Policía y cautelares",
+   "sub": "Resolución de casos (materia del parcial)",
+   "section": "casos",
+   "q": [
+    [
+     "Carabineros controlan la identidad de un joven de 19 años en la calle 'porque andaba nervioso' y revisan su mochila, donde encuentran droga. ¿Qué argumenta la defensa?",
+     [
+      "Nada: es control preventivo",
+      "No había indicio objetivo (art. 85) y el control preventivo no permite registro; la droga es prueba ilícita",
+      "Que es menor de edad",
+      "Que la droga no era suya"
+     ],
+     1,
+     "La Corte Suprema exige un indicio objetivo y verificable, no una sospecha."
+    ],
+    [
+     "Diez horas después de un robo, un vecino reconoce al autor en la calle, todavía con los objetos robados, y lo retiene hasta que llega Carabineros. ¿Hubo flagrancia?",
+     [
+      "No, porque no detuvo la policía",
+      "Sí: cualquier persona puede detener en flagrancia, y si detiene un particular el 'tiempo inmediato' es de 12 horas (Ley 21.845)",
+      "No, porque pasaron más de 4 horas",
+      "Solo si hubo violencia"
+     ],
+     1,
+     "Art. 130 y Ley 21.845: 24 horas si detiene la policía, 48 si la Autoridad Marítima y 12 si otra persona."
+    ],
+    [
+     "Un detenido en flagrancia es presentado al juez 30 horas después de la detención. ¿Qué debe declarar el juez?",
+     [
+      "Nada",
+      "Ilegal la detención, por exceder 24 horas (art. 131)",
+      "Ampliar la detención",
+      "Prisión preventiva automática"
+     ],
+     1,
+     "La declaración de ilegalidad no produce cosa juzgada sobre la exclusión de prueba."
+    ],
+    [
+     "El fiscal pide prisión preventiva solo porque el delito tiene pena de crimen, sin otros antecedentes de necesidad de cautela. ¿Qué argumento usa la defensa?",
+     [
+      "Que no procede porque es crimen",
+      "Que faltan antecedentes calificados de necesidad de cautela (art. 140 c) y que debe preferirse una cautelar menos gravosa (proporcionalidad)",
+      "Que la prisión preventiva es inconstitucional",
+      "Que el juez no puede decretarla"
+     ],
+     1,
+     "Además debe explicar por qué las medidas del art. 155 no bastan."
+    ],
+    [
+     "El querellante pide prisión preventiva, pero el fiscal no la solicita. ¿Puede el juez decretarla?",
+     [
+      "No, solo puede pedirla el fiscal",
+      "Sí, a petición del querellante, cumpliéndose los requisitos",
+      "Solo de oficio",
+      "Solo con acuerdo del defensor"
+     ],
+     1,
+     "El juez no puede decretarla de oficio, pero sí a petición del Ministerio Público o del querellante (art. 140)."
+    ],
+    [
+     "Un imputado por amenazas a su ex pareja queda libre. ¿Qué medida del art. 155 resguarda mejor a la víctima?",
+     [
+      "Arresto domiciliario nocturno",
+      "Prohibición de acercarse al ofendido",
+      "Firma mensual",
+      "Arraigo nacional"
+     ],
+     1,
+     "Es la cautelar personal general idónea para ese peligro específico."
+    ],
+    [
+     "El fiscal no formaliza al imputado, pero pide que se le prohíba salir del país. ¿Qué debe hacer el juez?",
+     [
+      "Decretarla",
+      "Rechazarla: las cautelares personales requieren formalización previa",
+      "Pedir informe policial",
+      "Derivar a la Corte"
+     ],
+     1,
+     "La formalización es requisito de las cautelares personales (arts. 140 y 155)."
+    ],
+    [
+     "Un imputado sostiene que lo mantienen preso sin haber sido puesto a disposición de ningún juez. ¿Qué acción procede ante el juez de garantía?",
+     [
+      "Recurso de hecho",
+      "Amparo del art. 95 CPP",
+      "Revisión",
+      "Nulidad procesal"
+     ],
+     1,
+     "El juez examina la legalidad de la privación y puede ordenar la libertad."
     ]
    ]
   }
