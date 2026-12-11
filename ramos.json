@@ -1,0 +1,16 @@
+{
+ "formato": 1,
+ "actualizado": "2026-12-11",
+ "ramos": [
+  {
+   "id": "procesal-penal",
+   "nombre": "Derecho Procesal Penal",
+   "archivo": "ramos/procesal-penal.json",
+   "version": 4,
+   "color": "#14213d",
+   "acento": "#e9a23b",
+   "icono": "mazo",
+   "examen": "2026-12-17"
+  }
+ ]
+}
