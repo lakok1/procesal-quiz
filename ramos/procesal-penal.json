@@ -2,8 +2,8 @@
  "formato": 1,
  "id": "procesal-penal",
  "nombre": "Derecho Procesal Penal",
- "version": 5,
- "actualizado": "2026-12-11",
+ "version": 6,
+ "actualizado": "2026-12-12",
  "examen": "2026-12-17",
  "color": "#14213d",
  "acento": "#e9a23b",
@@ -1319,6 +1319,1277 @@
  ],
  "evaluaciones": [
   {
+   "id": 17,
+   "titulo": "Sistemas procesales",
+   "sub": "Parcial · Acusatorio, inquisitivo, mixto y Damaska",
+   "tipo": "unidad",
+   "preguntas": [
+    [
+     "En el sistema acusatorio histórico, ¿quién ejerce la jurisdicción?",
+     [
+      "Tribunales populares: asambleas o jurados de ciudadanos",
+      "Jueces funcionarios delegados del monarca",
+      "Un juez de instrucción profesional",
+      "El Ministerio Público"
+     ],
+     0,
+     "En el acusatorio deciden los ciudadanos como pares del acusado, y sin acusador no hay proceso. Los jueces delegados son propios del inquisitivo."
+    ],
+    [
+     "En el sistema inquisitivo, la confesión era...",
+     [
+      "Un medio de defensa del imputado",
+      "Prueba sin valor si no la ratificaba un jurado",
+      "La reina de las pruebas, lo que legitimó la tortura",
+      "Inadmisible sin la presencia de un defensor"
+     ],
+     2,
+     "El imputado era objeto de persecución y fuente de prueba. La confesión como reina de las pruebas legitimó la tortura para obtenerla."
+    ],
+    [
+     "¿Qué sistema de valoración de la prueba rige en el modelo inquisitivo?",
+     [
+      "Íntima convicción",
+      "Sana crítica",
+      "Libre convicción con fundamentación",
+      "Prueba legal o tasada"
+     ],
+     3,
+     "La ley fijaba el valor de cada medio (por ejemplo, dos testigos hábiles). Paradójicamente, nació como garantía frente al arbitrio del juez delegado."
+    ],
+    [
+     "¿Por qué la sentencia del sistema inquisitivo es fundada e impugnable?",
+     [
+      "Porque el pueblo soberano debe poder revisarla",
+      "Porque el juez delegado rinde cuentas a quien le delegó el poder",
+      "Porque así lo exigía la Carta Magna",
+      "Porque la dicta un jurado que debe motivar"
+     ],
+     1,
+     "La apelación nace como devolución de la jurisdicción al delegante. En el acusatorio, en cambio, la sentencia es un escrutinio de votos, infundado e inimpugnable."
+    ],
+    [
+     "El sistema inquisitivo reformado o mixto surge con...",
+     [
+      "Las Siete Partidas",
+      "La Carta Magna de 1215",
+      "El Código de Instrucción Criminal francés de 1808",
+      "La ley española de enjuiciamiento de 1852"
+     ],
+     2,
+     "El código napoleónico de 1808 combina instrucción a cargo de un juez con un juicio oral y un acusador estatal distinto del juez."
+    ],
+    [
+     "Según Riego y Duce, el Código de Procedimiento Penal chileno de 1906 era...",
+     [
+      "Inquisitivo, no mixto, porque nunca tuvo juicio oral, público y contradictorio",
+      "Mixto, como sostenía Fontecilla",
+      "Acusatorio, por influencia de la ley española de 1882",
+      "Adversarial, aunque escrito"
+     ],
+     0,
+     "Siguió la ley española de 1852 y no la de 1882, que ya era mixta. Calificarlo de mixto es un error de la doctrina tradicional."
+    ],
+    [
+     "¿Qué reforma de 1927 profundizó el carácter inquisitivo del sistema antiguo?",
+     [
+      "La creación del juez de instrucción",
+      "La introducción del sumario secreto",
+      "La eliminación de la prueba tasada",
+      "La supresión de los promotores fiscales de primera instancia (DFL 426)"
+     ],
+     3,
+     "Desde entonces el mismo juez investigaba, dictaba el auto acusatorio y fallaba: se concentraron las funciones de acusar y decidir."
+    ],
+    [
+     "La cátedra asocia cuatro fenómenos a la obsolescencia de la clasificación tradicional. ¿Qué institución corresponde a la «privatización del derecho penal»?",
+     [
+      "El principio de oportunidad",
+      "La suspensión condicional del procedimiento",
+      "Los acuerdos reparatorios",
+      "La exclusión de la prueba ilícita"
+     ],
+     2,
+     "Limitación de lo punible = oportunidad; crítica a la cárcel = suspensión condicional; privatización = acuerdos reparatorios; derechos humanos = exclusión de prueba."
+    ],
+    [
+     "En el modelo de Damaska, ¿qué rasgo es propio del proceso del Estado activista?",
+     [
+      "Las partes controlan el proceso y aportan la prueba",
+      "Las reglas procedimentales son adjetivas: ceden ante el resultado correcto",
+      "Se admiten soluciones transaccionales",
+      "El abogado es un asistente leal solo a su cliente"
+     ],
+     1,
+     "En el Estado activista el proceso implementa políticas; en el reactivo el procedimiento equitativo es en sí mismo lo que legitima la decisión."
+    ],
+    [
+     "¿Qué institución chilena expresa un rasgo reactivo en términos de Damaska?",
+     [
+      "El procedimiento abreviado",
+      "El principio de legalidad del art. 166",
+      "El deber de objetividad del fiscal",
+      "La investigación de oficio del art. 172"
+     ],
+     0,
+     "Las soluciones negociadas (oportunidad, acuerdos reparatorios, abreviado) son reactivas. La persecución obligatoria y la objetividad del fiscal son activistas."
+    ],
+    [
+     "¿Dónde comenzó a regir la reforma procesal penal el 16 de diciembre de 2000?",
+     [
+      "En la Región Metropolitana",
+      "En Coquimbo y La Araucanía",
+      "En todo el país simultáneamente",
+      "En Antofagasta y Valparaíso"
+     ],
+     1,
+     "La entrada en vigencia fue gradual y culminó el 16 de junio de 2005 en la Región Metropolitana. Rige solo para hechos posteriores (art. 483 CPP)."
+    ],
+    [
+     "Según Maier, ¿qué logro del siglo XX para reducir el encarcelamiento preventivo no recoge el CPP chileno?",
+     [
+      "La cesura del juicio",
+      "El principio de oportunidad",
+      "La caución económica",
+      "Límites temporales absolutos a la prisión preventiva"
+     ],
+     3,
+     "El CPP no fija un máximo absoluto: solo contempla revisiones periódicas (arts. 145 y 152)."
+    ]
+   ]
+  },
+  {
+   "id": 18,
+   "titulo": "Principios de la persecución",
+   "sub": "Parcial · Oficialidad, acusatorio, legalidad y oportunidad",
+   "tipo": "unidad",
+   "preguntas": [
+    [
+     "¿Cuál es la distinción entre principios y garantías que propone la cátedra?",
+     [
+      "Los principios son opciones políticas que no importan necesariamente garantías; las garantías son derechos fundamentales que limitan la persecución",
+      "Son sinónimos",
+      "Los principios están en la Constitución y las garantías en el CPP",
+      "Las garantías son opciones políticas del legislador"
+     ],
+     0,
+     "Infringir un principio no genera por sí solo un vicio invocable por el imputado. Infringir una garantía abre la nulidad, la exclusión de prueba y el art. 373 a)."
+    ],
+    [
+     "¿Qué principio trata la cátedra como una garantía implícita?",
+     [
+      "El de legalidad",
+      "El de oportunidad",
+      "El acusatorio, en su dimensión de separar investigación y decisión",
+      "El de oficialidad"
+     ],
+     2,
+     "Esa separación forma parte del derecho a un tribunal imparcial, según la jurisprudencia del TEDH."
+    ],
+    [
+     "¿Cuál es una «erosión» del principio de oficialidad en el inicio del procedimiento?",
+     [
+      "El deber de objetividad del fiscal",
+      "La acción penal pública previa instancia particular",
+      "La investigación de oficio del art. 172",
+      "La prisión preventiva"
+     ],
+     1,
+     "En la acción privada y en la previa instancia particular no puede procederse de oficio sin la voluntad del ofendido."
+    ],
+    [
+     "El principio de investigación oficial (verdad material) tiene como antítesis...",
+     [
+      "El principio dispositivo",
+      "El principio acusatorio",
+      "El principio de oportunidad",
+      "El principio de aportación de parte (verdad formal)"
+     ],
+     3,
+     "Ojo: el principio dispositivo es la antítesis de la oficialidad, no de la investigación oficial."
+    ],
+    [
+     "¿Rige el principio de investigación oficial en el juicio oral chileno?",
+     [
+      "Sí: el tribunal puede producir prueba de oficio",
+      "No: rige la aportación de parte y los jueces solo preguntan para aclarar (art. 329)",
+      "Solo en delitos de acción pública",
+      "Sí, pero solo respecto de la prueba pericial"
+     ],
+     1,
+     "La investigación oficial se manifiesta en la etapa de investigación, a cargo del fiscal con deber de objetividad. En el juicio, la prueba la aportan las partes."
+    ],
+    [
+     "¿Cómo se materializa la separación entre investigación y decisión en el tribunal de juicio oral?",
+     [
+      "No recibe la carpeta fiscal, solo el auto de apertura, y sus jueces están implicados si fueron jueces de garantía en el mismo caso",
+      "Sus jueces dirigen la investigación",
+      "Recibe la carpeta completa, pero no puede leerla",
+      "El fiscal no puede asistir al juicio"
+     ],
+     0,
+     "Arts. 281 CPP y 195 inc. final N° 3 COT."
+    ],
+    [
+     "El principio de legalidad procesal se descompone en...",
+     [
+      "Oficialidad y oportunidad",
+      "Imparcialidad e independencia",
+      "Promoción necesaria e irretractabilidad",
+      "Legalidad penal y tipicidad"
+     ],
+     2,
+     "Deber de iniciar y deber de sostener la persecución, sin suspenderla ni hacerla cesar salvo los casos legales (art. 166 inc. 2 CPP)."
+    ],
+    [
+     "Chile adopta un principio de oportunidad...",
+     [
+      "Libre, como en Estados Unidos",
+      "Reglado: la legalidad es la regla y la oportunidad una excepción definida por la ley",
+      "Inexistente: rige la legalidad absoluta",
+      "Entregado al juez de garantía"
+     ],
+     1,
+     "La ley fija los casos y condiciones de la oportunidad y la somete a controles."
+    ],
+    [
+     "¿Qué criterio de oportunidad ilustra el conductor ebrio que sufrió quemaduras en el 90% de su cuerpo?",
+     [
+      "Adecuación social",
+      "Importancia ínfima del hecho",
+      "Persecución del hecho más grave",
+      "Poena naturalis: ausencia de necesidad preventiva"
+     ],
+     3,
+     "El autor ya sufrió un mal que hace innecesaria la pena. Es un criterio de descriminalización."
+    ],
+    [
+     "El criterio de eficiencia «persecución del hecho más grave o del partícipe más importante» se recoge hoy en...",
+     [
+      "La cooperación eficaz (arts. 228 bis A y siguientes, Ley 21.694)",
+      "El archivo provisional",
+      "Los acuerdos reparatorios",
+      "La suspensión condicional"
+     ],
+     0,
+     "Los otros criterios de eficiencia son la probation (suspensión condicional), la privatización (acuerdos reparatorios) y la diversion."
+    ],
+    [
+     "Un juez del tribunal oral formula decenas de preguntas inductivas, y la presidenta declara que no pueden objetarse. ¿Por qué causal anuló la Corte de Copiapó (2007)?",
+     [
+      "Art. 373 b)",
+      "Art. 374 e)",
+      "Art. 374 c): se impidió al defensor ejercer sus facultades",
+      "Art. 374 a)"
+     ],
+     2,
+     "Las preguntas judiciales solo permiten aclarar, y los intervinientes deben poder controlarlas."
+    ],
+    [
+     "En el caso de la Corte Suprema de 2009, el juez completaba las respuestas de la víctima y pedía información nueva. ¿Por qué causal se anuló?",
+     [
+      "Art. 374 c)",
+      "Art. 373 a): el juez produjo prueba y comprometió su imparcialidad",
+      "Art. 374 b)",
+      "Art. 373 b)"
+     ],
+     1,
+     "Producir prueba es función exclusiva de las partes en un juicio de aportación de parte."
+    ]
+   ]
+  },
+  {
+   "id": 19,
+   "titulo": "Garantías",
+   "sub": "Parcial · Juez, defensa, inocencia y ne bis in idem",
+   "tipo": "unidad",
+   "preguntas": [
+    [
+     "Según el TEDH (Piersack, De Cubber), la imparcialidad objetiva se refiere a...",
+     [
+      "Si el juez tiene prejuicios personales probados",
+      "Si el juez ofrece garantías suficientes para excluir toda duda razonable, con independencia de su convicción personal",
+      "Si el juez fue nombrado por ley",
+      "Si el juez es independiente del Ejecutivo"
+     ],
+     1,
+     "Lo decisivo es la apariencia: la justicia no solo debe hacerse, sino parecer hecha."
+    ],
+    [
+     "¿Cuál es una causal de implicancia del art. 195 inc. final del COT?",
+     [
+      "Haber actuado el juez del tribunal oral como juez de garantía en el mismo procedimiento",
+      "Haber sido compañero de curso del fiscal",
+      "Tener más de 10 años de antigüedad",
+      "Haber fallado antes un caso similar"
+     ],
+     0,
+     "Recoge la doctrina De Cubber. También: haber sido fiscal o defensor en el mismo procedimiento, o haber acusado o defendido al mismo imputado en otro."
+    ],
+    [
+     "El derecho al juez natural tiene dos aspectos:",
+     [
+      "Independencia e imparcialidad",
+      "Oralidad y publicidad",
+      "Juicio previo y sentencia fundada",
+      "Prohibición de comisiones especiales y predeterminación legal del juez antes del hecho"
+     ],
+     3,
+     "Art. 19 N° 3 CPR y art. 2 CPP."
+    ],
+    [
+     "Según la pauta de la prueba parcial, ¿cuáles son las manifestaciones del derecho de defensa?",
+     [
+      "Ser oído; conocer la imputación; conocer los antecedentes y la prueba; correlación entre imputación y fallo; defensa técnica",
+      "Presunción de inocencia, ne bis in idem y plazo razonable",
+      "Juez natural, independiente e imparcial",
+      "Oralidad, publicidad e inmediación"
+     ],
+     0,
+     "La pauta exigía además el concepto y la distinción entre defensa material y técnica."
+    ],
+    [
+     "El derecho a ser oído (audiencia) comprende...",
+     [
+      "Solo el derecho a guardar silencio",
+      "Recurrir de nulidad y de apelación",
+      "Pedir diligencias y que se active la investigación, formular alegaciones, declarar como medio de defensa y guardar silencio",
+      "Ser juzgado por jurados"
+     ],
+     2,
+     "Arts. 93 c), d), e) y g), 98 y 183 CPP."
+    ],
+    [
+     "La imputación necesaria y la intimación forman parte del derecho a...",
+     [
+      "Ser oído",
+      "Conocer el contenido de la imputación",
+      "La defensa técnica",
+      "Un juicio público"
+     ],
+     1,
+     "La imputación necesaria exige un hecho concreto atribuido; la intimación es su comunicación, que se concreta sobre todo en la formalización (art. 229)."
+    ],
+    [
+     "La correlación entre imputación y fallo se concreta en que...",
+     [
+      "El juez puede condenar por hechos nuevos si se prueban",
+      "La defensa debe aceptar la calificación del fiscal",
+      "El fiscal puede acusar por cualquier hecho investigado",
+      "La acusación se limita a hechos y personas de la formalización (art. 259) y la sentencia no puede exceder la acusación (art. 341)"
+     ],
+     3,
+     "Es el principio de congruencia."
+    ],
+    [
+     "El derecho a defensa técnica comprende...",
+     [
+      "Designar un defensor de confianza, que el Estado designe uno y la presencia del defensor en las actuaciones",
+      "Solo el derecho a un defensor público",
+      "El derecho a no declarar",
+      "El derecho a recurrir"
+     ],
+     0,
+     "Arts. 8, 102 y 103 CPP; art. 19 N° 3 inc. 4 CPR; Ley 19.718. Su complemento es la defensa personal (material)."
+    ],
+    [
+     "Como regla de tratamiento, la presunción de inocencia...",
+     [
+      "Impone la carga de la prueba al Estado",
+      "Exige absolver en caso de duda",
+      "Exige tratar al imputado como inocente durante el proceso, lo que tensiona la prisión preventiva",
+      "Impide formalizar la investigación"
+     ],
+     2,
+     "Como regla de juicio, en cambio, impone la carga de la prueba al Estado y la absolución en caso de duda (art. 340)."
+    ],
+    [
+     "En el ne bis in idem, la identidad de objeto se refiere a...",
+     [
+      "La misma calificación jurídica",
+      "El mismo hecho histórico, con independencia de su calificación",
+      "El mismo tribunal",
+      "La misma víctima"
+     ],
+     1,
+     "Exige identidad de persona, objeto y causa. Protege frente a la persecución, no solo frente a la doble condena."
+    ],
+    [
+     "¿Qué elementos considera la Corte Interamericana para determinar un plazo razonable?",
+     [
+      "La pena probable y la edad del imputado",
+      "El número de testigos",
+      "La carga de trabajo del tribunal",
+      "La complejidad del asunto, la actividad procesal del interesado y la conducta de las autoridades judiciales"
+     ],
+     3,
+     "El CPP lo concreta con el plazo judicial para formalizar (186), el plazo judicial para cerrar (234) y el plazo legal de dos años (247)."
+    ],
+    [
+     "¿Cuál es un mecanismo preventivo de protección de garantías?",
+     [
+      "La nulidad procesal",
+      "El recurso de nulidad",
+      "La autorización judicial previa (art. 9)",
+      "La exclusión de prueba ilícita"
+     ],
+     2,
+     "Preventivos: autorización judicial previa y cautela de garantías (art. 10). Correctivos: nulidad procesal, exclusión de prueba y recurso de nulidad."
+    ],
+    [
+     "En Foster v. California (1969), la Corte Suprema de EE.UU. anuló la condena porque...",
+     [
+      "La rueda de reconocimiento fue tan sugestiva que hacía probable una identificación errónea",
+      "El imputado no tuvo abogado",
+      "Hubo tortura",
+      "El jurado no fue unánime"
+     ],
+     0,
+     "Ilustra el debido proceso como principio generador de reglas: los tribunales chilenos pueden crear reglas análogas vía art. 373 a)."
+    ]
+   ]
+  },
+  {
+   "id": 20,
+   "titulo": "La acción penal y civil",
+   "sub": "Parcial · Clases de acción, TC y acción civil",
+   "tipo": "unidad",
+   "preguntas": [
+    [
+     "Según la cátedra, el art. 83 inc. 2 CPR significa que el Ministerio Público tiene...",
+     [
+      "El monopolio de la acción penal",
+      "La exclusividad de la investigación, pero no de la acción penal",
+      "La exclusividad de la acción civil",
+      "Solo facultades de acusar"
+     ],
+     1,
+     "El ofendido y otras personas pueden ejercer igualmente la acción penal."
+    ],
+    [
+     "En sentido restringido, ejercer la acción penal consiste en...",
+     [
+      "Denunciar",
+      "Querellarse",
+      "Iniciar la investigación de oficio",
+      "Presentar acusación"
+     ],
+     3,
+     "En sentido amplio es dar inicio al procedimiento (denuncia o querella)."
+    ],
+    [
+     "¿El inicio de oficio de la investigación por el Ministerio Público es ejercicio de la acción penal?",
+     [
+      "No: es ejercicio de la función de investigar",
+      "Sí, en sentido restringido",
+      "Sí, en sentido amplio",
+      "Solo en delitos de acción privada"
+     ],
+     0,
+     "Así lo precisa la cátedra al analizar el art. 172 CPP."
+    ],
+    [
+     "¿Qué resolvió el TC en el Rol 815-07 (2008), primer momento de su jurisprudencia?",
+     [
+      "Que el querellante nunca puede acusar",
+      "Que el art. 259 es constitucional",
+      "Declaró inaplicable el art. 230 CPP: el fiscal no puede abstenerse de formalizar si no termina la investigación por otra vía legal",
+      "Que la víctima no tiene derecho a la acción"
+     ],
+     2,
+     "Fue el momento de la víctima por sobre el fiscal. Hoy rige el cuarto momento: primacía de la oficialidad."
+    ],
+    [
+     "Hoy, ante la inactividad del fiscal, ¿qué herramienta tiene el querellante según el TC?",
+     [
+      "Acusar sin formalización",
+      "Pedir al juez que fije al fiscal un plazo para formalizar (art. 186)",
+      "Formalizar él mismo",
+      "Recurrir de amparo"
+     ],
+     1,
+     "El TC sostiene que toda acusación debe ser precedida de formalización, y que el art. 186 no solo tutela al imputado."
+    ],
+    [
+     "¿Cuál de estos delitos es de acción penal privada?",
+     [
+      "Las lesiones menos graves",
+      "La violación de domicilio",
+      "Las amenazas del art. 296",
+      "La injuria"
+     ],
+     3,
+     "Art. 55 CPP: calumnia, injuria, injurias livianas, provocación a duelo y el matrimonio del menor sin consentimiento."
+    ],
+    [
+     "Las lesiones menos graves (art. 399 CP) son de acción...",
+     [
+      "Pública previa instancia particular",
+      "Privada",
+      "Pública",
+      "Mixta civil"
+     ],
+     0,
+     "Art. 54 CPP. La víctima debe a lo menos denunciar; luego se tramita como acción pública."
+    ],
+    [
+     "Un delito que normalmente es de acción privada se comete contra un menor de edad. ¿Qué acción procede?",
+     [
+      "Privada",
+      "Previa instancia particular",
+      "Pública",
+      "Ninguna"
+     ],
+     2,
+     "Art. 53 inc. 2 CPP."
+    ],
+    [
+     "¿Qué efecto tiene ejercer solo la acción civil respecto de un delito de acción privada?",
+     [
+      "Ninguno",
+      "Renuncia tácita a la acción penal (art. 66)",
+      "Suspende la prescripción",
+      "Convierte la acción en pública"
+     ],
+     1,
+     "La acción privada es renunciable, desistible y abandonable."
+    ],
+    [
+     "¿Quién puede iniciar la investigación por delitos tributarios con pena privativa de libertad?",
+     [
+      "Solo el SII, por denuncia o querella (o el CDE a requerimiento del Director)",
+      "Cualquier persona",
+      "El fiscal de oficio",
+      "La Contraloría"
+     ],
+     0,
+     "Art. 162 del Código Tributario: es una erosión de la oficialidad, criticada por los fiscales nacionales Abbott y Valencia."
+    ],
+    [
+     "¿Puede la víctima demandar en el proceso penal al empleador del imputado como tercero civilmente responsable?",
+     [
+      "Sí, siempre",
+      "Sí, si es querellante",
+      "Solo en el abreviado",
+      "No: esa acción es de competencia privativa del tribunal civil"
+     ],
+     3,
+     "En sede penal solo la víctima puede deducir la acción civil, y solo contra el imputado (art. 59)."
+    ],
+    [
+     "La acción civil es independiente de la penal. Eso significa que...",
+     [
+      "Se tramita siempre ante el juez civil",
+      "No puede deducirse en el proceso penal",
+      "La absolución penal no impide acoger la acción civil si es legalmente procedente (art. 67)",
+      "La condena penal obliga a acogerla"
+     ],
+     2,
+     "La absolución por duda razonable no excluye que el daño esté acreditado con un estándar civil."
+    ],
+    [
+     "¿Cuándo se presenta la demanda civil en el proceso penal?",
+     [
+      "Con la querella",
+      "Hasta 15 días antes de la audiencia de preparación del juicio oral; si la víctima es querellante, junto con su acusación o adhesión",
+      "Al cierre de la investigación",
+      "En el juicio oral"
+     ],
+     1,
+     "Arts. 60 y 261 CPP. El imputado la contesta conforme al art. 263."
+    ]
+   ]
+  },
+  {
+   "id": 21,
+   "titulo": "Sujetos procesales",
+   "sub": "Parcial · Tribunal, Ministerio Público, policía, defensa y víctima",
+   "tipo": "unidad",
+   "preguntas": [
+    [
+     "¿Cuál de estos sujetos NO es interviniente según el art. 12 CPP?",
+     [
+      "La víctima",
+      "El querellante",
+      "El defensor",
+      "La policía"
+     ],
+     3,
+     "Son intervinientes el fiscal, el imputado, el defensor, la víctima y el querellante. El tribunal decide y la policía es auxiliar del Ministerio Público."
+    ],
+    [
+     "¿Cómo se designa al Fiscal Nacional?",
+     [
+      "Por el Presidente, a propuesta en quina de la Corte Suprema y con acuerdo del Senado, por 8 años sin reelección",
+      "Por elección popular",
+      "Por la Corte Suprema directamente",
+      "Por el Senado a propuesta del Presidente, por 4 años"
+     ],
+     0,
+     "Lo asesora el Consejo General."
+    ],
+    [
+     "¿Cuándo puede el Fiscal Nacional asumir personalmente una investigación (art. 18 LOCMP)?",
+     [
+      "Cuando el fiscal adjunto lo pida",
+      "En todos los delitos de lesa humanidad",
+      "Cuando la investidura de los imputados o víctimas lo haga necesario para garantizar independencia y autonomía",
+      "Cuando el caso tiene connotación pública"
+     ],
+     2,
+     "El art. 19, en cambio, le permite designar un fiscal regional por la gravedad o complejidad del caso (ej. Codelco, caso Convenios)."
+    ],
+    [
+     "El principio de objetividad (art. 3 LOCMP y art. 77 CPP) obliga al fiscal a...",
+     [
+      "Acusar siempre que haya indicios",
+      "Investigar con igual celo lo que funda o agrava la responsabilidad y lo que la exime, extingue o atenúa",
+      "Representar los intereses de la víctima",
+      "Seguir las instrucciones del querellante"
+     ],
+     1,
+     "Por este deber, que el querellante no tiene, el TC subordina la acción del querellante a la formalización."
+    ],
+    [
+     "Según Horvitz, ¿cuál es la principal objeción al Ministerio Público autónomo (extrapoder)?",
+     [
+      "Su déficit de legitimidad democrática",
+      "Su dependencia del Ejecutivo",
+      "Su confusión con la judicatura",
+      "Su sometimiento a la lucha parlamentaria"
+     ],
+     0,
+     "Por eso lo crucial son los controles: político, procesal, jerárquico y ciudadano."
+    ],
+    [
+     "¿Qué puede hacer la policía sin orden previa (art. 83 CPP)?",
+     [
+      "Interrogar al imputado sin defensor",
+      "Iniciar investigaciones por su cuenta",
+      "Resguardar el sitio del suceso",
+      "Registrar un domicilio para buscar pruebas"
+     ],
+     2,
+     "También: auxiliar a la víctima, detener en flagrancia, identificar testigos y recibir denuncias."
+    ],
+    [
+     "¿Qué valor tiene en el juicio oral la declaración que el imputado prestó ante la policía?",
+     [
+      "Puede leerse para refrescar memoria",
+      "Ninguno, ni siquiera como ayuda memoria",
+      "Vale como prueba documental",
+      "Vale si el policía la ratifica"
+     ],
+     1,
+     "El art. 332 solo permite leer declaraciones ante el fiscal o el juez de garantía, y el art. 334 prohíbe incorporar registros policiales."
+    ],
+    [
+     "¿Qué ocurre si el defensor no está en una audiencia en que la ley exige su presencia, como la de prisión preventiva?",
+     [
+      "Nada, si el imputado consiente",
+      "Se suspende sin más efecto",
+      "La actuación es nula (art. 103)",
+      "El fiscal asume la defensa"
+     ],
+     2,
+     "En el juicio oral, su ausencia es además motivo absoluto de nulidad (art. 374 b)."
+    ],
+    [
+     "Para Carbonell y Vogt, la defensa penal pública es una exigencia estructural del sistema acusatorio porque...",
+     [
+      "Reduce los costos del sistema",
+      "Permite condenar más rápido",
+      "Reemplaza el control del juez",
+      "Compensa la asimetría frente a un persecutor técnico con recursos y policía (igualdad de armas)"
+     ],
+     3,
+     "Agregan que el interés en condenar solo a culpables y por procedimientos correctos es público."
+    ],
+    [
+     "Muere el ofendido. ¿Quién tiene preferencia para ser considerado víctima (art. 108)?",
+     [
+      "Los ascendientes",
+      "El cónyuge o conviviente civil y los hijos",
+      "Los hermanos",
+      "El conviviente no civil"
+     ],
+     1,
+     "Orden: cónyuge o conviviente civil e hijos; ascendientes; conviviente; hermanos; adoptado o adoptante. Una categoría excluye a las siguientes."
+    ],
+    [
+     "¿Cómo distingue Riego los dos movimientos de reconocimiento de la víctima?",
+     [
+      "El primero buscaba reparar y humanizar el proceso; el segundo, maximizar la persecución",
+      "Ambos buscaban aumentar las penas",
+      "El primero nace del TC y el segundo de la reforma",
+      "No los distingue"
+     ],
+     0,
+     "El segundo movimiento surge de ideas de sentido común, sin origen doctrinario, y la empiria no muestra que los querellantes aumenten la eficacia."
+    ],
+    [
+     "¿Hasta cuándo puede presentarse la querella?",
+     [
+      "Hasta la formalización",
+      "Hasta la audiencia de preparación del juicio oral",
+      "Hasta el juicio oral",
+      "Mientras el fiscal no declare cerrada la investigación"
+     ],
+     3,
+     "Art. 112 CPP."
+    ]
+   ]
+  },
+  {
+   "id": 22,
+   "titulo": "Control policial y detención",
+   "sub": "Parcial · Control de identidad, flagrancia y plazos",
+   "tipo": "unidad",
+   "preguntas": [
+    [
+     "¿Qué exige el control de identidad investigativo del art. 85 CPP?",
+     [
+      "Una orden del fiscal",
+      "Algún indicio: que cometió o intentó un delito o falta, se dispone a cometerlo, puede dar información útil o se encapucha",
+      "Ningún requisito",
+      "Que la persona sea mayor de edad"
+     ],
+     1,
+     "Procede también si hay antecedentes para inferir una orden de detención pendiente."
+    ],
+    [
+     "¿Cuánto puede durar como máximo el procedimiento de control de identidad del art. 85?",
+     [
+      "Una hora",
+      "Cuatro horas",
+      "Ocho horas, salvo indicios de que ocultó su identidad o dio una falsa",
+      "Veinticuatro horas"
+     ],
+     2,
+     "El texto original fijaba cuatro horas; las reformas lo elevaron a seis y luego a ocho."
+    ],
+    [
+     "¿Cuánto dura el control preventivo del art. 12 de la Ley 20.931?",
+     [
+      "Una hora, sin conducción a la unidad policial",
+      "Ocho horas",
+      "Cuatro horas",
+      "Lo necesario para identificar"
+     ],
+     0,
+     "No requiere indicio, pero tampoco autoriza registrar vestimentas ni llevar a la persona a la unidad."
+    ],
+    [
+     "Durante un control del art. 85, ¿necesita la policía un nuevo indicio para registrar vestimentas y equipaje?",
+     [
+      "Sí, siempre",
+      "Sí, salvo que el controlado consienta",
+      "Solo si es de noche",
+      "No: el art. 85 lo permite sin nuevo indicio"
+     ],
+     3,
+     "Así lo resolvió también la pauta del parcial (registro de la mochila: correcto)."
+    ],
+    [
+     "Caso del «saludo interrumpido» (CS 2021): ¿qué resolvió la mayoría?",
+     [
+      "Rechazó la nulidad",
+      "Validó el control por ser zona de venta de droga",
+      "Acogió la nulidad: interrumpir un saludo y meter la mano al bolsillo no es un indicio objetivable",
+      "Declaró que bastaba el nerviosismo"
+     ],
+     2,
+     "Que allí se vendiera droga era una conjetura. Aceptarla convertiría conductas neutras en sospechosas."
+    ],
+    [
+     "Caso del «pasamanos» (CS 2021, Festival de Viña): ¿qué resolvió la mayoría?",
+     [
+      "Rechazó la nulidad: entregar un envoltorio en la vía pública, en ese contexto, era indicio suficiente",
+      "Acogió la nulidad",
+      "Declaró ilegal el registro",
+      "Exigió orden judicial"
+     ],
+     0,
+     "El voto disidente sostuvo que la entrega era una conducta neutra y que solo el lugar y la época la volvían sospechosa."
+    ],
+    [
+     "Caso de la «denuncia anónima» (CS 2023): ¿qué resolvió la Corte?",
+     [
+      "Que la denuncia anónima siempre basta",
+      "Rechazó la nulidad",
+      "Que se necesitaba orden del fiscal",
+      "Acogió la nulidad: la denuncia anónima solo sirve si emana de datos certeros, y estar en una esquina es neutro"
+     ],
+     3,
+     "Además se infringió el deber de registrar la denuncia. Sin indicio ni flagrancia, toda la evidencia es ilícita."
+    ],
+    [
+     "¿Cuál de estas es una situación de flagrancia del art. 130 CPP?",
+     [
+      "Quien es señalado en una denuncia anónima tres días después",
+      "Quien aparece en un registro audiovisual cometiendo un delito al que la policía accede en tiempo inmediato",
+      "Quien tiene antecedentes penales",
+      "Quien huye al ver a la policía"
+     ],
+     1,
+     "Letra f), agregada por la Ley 20.931 de 2016."
+    ],
+    [
+     "Carabineros detienen a alguien en flagrancia. ¿En qué plazo deben informar al fiscal?",
+     [
+      "Dentro de 12 horas",
+      "Dentro de 24 horas",
+      "Dentro de 48 horas",
+      "Al día hábil siguiente"
+     ],
+     0,
+     "Art. 131 CPP. Luego el fiscal puede liberarlo u ordenar que sea conducido ante el juez dentro de 24 horas desde la detención."
+    ],
+    [
+     "En la audiencia de control, el fiscal no está en condiciones de formalizar. ¿Qué puede pedir?",
+     [
+      "La prisión preventiva sin formalizar",
+      "Que se suspenda la audiencia por un mes",
+      "Que el detenido vuelva a la comisaría",
+      "La ampliación de la detención hasta por 3 días (5 en asociaciones criminales, según la Ley 21.694)"
+     ],
+     3,
+     "Art. 132 CPP. Si el fiscal no asiste, el detenido debe ser liberado (el juez puede esperar hasta dos horas)."
+    ],
+    [
+     "¿Qué efecto tiene declarar ilegal una detención (art. 132)?",
+     [
+      "El imputado queda libre y no puede ser formalizado",
+      "Se excluye automáticamente toda la prueba",
+      "Impide ampliar la detención, pero no formalizar ni pedir cautelares, ni produce cosa juzgada para excluir prueba",
+      "Obliga a sobreseer"
+     ],
+     2,
+     "Horvitz critica que estas reglas vacían de efecto el control. La CADH (art. 7.6) asocia la ilegalidad a la libertad."
+    ],
+    [
+     "¿Puede la policía entrar sin orden a un lugar cerrado para detener en flagrancia?",
+     [
+      "Nunca",
+      "Sí, cuando está en actual persecución del individuo, dando aviso inmediato al fiscal",
+      "Sí, siempre que sea de día",
+      "Solo con consentimiento del dueño"
+     ],
+     1,
+     "Art. 129 CPP. Puede además registrar el lugar e incautar objetos vinculados al caso."
+    ],
+    [
+     "Según la cátedra (siguiendo la STC española 341/1993), la flagrancia constitucional exige...",
+     [
+      "Inmediatez de la acción, inmediatez personal y necesidad urgente",
+      "Orden judicial y testigos",
+      "Confesión del imputado",
+      "Que el delito tenga pena de crimen"
+     ],
+     0,
+     "Por eso cuestiona que un «tiempo inmediato» de 24 horas (Ley 21.845) respete el art. 19 N° 7 c) CPR."
+    ]
+   ]
+  },
+  {
+   "id": 23,
+   "titulo": "Medidas cautelares",
+   "sub": "Parcial · Principios, prisión preventiva y art. 155",
+   "tipo": "unidad",
+   "preguntas": [
+    [
+     "¿Qué dos presupuestos exige toda medida cautelar?",
+     [
+      "Formalización y acusación",
+      "Flagrancia y orden judicial",
+      "Fumus boni iuris y periculum in mora",
+      "Querella y demanda civil"
+     ],
+     2,
+     "En el CPP: presupuestos materiales (delito y participación) y necesidad de cautela."
+    ],
+    [
+     "Para la cátedra, la citación...",
+     [
+      "Es la cautelar más intensa",
+      "No es propiamente cautelar: es un límite a las medidas privativas de libertad en hechos de poca gravedad",
+      "Solo procede en crímenes",
+      "La decreta el fiscal sin control"
+     ],
+     1,
+     "Arts. 123 y 124 CPP. En faltas o delitos sin pena privativa ni restrictiva de libertad, solo procede la citación, salvo excepciones."
+    ],
+    [
+     "El juicio de necesidad del principio de proporcionalidad pregunta...",
+     [
+      "Si la medida es adecuada a su fin",
+      "Si la pena probable es privativa de libertad",
+      "Si el delito es grave",
+      "Si existe una medida menos gravosa igualmente eficaz"
+     ],
+     3,
+     "Idoneidad: ¿sirve para el fin? Necesidad: ¿hay algo menos gravoso? Proporcionalidad estricta: ¿se justifica ponderando intereses?"
+    ],
+    [
+     "¿En qué caso NO procede la prisión preventiva (art. 141)?",
+     [
+      "En delitos de acción privada",
+      "En delitos con pena de crimen",
+      "Si el imputado tiene una condena anterior",
+      "Si hay peligro de fuga"
+     ],
+     0,
+     "Tampoco procede si el delito tiene solo penas pecuniarias o privativas de derechos, ni si el imputado está cumpliendo una pena privativa de libertad (salvo excepciones)."
+    ],
+    [
+     "¿Cuándo se entiende especialmente que hay peligro de obstaculización de la investigación?",
+     [
+      "Cuando el imputado guarda silencio",
+      "Cuando el imputado tiene abogado privado",
+      "Ante sospecha grave y fundada de que destruirá u ocultará pruebas o inducirá a coimputados, testigos o peritos a informar falsamente",
+      "Cuando la investigación es compleja"
+     ],
+     2,
+     "Art. 140 inc. 2 CPP. La prisión debe ser indispensable para diligencias precisas y determinadas."
+    ],
+    [
+     "¿Qué criterio de peligro de fuga agregó la Ley 21.694 (2024)?",
+     [
+      "Tener antecedentes penales",
+      "Estar desempleado",
+      "Ser extranjero",
+      "Que se desconozca la identidad del imputado, carezca de documentos fidedignos o use documentos falsos"
+     ],
+     3,
+     "El peligro de fuga siempre autoriza el reemplazo por caución económica (art. 146)."
+    ],
+    [
+     "¿Por qué la cátedra cuestiona el «peligro para la seguridad de la sociedad»?",
+     [
+      "Porque en realidad es un peligro de reincidencia, un fin preventivo especial ajeno a la lógica cautelar",
+      "Porque no está en la ley",
+      "Porque solo aplica a delitos de drogas",
+      "Porque lo decreta el fiscal"
+     ],
+     0,
+     "El art. 19 N° 7 e) CPR lo admite, lo que acerca a Chile a lo que Horvitz llama un proceso de prevención de peligros."
+    ],
+    [
+     "¿Cuándo es obligatoria la revisión de oficio de la prisión preventiva?",
+     [
+      "Cada mes",
+      "A los seis meses desde el último debate y cuando dura la mitad de la pena esperable",
+      "Solo cuando lo pide el imputado",
+      "Al cierre de la investigación"
+     ],
+     1,
+     "Arts. 145 inc. 2 y 152 inc. 2 CPP. No existe un límite temporal absoluto."
+    ],
+    [
+     "La prisión preventiva puede reemplazarse por una caución económica cuando...",
+     [
+      "El delito es de acción privada",
+      "La víctima lo acepta",
+      "Se decretó por peligro para la sociedad",
+      "Se impuso o debiera imponerse solo para asegurar la comparecencia del imputado"
+     ],
+     3,
+     "Art. 146 CPP."
+    ],
+    [
+     "Un imputado por robo con violencia (art. 436) llega detenido y el juez niega la prisión preventiva. ¿Qué pasa?",
+     [
+      "Queda libre de inmediato",
+      "Queda libre salvo que la víctima se oponga",
+      "No puede ser liberado hasta que se ejecutoríe la resolución; el fiscal debe apelar verbalmente en la misma audiencia",
+      "Se suspende la audiencia una semana"
+     ],
+     2,
+     "Art. 149 inc. 2 CPP, para el catálogo de delitos graves (141, 142, 361, 362, 365 bis, 390, 391, 433, 436, 438, 440, armas y drogas)."
+    ],
+    [
+     "Las medidas cautelares reales buscan asegurar...",
+     [
+      "La comparecencia del imputado",
+      "Los efectos civiles de la sentencia; y si las pide la víctima, interrumpen la prescripción civil",
+      "La prueba del delito",
+      "El cumplimiento de la pena privativa"
+     ],
+     1,
+     "Art. 157 CPP: precautorias del CPC. No confundir con la incautación, que tiene fin probatorio."
+    ],
+    [
+     "En la legítima defensa privilegiada de policías (art. 124 bis, Ley Naín-Retamal), ¿qué medidas pueden decretarse?",
+     [
+      "Cualquier cautelar",
+      "Solo la prisión preventiva",
+      "Ninguna",
+      "Solo la citación, el arraigo nacional y la prohibición de acercarse a la víctima, salvo antecedentes calificados de delito"
+     ],
+     3,
+     "La cátedra lo ilustra con el caso de Punta Arenas, donde videos posteriores llevaron a formalizar a los carabineros."
+    ]
+   ]
+  },
+  {
+   "id": 24,
+   "titulo": "Lecturas del parcial",
+   "sub": "Parcial · Unidades I a IV de lecturas obligatorias",
+   "tipo": "unidad",
+   "preguntas": [
+    [
+     "Según Maier, el problema del proceso penal latinoamericano es...",
+     [
+      "Técnico",
+      "Presupuestario",
+      "Cultural y político",
+      "De formación de los jueces"
+     ],
+     2,
+     "Es un problema de definición del sistema político bajo el cual se quiere vivir."
+    ],
+    [
+     "¿Qué afirma la frase de Beling que cita Maier?",
+     [
+      "Que el derecho penal material no toca un pelo al delincuente, mientras el procesal se entiende con el hombre de carne y hueso",
+      "Que el proceso es un juego de partes",
+      "Que la pena es un mal necesario",
+      "Que el juez debe ser lego"
+     ],
+     0,
+     "Explica por qué los cambios políticos aparecen «a flor de piel» en el proceso penal."
+    ],
+    [
+     "Para Hassemer y Muñoz Conde, el derecho penal es...",
+     [
+      "Una forma de control social informal",
+      "La forma más intensa de control social formal",
+      "Una ciencia empírica",
+      "Equivalente a la criminología"
+     ],
+     1,
+     "El control informal lo ejercen la familia, la escuela o el trabajo; el formal, la policía, la fiscalía, los tribunales y la cárcel."
+    ],
+    [
+     "¿Qué exige Carnevali para que una respuesta restaurativa sea genuina?",
+     [
+      "Solo una disculpa del autor",
+      "Un pago en dinero",
+      "Que el Estado no intervenga",
+      "Responsabilización activa del autor (reconocimiento, compromiso de evitación y reparación onerosa) y reparación de la víctima no solo patrimonial"
+     ],
+     3,
+     "Siguiendo a Duff, las meras disculpas no bastan. Un acuerdo reparatorio puramente pecuniario difícilmente cumple su estándar."
+    ],
+    [
+     "¿Qué modelo de jurado prefieren Blanco y otros?",
+     [
+      "El escabinado",
+      "Un jurado de tres miembros que motive",
+      "El clásico: doce legos, unanimidad y veredicto inmotivado",
+      "Jueces elegidos por votación popular"
+     ],
+     2,
+     "Rechazan el escabinado porque los jueces profesionales tienden a imponerse a los legos."
+    ],
+    [
+     "¿Qué argumento usa Nieva contra el jurado?",
+     [
+      "Es imposible separar los hechos de su relevancia jurídica, y los legos creen en un saber «adivinatorio» para detectar mentiras",
+      "Que es demasiado caro",
+      "Que es inconstitucional en Chile",
+      "Que los jurados son corruptos"
+     ],
+     0,
+     "También rechaza la elección popular de jueces porque politiza la judicatura."
+    ],
+    [
+     "¿Qué paradoja chilena destaca Horvitz?",
+     [
+      "Alta delincuencia y baja encarcelación",
+      "Pocos fiscales y muchas condenas",
+      "Más presos preventivos que condenados",
+      "Cifras de delincuencia razonables, pero las mayores tasas de encarcelamiento de la región"
+     ],
+     3,
+     "Su tesis es que la demanda de seguridad legitima un proceso penal eficientista de prevención de peligros."
+    ],
+    [
+     "Según Hassemer y Muñoz Conde, el derecho penal moderno surge con...",
+     [
+      "El fortalecimiento de la víctima",
+      "La justicia restaurativa",
+      "La neutralización de la víctima",
+      "El jurado"
+     ],
+     2,
+     "Advierten que las tendencias «a favor de la víctima» son ambivalentes: algunas restringen garantías o endurecen penas."
+    ],
+    [
+     "Para Dei Vecchi, ¿cuál es el verdadero desafío a la concepción cautelar de la prisión preventiva?",
+     [
+      "La crítica conceptual de que no se distingue de la pena",
+      "La crítica normativa: el encarcelamiento cautelar, sea o no necesario, viola la libertad y el derecho a ser tratado como inocente",
+      "La crítica empírica de que no es necesario",
+      "La crítica histórica"
+     ],
+     1,
+     "Concluye que la carga de argumentar pesa sobre los jueces, que en la práctica solo repiten la concepción cautelar."
+    ],
+    [
+     "¿Qué crítica hace Ferrajoli al peligro de fuga como fundamento?",
+     [
+      "Es circular: la fuga la provoca el miedo a la prisión preventiva, no a la pena",
+      "Que no existe en delitos graves",
+      "Que lo resuelve la caución",
+      "Que es un fin legítimo"
+     ],
+     0,
+     "Para la obstaculización, propone una detención breve: «horas o al máximo días, pero no años»."
+    ],
+    [
+     "¿Qué sostienen Beccaria y Carrara sobre la prisión preventiva?",
+     [
+      "Que debe abolirse",
+      "Que es una pena anticipada legítima",
+      "Que la presunción de inocencia no existe",
+      "Que es compatible con la presunción de inocencia si sus fines son procesales y distintos de la pena"
+     ],
+     3,
+     "Es la concepción cautelar que recogen el art. 122 CPP, el art. 9.3 PIDCP y el art. 7.5 CADH."
+    ],
+    [
+     "Según Riego y Duce, ¿sobre qué se construyó la reforma procesal penal?",
+     [
+      "Sobre la influencia exclusiva de la Fiscalía",
+      "Sobre una imposición del Banco Mundial",
+      "Sobre un consenso entre sectores conservadores, que buscaban eficacia persecutoria, y liberales, que buscaban garantías",
+      "Sobre el modelo del Código de 1906"
+     ],
+     2,
+     "El acuerdo no fijó la orientación futura del sistema, sino un sistema donde esa discusión pudiera darse abiertamente."
+    ]
+   ]
+  },
+  {
+   "id": 10,
+   "titulo": "Repaso del parcial",
+   "sub": "Parcial · Mezcla de sistemas, sujetos y cautelares",
+   "tipo": "unidad",
+   "preguntas": [
+    [
+     "Para Damaska, en el Estado reactivo el proceso es...",
+     [
+      "Un instrumento de políticas",
+      "Una contienda entre partes",
+      "Secreto",
+      "Escrito"
+     ],
+     1,
+     "En el activista, es un instrumento para implementar políticas."
+    ],
+    [
+     "¿Qué lectura es escéptica del jurado?",
+     [
+      "Blanco y otros",
+      "Nieva",
+      "Duce",
+      "Riego"
+     ],
+     1,
+     "Blanco y otros lo defienden, y prefieren el modelo clásico."
+    ],
+    [
+     "El control de identidad preventivo (art. 12 Ley 20.931)...",
+     [
+      "Requiere indicio",
+      "No requiere indicio y no permite registro",
+      "Dura 8 horas",
+      "Aplica a menores"
+     ],
+     1,
+     "Solo mayores de 18, máximo una hora."
+    ],
+    [
+     "Para Manzini, la presunción de inocencia es...",
+     [
+      "Un derecho fundamental",
+      "Burdamente paradójica e irracional",
+      "Una regla de juicio",
+      "Una garantía absoluta"
+     ],
+     1,
+     "El interés del proceso es represivo."
+    ],
+    [
+     "Para Ferrajoli, la prisión preventiva...",
+     [
+      "Es legítima",
+      "Debe desaparecer",
+      "Es una pena",
+      "Es inevitable"
+     ],
+     1,
+     "El peligro de fuga se debe en gran parte al temor a la propia prisión preventiva."
+    ],
+    [
+     "¿Quién puede pedir la prisión preventiva?",
+     [
+      "El juez de oficio",
+      "El Ministerio Público o el querellante",
+      "La policía",
+      "Solo la víctima"
+     ],
+     1,
+     "Además requiere formalización y audiencia."
+    ],
+    [
+     "Plazo para presentar al detenido en flagrancia ante el juez:",
+     [
+      "12 horas",
+      "24 horas",
+      "48 horas",
+      "5 días"
+     ],
+     1,
+     "La policía informa al fiscal dentro de 12 horas (art. 131)."
+    ],
+    [
+     "Según la Ley 21.845, el 'tiempo inmediato' de la flagrancia si detiene la policía es...",
+     [
+      "12 horas",
+      "24 horas",
+      "48 horas",
+      "72 horas"
+     ],
+     1,
+     "48 si detiene la Autoridad Marítima, 12 si detiene otra persona."
+    ],
+    [
+     "¿En qué cuarto momento de la jurisprudencia del TC se encuentra la acción de la víctima?",
+     [
+      "Víctima por sobre el fiscal",
+      "Primacía de la oficialidad",
+      "Equilibrio",
+      "Retorno al Rol 815"
+     ],
+     1,
+     "Desde el Rol 13.269-22."
+    ],
+    [
+     "Para Horvitz, el control de identidad del art. 85 es...",
+     [
+      "Una garantía",
+      "La antigua detención por sospecha renovada",
+      "Inofensivo",
+      "Una medida cautelar"
+     ],
+     1,
+     "Lectura 4: el proceso penal de prevención de peligros."
+    ]
+   ]
+  },
+  {
    "id": 1,
    "titulo": "Investigación",
    "sub": "Formalización, cierre y declaraciones",
@@ -2381,124 +3652,6 @@
    ]
   },
   {
-   "id": 10,
-   "titulo": "Repaso del parcial",
-   "sub": "Sistemas, sujetos y cautelares",
-   "tipo": "unidad",
-   "preguntas": [
-    [
-     "Para Damaska, en el Estado reactivo el proceso es...",
-     [
-      "Un instrumento de políticas",
-      "Una contienda entre partes",
-      "Secreto",
-      "Escrito"
-     ],
-     1,
-     "En el activista, es un instrumento para implementar políticas."
-    ],
-    [
-     "¿Qué lectura es escéptica del jurado?",
-     [
-      "Blanco y otros",
-      "Nieva",
-      "Duce",
-      "Riego"
-     ],
-     1,
-     "Blanco y otros lo defienden, y prefieren el modelo clásico."
-    ],
-    [
-     "El control de identidad preventivo (art. 12 Ley 20.931)...",
-     [
-      "Requiere indicio",
-      "No requiere indicio y no permite registro",
-      "Dura 8 horas",
-      "Aplica a menores"
-     ],
-     1,
-     "Solo mayores de 18, máximo una hora."
-    ],
-    [
-     "Para Manzini, la presunción de inocencia es...",
-     [
-      "Un derecho fundamental",
-      "Burdamente paradójica e irracional",
-      "Una regla de juicio",
-      "Una garantía absoluta"
-     ],
-     1,
-     "El interés del proceso es represivo."
-    ],
-    [
-     "Para Ferrajoli, la prisión preventiva...",
-     [
-      "Es legítima",
-      "Debe desaparecer",
-      "Es una pena",
-      "Es inevitable"
-     ],
-     1,
-     "El peligro de fuga se debe en gran parte al temor a la propia prisión preventiva."
-    ],
-    [
-     "¿Quién puede pedir la prisión preventiva?",
-     [
-      "El juez de oficio",
-      "El Ministerio Público o el querellante",
-      "La policía",
-      "Solo la víctima"
-     ],
-     1,
-     "Además requiere formalización y audiencia."
-    ],
-    [
-     "Plazo para presentar al detenido en flagrancia ante el juez:",
-     [
-      "12 horas",
-      "24 horas",
-      "48 horas",
-      "5 días"
-     ],
-     1,
-     "La policía informa al fiscal dentro de 12 horas (art. 131)."
-    ],
-    [
-     "Según la Ley 21.845, el 'tiempo inmediato' de la flagrancia si detiene la policía es...",
-     [
-      "12 horas",
-      "24 horas",
-      "48 horas",
-      "72 horas"
-     ],
-     1,
-     "48 si detiene la Autoridad Marítima, 12 si detiene otra persona."
-    ],
-    [
-     "¿En qué cuarto momento de la jurisprudencia del TC se encuentra la acción de la víctima?",
-     [
-      "Víctima por sobre el fiscal",
-      "Primacía de la oficialidad",
-      "Equilibrio",
-      "Retorno al Rol 815"
-     ],
-     1,
-     "Desde el Rol 13.269-22."
-    ],
-    [
-     "Para Horvitz, el control de identidad del art. 85 es...",
-     [
-      "Una garantía",
-      "La antigua detención por sospecha renovada",
-      "Inofensivo",
-      "Una medida cautelar"
-     ],
-     1,
-     "Lectura 4: el proceso penal de prevención de peligros."
-    ]
-   ]
-  },
-  {
    "id": 11,
    "titulo": "Desafío final",
    "sub": "Mezcla de toda la materia",
@@ -2613,6 +3766,360 @@
      ],
      1,
      "Si las medidas no bastan para evitar una afectación sustancial."
+    ]
+   ]
+  },
+  {
+   "id": 25,
+   "titulo": "Casos VI · Control policial",
+   "sub": "Resolución de casos (formato de la prueba parcial)",
+   "tipo": "casos",
+   "preguntas": [
+    [
+     "Carabineros reciben por radio el aviso de un robo con intimidación: el autor viste polerón rojo y huyó hacia la plaza. Diez minutos después, a cuatro cuadras, ven a un joven con polerón rojo corriendo y le piden identificarse. ¿Es correcto el control?",
+     [
+      "Correcto: coincide con la descripción, cerca del lugar y minutos después; hay indicio (art. 85)",
+      "Incorrecto: necesitaban orden del fiscal",
+      "Incorrecto: correr no es indicio",
+      "Correcto solo como control preventivo"
+     ],
+     0,
+     "Igual que el control de Bastián en la pauta del parcial."
+    ],
+    [
+     "En el mismo control, sin otro indicio, registran su mochila y encuentran un cuchillo y dinero. ¿Es correcto?",
+     [
+      "Incorrecto: el registro exige un indicio adicional",
+      "Incorrecto: requiere autorización judicial",
+      "Correcto: el art. 85 permite registrar vestimentas y equipaje sin nuevo indicio",
+      "Correcto solo con consentimiento"
+     ],
+     2,
+     "Art. 85 inc. 4 CPP."
+    ],
+    [
+     "Acto seguido lo detienen por robo con intimidación. ¿Es correcta la detención?",
+     [
+      "Incorrecta: no lo vieron cometer el delito",
+      "Correcta: flagrancia por hallazgo de objetos e instrumentos en tiempo inmediato (art. 130 d)",
+      "Incorrecta: debió citarlo",
+      "Correcta solo si confiesa"
+     ],
+     1,
+     "Arts. 129 y 130 letra d) CPP."
+    ],
+    [
+     "Ya en el carro, tras leerle sus derechos, un carabinero le pregunta quién lo acompañaba, y el detenido da el nombre y domicilio de su cómplice. ¿Es correcto?",
+     [
+      "Correcto: ya se le leyeron sus derechos",
+      "Correcto, porque el detenido habló voluntariamente",
+      "Correcto si se registra en el parte",
+      "Incorrecto: sin defensor la policía solo puede constatar su identidad; la lectura de derechos no suple esa exigencia (art. 91)"
+     ],
+     3,
+     "Lo que derive de ese interrogatorio puede discutirse como prueba ilícita."
+    ],
+    [
+     "Una mujer que graba el procedimiento con su celular es obligada a identificarse, y los carabineros revisan su cartera «por si acaso». ¿Cómo se califican ambas actuaciones?",
+     [
+      "Ambas correctas",
+      "Ambas incorrectas sin discusión",
+      "Control discutible (solo cabría como preventivo del art. 12 Ley 20.931), pero el registro es incorrecto: el control preventivo no autoriza registros",
+      "Control incorrecto, registro correcto"
+     ],
+     2,
+     "Así lo resolvió la pauta con la mujer de la banca."
+    ],
+    [
+     "Una persona es detenida en flagrancia a las 22:00 y la policía informa al fiscal a las 13:00 del día siguiente. ¿Es correcto?",
+     [
+      "Incorrecto: excede las 12 horas del art. 131 para informar al fiscal",
+      "Correcto: hay 24 horas",
+      "Correcto: hay 48 horas según la Constitución",
+      "Correcto si el detenido no reclama"
+     ],
+     0,
+     "Pasaron 15 horas. La regla legal es más exigente que la constitucional."
+    ],
+    [
+     "En un control del art. 85, un hombre no porta documentos y es llevado a la unidad policial, donde logra identificarse a las seis horas. ¿Es correcto?",
+     [
+      "Incorrecto: debió terminarse el control en el lugar",
+      "Correcto: si no puede identificarse se le conduce a la unidad, y el procedimiento no puede exceder 8 horas",
+      "Incorrecto: el máximo es una hora",
+      "Incorrecto: requería orden judicial"
+     ],
+     1,
+     "Si se niega a identificarse o da una identidad falsa, puede detenérsele por la falta del art. 496 N° 5 CP."
+    ],
+    [
+     "En un control preventivo (sin indicio), un peatón colabora y da su nombre, pero no porta documentos. La policía lo traslada a la comisaría para verificarlo. ¿Es correcto?",
+     [
+      "Correcto: así lo autoriza el art. 85",
+      "Correcto, con un máximo de 8 horas",
+      "Correcto si es de noche",
+      "Incorrecto: el control preventivo dura máximo una hora y, si no se verifica la identidad, debe terminar; no hay conducción a la unidad"
+     ],
+     3,
+     "Art. 12 Ley 20.931. La conducción a la unidad es propia del control investigativo del art. 85."
+    ],
+    [
+     "Un ladrón huye de un robo, la policía lo persigue sin perderlo de vista y él entra a su casa. Los carabineros ingresan sin orden y lo detienen adentro. ¿Es correcto?",
+     [
+      "Correcto: en actual persecución la policía puede ingresar a un lugar cerrado, dando aviso inmediato al fiscal (art. 129)",
+      "Incorrecto: siempre se requiere orden judicial",
+      "Incorrecto: debieron esperar afuera",
+      "Correcto solo si el dueño lo autoriza"
+     ],
+     0,
+     "Pueden además registrar el lugar e incautar objetos vinculados al caso."
+    ],
+    [
+     "En la audiencia de control, el juez declara ilegal la detención. Aun así, el fiscal formaliza y pide prisión preventiva. ¿Puede hacerlo?",
+     [
+      "No: la ilegalidad obliga a liberar al imputado",
+      "Sí: la declaración de ilegalidad no impide formalizar ni pedir cautelares, aunque sí ampliar la detención (art. 132)",
+      "No: debe esperar 10 días",
+      "Solo con acuerdo de la defensa"
+     ],
+     1,
+     "Tampoco produce cosa juzgada para la exclusión de prueba. Horvitz lo critica frente al art. 7.6 CADH."
+    ]
+   ]
+  },
+  {
+   "id": 26,
+   "titulo": "Casos VII · Acción, sujetos y cautelares",
+   "sub": "Resolución de casos (materia del parcial)",
+   "tipo": "casos",
+   "preguntas": [
+    [
+     "Pedro sufre lesiones menos graves en una riña. El fiscal se entera por la prensa y quiere investigar de oficio, aunque Pedro no ha denunciado. ¿Puede?",
+     [
+      "Sí: es delito de acción pública",
+      "Sí, si hay testigos",
+      "No: es acción pública previa instancia particular, y Pedro debe a lo menos denunciar, salvo que esté imposibilitado",
+      "No: es acción privada"
+     ],
+     2,
+     "Art. 54 CPP."
+    ],
+    [
+     "María es injuriada públicamente por un vecino y va a la fiscalía a denunciar. ¿Qué corresponde?",
+     [
+      "La injuria es de acción privada: solo ella puede ejercerla mediante querella, y se sigue el procedimiento de acción privada",
+      "El fiscal debe investigar de oficio",
+      "Debe ir a un juzgado civil",
+      "Debe esperar que el vecino reincida"
+     ],
+     0,
+     "Arts. 55 y 400 CPP."
+    ],
+    [
+     "El fiscal lleva un año sin formalizar una investigación por estafa, y el querellante quiere llevar el caso a juicio. Según el TC actual, ¿qué debe hacer?",
+     [
+      "Acusar directamente",
+      "Recurrir de amparo",
+      "Pedir el sobreseimiento",
+      "Pedir al juez de garantía que fije al fiscal un plazo para formalizar (art. 186)"
+     ],
+     3,
+     "El querellante no puede acusar sin formalización previa (cuarto momento, primacía de la oficialidad)."
+    ],
+    [
+     "Un imputado por robo es absuelto por duda razonable. La víctima había deducido demanda civil en el proceso. ¿Qué pasa con ella?",
+     [
+      "Se rechaza automáticamente",
+      "El tribunal puede acogerla igualmente: la absolución no impide la acción civil (art. 67)",
+      "Debe presentarse de nuevo en sede civil",
+      "Se suspende hasta una nueva acusación"
+     ],
+     1,
+     "El estándar civil es menos exigente que la duda razonable."
+    ],
+    [
+     "El caso termina por procedimiento abreviado, y la víctima había presentado demanda civil. ¿Qué ocurre?",
+     [
+      "El juez del abreviado la resuelve",
+      "Se pierde la acción",
+      "No se resuelve en el abreviado: puede demandar en sede civil dentro de 60 días y la prescripción sigue interrumpida (art. 68)",
+      "Debe pedir un juicio oral"
+     ],
+     2,
+     "Arts. 68 y 412 CPP."
+    ],
+    [
+     "Muere la víctima de un homicidio. Comparecen su conviviente civil y su madre, cada uno pidiendo ser considerado víctima. ¿A quién se prefiere?",
+     [
+      "Al conviviente civil: su categoría excluye a los ascendientes (art. 108)",
+      "A la madre",
+      "A ambos por igual",
+      "Al que se querelle primero"
+     ],
+     0,
+     "Orden: cónyuge o conviviente civil e hijos; ascendientes; conviviente; hermanos; adoptado o adoptante."
+    ],
+    [
+     "Un imputado por hurto falta (art. 494 bis CP) es sorprendido in fraganti. ¿Puede ser detenido?",
+     [
+      "No: en las faltas solo procede la citación",
+      "Solo con orden judicial",
+      "Solo si es reincidente",
+      "Sí: el hurto falta es una de las faltas flagrantes que autorizan la detención (art. 134)"
+     ],
+     3,
+     "Excepción a la regla del art. 124, que en faltas solo permite la citación."
+    ],
+    [
+     "Un imputado por un delito sancionado solo con multa no tiene domicilio conocido, y el fiscal pide prisión preventiva por peligro de fuga. ¿Qué resuelve el juez?",
+     [
+      "La concede por el peligro de fuga",
+      "La rechaza: es improcedente en delitos con solo penas pecuniarias (arts. 124 y 141 a)",
+      "La concede si el querellante adhiere",
+      "Decreta arresto domiciliario total"
+     ],
+     1,
+     "Solo cabe la citación, salvo incomparecencia."
+    ],
+    [
+     "Un imputado lleva seis meses en prisión preventiva sin nuevo debate. ¿Qué debe hacer el tribunal?",
+     [
+      "Citar de oficio a una audiencia para revisarla (art. 145 inc. 2)",
+      "Esperar que la defensa lo pida",
+      "Liberarlo automáticamente",
+      "Nada hasta la acusación"
+     ],
+     0,
+     "También es obligatoria la revisión cuando la prisión alcanza la mitad de la pena esperable (art. 152)."
+    ],
+    [
+     "Un imputado está en prisión preventiva solo por peligro de fuga y ofrece una caución económica suficiente. ¿Procede?",
+     [
+      "No: la prisión preventiva no se sustituye",
+      "Solo si la víctima consiente",
+      "Sí: procede el reemplazo por caución económica (art. 146)",
+      "Solo en delitos de acción privada"
+     ],
+     2,
+     "El reemplazo procede cuando la prisión se impuso únicamente para asegurar la comparecencia."
+    ],
+    [
+     "El fiscal regional instruye a un fiscal adjunto acusar en un caso en que este cree que no hay prueba suficiente. Según Horvitz, ¿qué corresponde?",
+     [
+      "El adjunto debe obedecer siempre",
+      "El adjunto debe renunciar",
+      "El juez resuelve quién acusa",
+      "No debería imponerse su decisión contra la convicción del adjunto: este puede objetar instrucciones manifiestamente arbitrarias, y la solución es sustituirlo"
+     ],
+     3,
+     "Arts. 35 y 44 LOCMP; así ocurre en el forzamiento de la acusación (art. 258)."
+    ],
+    [
+     "Un abogado imputado quiere defenderse solo, sin defensor. ¿Puede?",
+     [
+      "Sí, siempre",
+      "Puede defenderse por sí mismo solo si ello no perjudica la eficacia de la defensa (art. 102)",
+      "No, nunca",
+      "Solo en el juicio oral"
+     ],
+     1,
+     "Carbonell y Vogt recuerdan que incluso un imputado abogado necesita a otro, por su compromiso emocional con el caso."
+    ]
+   ]
+  },
+  {
+   "id": 16,
+   "titulo": "Casos V · Policía y cautelares",
+   "sub": "Resolución de casos (materia del parcial)",
+   "tipo": "casos",
+   "preguntas": [
+    [
+     "Carabineros controlan la identidad de un joven de 19 años en la calle 'porque andaba nervioso' y revisan su mochila, donde encuentran droga. ¿Qué argumenta la defensa?",
+     [
+      "Nada: es control preventivo",
+      "No había indicio objetivo (art. 85) y el control preventivo no permite registro; la droga es prueba ilícita",
+      "Que es menor de edad",
+      "Que la droga no era suya"
+     ],
+     1,
+     "La Corte Suprema exige un indicio objetivo y verificable, no una sospecha."
+    ],
+    [
+     "Diez horas después de un robo, un vecino reconoce al autor en la calle, todavía con los objetos robados, y lo retiene hasta que llega Carabineros. ¿Hubo flagrancia?",
+     [
+      "No, porque no detuvo la policía",
+      "Sí: cualquier persona puede detener en flagrancia, y si detiene un particular el 'tiempo inmediato' es de 12 horas (Ley 21.845)",
+      "No, porque pasaron más de 4 horas",
+      "Solo si hubo violencia"
+     ],
+     1,
+     "Art. 130 y Ley 21.845: 24 horas si detiene la policía, 48 si la Autoridad Marítima y 12 si otra persona."
+    ],
+    [
+     "Un detenido en flagrancia es presentado al juez 30 horas después de la detención. ¿Qué debe declarar el juez?",
+     [
+      "Nada",
+      "Ilegal la detención, por exceder 24 horas (art. 131)",
+      "Ampliar la detención",
+      "Prisión preventiva automática"
+     ],
+     1,
+     "La declaración de ilegalidad no produce cosa juzgada sobre la exclusión de prueba."
+    ],
+    [
+     "El fiscal pide prisión preventiva solo porque el delito tiene pena de crimen, sin otros antecedentes de necesidad de cautela. ¿Qué argumento usa la defensa?",
+     [
+      "Que no procede porque es crimen",
+      "Que faltan antecedentes calificados de necesidad de cautela (art. 140 c) y que debe preferirse una cautelar menos gravosa (proporcionalidad)",
+      "Que la prisión preventiva es inconstitucional",
+      "Que el juez no puede decretarla"
+     ],
+     1,
+     "Además debe explicar por qué las medidas del art. 155 no bastan."
+    ],
+    [
+     "El querellante pide prisión preventiva, pero el fiscal no la solicita. ¿Puede el juez decretarla?",
+     [
+      "No, solo puede pedirla el fiscal",
+      "Sí, a petición del querellante, cumpliéndose los requisitos",
+      "Solo de oficio",
+      "Solo con acuerdo del defensor"
+     ],
+     1,
+     "El juez no puede decretarla de oficio, pero sí a petición del Ministerio Público o del querellante (art. 140)."
+    ],
+    [
+     "Un imputado por amenazas a su ex pareja queda libre. ¿Qué medida del art. 155 resguarda mejor a la víctima?",
+     [
+      "Arresto domiciliario nocturno",
+      "Prohibición de acercarse al ofendido",
+      "Firma mensual",
+      "Arraigo nacional"
+     ],
+     1,
+     "Es la cautelar personal general idónea para ese peligro específico."
+    ],
+    [
+     "El fiscal no formaliza al imputado, pero pide que se le prohíba salir del país. ¿Qué debe hacer el juez?",
+     [
+      "Decretarla",
+      "Rechazarla: las cautelares personales requieren formalización previa",
+      "Pedir informe policial",
+      "Derivar a la Corte"
+     ],
+     1,
+     "La formalización es requisito de las cautelares personales (arts. 140 y 155)."
+    ],
+    [
+     "Un imputado sostiene que lo mantienen preso sin haber sido puesto a disposición de ningún juez. ¿Qué acción procede ante el juez de garantía?",
+     [
+      "Recurso de hecho",
+      "Amparo del art. 95 CPP",
+      "Revisión",
+      "Nulidad procesal"
+     ],
+     1,
+     "El juez examina la legalidad de la privación y puede ordenar la libertad."
     ]
    ]
   },
@@ -2997,102 +4504,6 @@
      ],
      1,
      "La sentencia de reemplazo procede en tres hipótesis favorables al acusado."
-    ]
-   ]
-  },
-  {
-   "id": 16,
-   "titulo": "Casos V · Policía y cautelares",
-   "sub": "Resolución de casos (materia del parcial)",
-   "tipo": "casos",
-   "preguntas": [
-    [
-     "Carabineros controlan la identidad de un joven de 19 años en la calle 'porque andaba nervioso' y revisan su mochila, donde encuentran droga. ¿Qué argumenta la defensa?",
-     [
-      "Nada: es control preventivo",
-      "No había indicio objetivo (art. 85) y el control preventivo no permite registro; la droga es prueba ilícita",
-      "Que es menor de edad",
-      "Que la droga no era suya"
-     ],
-     1,
-     "La Corte Suprema exige un indicio objetivo y verificable, no una sospecha."
-    ],
-    [
-     "Diez horas después de un robo, un vecino reconoce al autor en la calle, todavía con los objetos robados, y lo retiene hasta que llega Carabineros. ¿Hubo flagrancia?",
-     [
-      "No, porque no detuvo la policía",
-      "Sí: cualquier persona puede detener en flagrancia, y si detiene un particular el 'tiempo inmediato' es de 12 horas (Ley 21.845)",
-      "No, porque pasaron más de 4 horas",
-      "Solo si hubo violencia"
-     ],
-     1,
-     "Art. 130 y Ley 21.845: 24 horas si detiene la policía, 48 si la Autoridad Marítima y 12 si otra persona."
-    ],
-    [
-     "Un detenido en flagrancia es presentado al juez 30 horas después de la detención. ¿Qué debe declarar el juez?",
-     [
-      "Nada",
-      "Ilegal la detención, por exceder 24 horas (art. 131)",
-      "Ampliar la detención",
-      "Prisión preventiva automática"
-     ],
-     1,
-     "La declaración de ilegalidad no produce cosa juzgada sobre la exclusión de prueba."
-    ],
-    [
-     "El fiscal pide prisión preventiva solo porque el delito tiene pena de crimen, sin otros antecedentes de necesidad de cautela. ¿Qué argumento usa la defensa?",
-     [
-      "Que no procede porque es crimen",
-      "Que faltan antecedentes calificados de necesidad de cautela (art. 140 c) y que debe preferirse una cautelar menos gravosa (proporcionalidad)",
-      "Que la prisión preventiva es inconstitucional",
-      "Que el juez no puede decretarla"
-     ],
-     1,
-     "Además debe explicar por qué las medidas del art. 155 no bastan."
-    ],
-    [
-     "El querellante pide prisión preventiva, pero el fiscal no la solicita. ¿Puede el juez decretarla?",
-     [
-      "No, solo puede pedirla el fiscal",
-      "Sí, a petición del querellante, cumpliéndose los requisitos",
-      "Solo de oficio",
-      "Solo con acuerdo del defensor"
-     ],
-     1,
-     "El juez no puede decretarla de oficio, pero sí a petición del Ministerio Público o del querellante (art. 140)."
-    ],
-    [
-     "Un imputado por amenazas a su ex pareja queda libre. ¿Qué medida del art. 155 resguarda mejor a la víctima?",
-     [
-      "Arresto domiciliario nocturno",
-      "Prohibición de acercarse al ofendido",
-      "Firma mensual",
-      "Arraigo nacional"
-     ],
-     1,
-     "Es la cautelar personal general idónea para ese peligro específico."
-    ],
-    [
-     "El fiscal no formaliza al imputado, pero pide que se le prohíba salir del país. ¿Qué debe hacer el juez?",
-     [
-      "Decretarla",
-      "Rechazarla: las cautelares personales requieren formalización previa",
-      "Pedir informe policial",
-      "Derivar a la Corte"
-     ],
-     1,
-     "La formalización es requisito de las cautelares personales (arts. 140 y 155)."
-    ],
-    [
-     "Un imputado sostiene que lo mantienen preso sin haber sido puesto a disposición de ningún juez. ¿Qué acción procede ante el juez de garantía?",
-     [
-      "Recurso de hecho",
-      "Amparo del art. 95 CPP",
-      "Revisión",
-      "Nulidad procesal"
-     ],
-     1,
-     "El juez examina la legalidad de la privación y puede ordenar la libertad."
     ]
    ]
   }
