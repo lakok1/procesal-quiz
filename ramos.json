@@ -6,7 +6,7 @@
    "id": "procesal-penal",
    "nombre": "Derecho Procesal Penal",
    "archivo": "ramos/procesal-penal.json",
-   "version": 6,
+   "version": 7,
    "color": "#14213d",
    "acento": "#e9a23b",
    "icono": "mazo",
