@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "actualizado": "2026-12-12",
+ "actualizado": "2026-12-18",
  "ramos": [
   {
    "id": "procesal-penal",
@@ -11,6 +11,15 @@
    "acento": "#e9a23b",
    "icono": "mazo",
    "examen": "2026-12-17"
+  },
+  {
+   "id": "aleman",
+   "nombre": "Alemán · A1",
+   "archivo": "ramos/aleman.json",
+   "version": 1,
+   "color": "#1b1b1b",
+   "acento": "#ffce00",
+   "icono": "estrella"
   }
  ]
 }
