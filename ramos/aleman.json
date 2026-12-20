@@ -2,1150 +2,825 @@
  "formato": 1,
  "id": "aleman",
  "nombre": "Alemán · A1",
- "version": 1,
- "actualizado": "2026-12-18",
+ "version": 2,
+ "actualizado": "2026-12-20",
  "color": "#1b1b1b",
  "acento": "#ffce00",
  "icono": "estrella",
  "lecciones": [
   {
-   "id": "u1l1",
-   "titulo": "El alemán como sistema",
-   "sub": "Unidad 1 · Géneros, casos, verbo y palabras compuestas",
-   "icono": "libro",
-   "pasos": [
-    {
-     "t": "habla",
-     "quien": "birrete",
-     "texto": "¡Hola! Soy Birrete y desde hoy también te acompaño en alemán. Antes de la primera palabra, veamos cómo está construido el idioma.",
-     "arte": "libro"
-    },
-    {
-     "t": "habla",
-     "quien": "birrete",
-     "texto": "El alemán es una lengua germánica, prima del inglés. Pero conserva casi todas las terminaciones que el inglés perdió. Eso lo hace más ordenado y también más exigente.",
-     "arte": "estrella"
-    },
-    {
-     "t": "clave",
-     "titulo": "Tres géneros arbitrarios",
-     "texto": "Todo sustantivo es masculino, femenino o neutro: der, die o das. El género casi nunca se deduce del significado. Por eso cada palabra se aprende con su artículo."
-    },
-    {
-     "t": "habla",
-     "quien": "birrete",
-     "texto": "Un ejemplo. La mesa es masculina: der Tisch. La niña es neutra: das Mädchen. Si te guías por el español, vas a fallar más o menos la mitad de las veces.",
-     "arte": "balanza"
-    },
-    {
-     "t": "pregunta",
-     "texto": "¿Cuál es la mejor forma de aprender un sustantivo alemán?",
-     "opciones": [
-      "Solo la palabra, sin artículo",
-      "Con su artículo, como parte de la palabra",
-      "Deduciendo el género del español",
-      "Deduciendo el género del significado"
-     ],
-     "correcta": 1,
-     "explicacion": "El género es arbitrario, así que el artículo se memoriza junto con la palabra."
-    },
-    {
-     "t": "clave",
-     "titulo": "Casos y verbo en segundo lugar",
-     "texto": "El alemán marca la función de cada sustantivo cambiando el artículo: son cuatro casos. Y en la oración principal, el verbo conjugado va siempre en la segunda posición."
-    },
-    {
-     "t": "vf",
-     "texto": "En la oración principal alemana, el verbo conjugado va siempre en la segunda posición.",
-     "v": true,
-     "explicacion": "Es la regla del verbo en segundo lugar, la columna vertebral de la sintaxis alemana."
-    },
-    {
-     "t": "habla",
-     "quien": "birrete",
-     "texto": "Otra ventaja: el alemán se pronuncia casi siempre como se escribe. Si dominas las reglas de los sonidos, puedes leer en voz alta palabras que nunca has visto.",
-     "arte": "lupa"
-    },
-    {
-     "t": "clave",
-     "titulo": "Palabras compuestas",
-     "texto": "El alemán une palabras para formar conceptos nuevos. Straf, pena, más Recht, derecho, da Strafrecht, derecho penal. La última palabra manda: fija el significado base y el género."
-    },
-    {
-     "t": "pregunta",
-     "texto": "En una palabra compuesta alemana, ¿qué elemento fija el género?",
-     "opciones": [
-      "El primero",
-      "El más largo",
-      "El último",
-      "Ninguno: se memoriza aparte"
-     ],
-     "correcta": 2,
-     "explicacion": "Manda el último elemento: das Recht, por eso das Strafrecht."
-    },
-    {
-     "t": "pares",
-     "titulo": "Une cada rasgo con su descripción",
-     "pares": [
-      [
-       "Género",
-       "Der, die o das, arbitrario"
-      ],
-      [
-       "Casos",
-       "El artículo cambia según la función"
-      ],
-      [
-       "Verbo",
-       "Segunda posición en la oración principal"
-      ],
-      [
-       "Compuestos",
-       "Manda la última palabra"
-      ]
-     ]
-    },
-    {
-     "t": "habla",
-     "quien": "birrete",
-     "texto": "Con este mapa ya sabes dónde está lo difícil: géneros, casos y orden del verbo. Lo vamos a ir dominando paso a paso.",
-     "arte": "estrella"
-    }
-   ]
-  },
-  {
-   "id": "u1l2",
-   "titulo": "Vocales y diptongos",
-   "sub": "Unidad 1 · Largas, cortas, Umlaute y diptongos",
-   "icono": "lupa",
-   "pasos": [
-    {
-     "t": "habla",
-     "quien": "birrete",
-     "texto": "En alemán, la duración de una vocal cambia el significado. Staat, con a larga, es Estado. Stadt, con a corta, es ciudad.",
-     "arte": "lupa"
-    },
-    {
-     "t": "clave",
-     "titulo": "Cuándo una vocal es larga",
-     "texto": "Es larga si está duplicada, como en Tee; si la sigue una hache muda, como en fahren; si se escribe i e, como en Bier; o si va ante una sola consonante, como en Tag."
-    },
-    {
-     "t": "clave",
-     "titulo": "Cuándo una vocal es corta",
-     "texto": "Es corta si la siguen dos consonantes, dobles o distintas. Por ejemplo Bett, kommen, Mann o Hand."
-    },
-    {
-     "t": "pregunta",
-     "texto": "¿Cómo es la vocal de la palabra Bett, cama?",
-     "opciones": [
-      "Larga, por la doble te",
-      "Corta, por la doble te",
-      "Larga, porque es la única vocal",
-      "Muda"
-     ],
-     "correcta": 1,
-     "explicacion": "Consonante doble indica vocal corta."
-    },
-    {
-     "t": "vf",
-     "texto": "En la palabra fahren, la hache se pronuncia y la a es corta.",
-     "v": false,
-     "explicacion": "La hache después de vocal es muda y alarga la vocal: la a de fahren es larga."
-    },
-    {
-     "t": "habla",
-     "quien": "birrete",
-     "texto": "Ahora las vocales con diéresis, los Umlaute. La a con diéresis suena como nuestra e. La o con diéresis y la u con diéresis no existen en español.",
-     "arte": "estrella"
-    },
-    {
-     "t": "clave",
-     "titulo": "El truco del espejo",
-     "texto": "Para la o con diéresis, di una e y redondea los labios como para una o. Para la u con diéresis, di una i y pon los labios como para una u. La lengua no se mueve."
-    },
-    {
-     "t": "pregunta",
-     "texto": "Para pronunciar la u con diéresis, ¿qué haces?",
-     "opciones": [
-      "Dices iu muy rápido",
-      "Dices u con fuerza",
-      "Dices i con los labios redondeados como para u",
-      "Dices e con la boca abierta"
-     ],
-     "correcta": 2,
-     "explicacion": "La lengua hace la i y solo los labios hacen la u."
-    },
-    {
-     "t": "habla",
-     "quien": "birrete",
-     "texto": "Y ojo con las vocales juntas, porque no se leen como en español. E i suena ai, como en mein. I e suena i larga, como en Bier. E u suena oi, como en Deutsch, que se dice dóich.",
-     "arte": "lupa"
-    },
-    {
-     "t": "clave",
-     "titulo": "La trampa de ei e ie",
-     "texto": "Se lee la segunda letra. Wein, con e i, es vino y suena vain. Wien, con i e, es Viena y suena vin."
-    },
-    {
-     "t": "pares",
-     "titulo": "Une cada combinación con su sonido",
-     "pares": [
-      [
-       "ei",
-       "ai"
-      ],
-      [
-       "ie",
-       "i larga"
-      ],
-      [
-       "eu",
-       "oi"
-      ],
-      [
-       "au",
-       "au"
-      ]
-     ]
-    },
-    {
-     "t": "vf",
-     "texto": "La palabra Deutsch se pronuncia de, u, ch, con las vocales separadas.",
-     "v": false,
-     "explicacion": "E u suena oi: Deutsch se dice dóich."
-    },
-    {
-     "t": "habla",
-     "quien": "birrete",
-     "texto": "Repite en voz alta: Staat, Stadt, Bier, Wein, Wien, Deutsch. Las reglas se vuelven automáticas con la práctica.",
-     "arte": "estrella"
-    }
-   ]
-  },
-  {
-   "id": "u1l3",
-   "titulo": "Consonantes clave",
-   "sub": "Unidad 1 · ch, r, s, z, w, v, j y finales",
-   "icono": "lupa",
-   "pasos": [
-    {
-     "t": "habla",
-     "quien": "birrete",
-     "texto": "Ahora las consonantes que cambian respecto del español. La más importante es la combinación c hache, que tiene dos sonidos.",
-     "arte": "lupa"
-    },
-    {
-     "t": "clave",
-     "titulo": "El ach-Laut",
-     "texto": "Después de a, o, u y au, la c hache suena como nuestra jota de jota. Por ejemplo acht, ocho, y Buch, libro."
-    },
-    {
-     "t": "clave",
-     "titulo": "El ich-Laut",
-     "texto": "En todos los demás casos, la c hache suena más adelante en la boca, suave. Por ejemplo ich, yo, y nicht, no. Es el mismo sonido que la jota chilena de gente o mujer."
-    },
-    {
-     "t": "pregunta",
-     "texto": "¿Cómo suena la c hache de la palabra acht, ocho?",
-     "opciones": [
-      "Como la jota española de jota",
-      "Como la jota chilena de gente",
-      "Como una ka",
-      "Como una sh"
-     ],
-     "correcta": 0,
-     "explicacion": "Va después de a, así que es el ach-Laut, la jota de jota."
-    },
-    {
-     "t": "vf",
-     "texto": "La c hache de la palabra ich suena como la jota chilena de gente, suave y adelante en la boca.",
-     "v": true,
-     "explicacion": "Es el ich-Laut, que en Chile ya pronuncias en palabras como gente o mujer."
-    },
-    {
-     "t": "habla",
-     "quien": "birrete",
-     "texto": "La erre alemana no vibra con la punta de la lengua. Al inicio de sílaba se hace atrás, en la garganta. Y la terminación e erre suena casi como una a: Lehrer se dice lera.",
-     "arte": "flecha"
-    },
-    {
-     "t": "clave",
-     "titulo": "La ese y sus combinaciones",
-     "texto": "La ese antes de vocal zumba, como una abeja: sie. Ese pe y ese te al inicio de palabra suenan shp y sht: Sport y Student."
-    },
-    {
-     "t": "clave",
-     "titulo": "Zeta, doble ve, ve y jota",
-     "texto": "La zeta suena ts, como en zehn, diez. La doble ve suena como una ve real. La ve suena como efe, como en Vater, padre. Y la jota suena i, como en ja, sí."
-    },
-    {
-     "t": "pregunta",
-     "texto": "¿Cómo suena la jota de la palabra Jura, Derecho?",
-     "opciones": [
-      "Como jota española",
-      "Como i: iura",
-      "Como sh",
-      "Como ye fuerte"
-     ],
-     "correcta": 1,
-     "explicacion": "La jota alemana suena como i: Jura se dice iura."
-    },
-    {
-     "t": "clave",
-     "titulo": "Finales que se endurecen",
-     "texto": "Al final de palabra, be, de y ge suenan pe, te y ka. Tag, día, se dice tak. Und, y, se dice unt."
-    },
-    {
-     "t": "pares",
-     "titulo": "Une cada letra con su sonido",
-     "pares": [
-      [
-       "z",
-       "ts"
-      ],
-      [
-       "w",
-       "ve labiodental"
-      ],
-      [
-       "v",
-       "efe"
-      ],
-      [
-       "j",
-       "i"
-      ]
-     ]
-    },
-    {
-     "t": "vf",
-     "texto": "La palabra Student empieza con el sonido sht.",
-     "v": true,
-     "explicacion": "Ese te al inicio de palabra suena sht."
-    },
-    {
-     "t": "habla",
-     "quien": "birrete",
-     "texto": "Con estas reglas ya puedes leer casi cualquier palabra alemana. Vuelve a esta lección cada vez que dudes cómo se lee algo.",
-     "arte": "estrella"
-    }
-   ]
-  },
-  {
-   "id": "u1l4",
-   "titulo": "Saludos y registro",
-   "sub": "Unidad 1 · Saludar, despedirse, du y Sie",
-   "icono": "personas",
-   "pasos": [
-    {
-     "t": "habla",
-     "quien": "birrete",
-     "texto": "Vamos a saludar. Hasta media mañana se dice Guten Morgen. Durante el día, Guten Tag. Desde la tarde, al llegar, Guten Abend.",
-     "arte": "reloj"
-    },
-    {
-     "t": "clave",
-     "titulo": "Gute Nacht no es un saludo",
-     "texto": "Gute Nacht, buenas noches, se usa solo al despedirse antes de dormir. Nunca para saludar al llegar."
-    },
-    {
-     "t": "clave",
-     "titulo": "Despedidas",
-     "texto": "Tschüss es chao, informal. Auf Wiedersehen es adiós, formal. Bis morgen es hasta mañana."
-    },
-    {
-     "t": "pregunta",
-     "texto": "Llegas a una reunión a las ocho de la noche. ¿Cómo saludas?",
-     "opciones": [
-      "Gute Nacht",
-      "Guten Morgen",
-      "Guten Abend",
-      "Tschüss"
-     ],
-     "correcta": 2,
-     "explicacion": "Guten Abend saluda al llegar desde la tarde. Gute Nacht es solo para ir a dormir."
-    },
-    {
-     "t": "habla",
-     "quien": "birrete",
-     "texto": "El alemán distingue el trato informal, du, del formal, Sie. La frontera es más estricta que en Chile.",
-     "arte": "personas"
-    },
-    {
-     "t": "clave",
-     "titulo": "Cuándo usar Sie",
-     "texto": "Con profesores universitarios, funcionarios, policía, tribunales y adultos desconocidos. Se acompaña de Herr, señor, o Frau, señora, más el apellido. Sie se escribe siempre con mayúscula."
-    },
-    {
-     "t": "dialogo",
-     "lineas": [
-      [
-       "juez",
-       "Guten Tag! Ich bin Frau Weber. Wie heißen Sie?"
-      ],
-      [
-       "fiscal",
-       "Guten Tag, Frau Weber. Ich heiße Tomás Rojas."
-      ],
-      [
-       "juez",
-       "Herzlich willkommen, Herr Rojas!"
-      ]
-     ]
-    },
-    {
-     "t": "pregunta",
-     "texto": "En el diálogo, ¿qué trato usa la profesora Weber con Tomás?",
-     "opciones": [
-      "Du, porque es joven",
-      "Sie, el trato formal",
-      "Ninguno",
-      "Du con apellido"
-     ],
-     "correcta": 1,
-     "explicacion": "Pregunta Wie heißen Sie y lo llama Herr Rojas: es el trato formal."
-    },
-    {
-     "t": "clave",
-     "titulo": "¿Cómo estás?",
-     "texto": "Informal: Wie geht's? Formal: Wie geht es Ihnen? Respuestas: Gut, danke, bien, gracias. Es geht, más o menos."
-    },
-    {
-     "t": "vf",
-     "texto": "Con tus compañeros de curso de veinte años lo normal es usar du.",
-     "v": true,
-     "explicacion": "Entre estudiantes y gente joven en contextos informales se usa du."
-    },
-    {
-     "t": "pares",
-     "titulo": "Une cada expresión con su uso",
-     "pares": [
-      [
-       "Guten Morgen",
-       "Saludo hasta media mañana"
-      ],
-      [
-       "Gute Nacht",
-       "Despedida antes de dormir"
-      ],
-      [
-       "Tschüss",
-       "Chao informal"
-      ],
-      [
-       "Auf Wiedersehen",
-       "Adiós formal"
-      ]
-     ]
-    },
-    {
-     "t": "habla",
-     "quien": "birrete",
-     "texto": "Ante la duda, usa Sie. Un exceso de formalidad se perdona fácil. Un tuteo indebido a un profesor, no tanto.",
-     "arte": "estrella"
-    }
-   ]
-  },
-  {
-   "id": "u1l5",
-   "titulo": "Pronombres y presente",
-   "sub": "Unidad 1 · Pronombres y verbos regulares",
+   "id": "au1_1",
+   "titulo": "Audio 1,1 · El alfabeto",
+   "sub": "Escucha cada letra y repítela",
    "icono": "documento",
    "pasos": [
     {
      "t": "habla",
      "quien": "birrete",
-     "texto": "En español podemos decir vivo en Santiago, sin pronombre. En alemán el pronombre es obligatorio: Ich wohne in Santiago.",
+     "texto": "A, B, C, D, E, F — a, be, tse, de, e, ef",
      "arte": "documento"
-    },
-    {
-     "t": "clave",
-     "titulo": "Los pronombres",
-     "texto": "Ich, yo. Du, tú. Er, sie, es: él, ella y neutro. Wir, nosotros. Ihr, ustedes informal. Sie con minúscula, ellos. Sie con mayúscula, usted o ustedes formal."
-    },
-    {
-     "t": "pregunta",
-     "texto": "¿Qué pronombre usas para hablarle a un grupo de amigos?",
-     "opciones": [
-      "wir",
-      "ihr",
-      "Sie",
-      "er"
-     ],
-     "correcta": 1,
-     "explicacion": "Ihr es el plural de du: ustedes, en trato informal."
     },
     {
      "t": "habla",
      "quien": "birrete",
-     "texto": "Para conjugar en presente, quita la terminación e ene del infinitivo. Así obtienes la raíz. De wohnen sale wohn. De kommen sale komm.",
+     "texto": "G, H, I, J, K, L — ge, ha, i, jot, ka, el. Ojo: G es «gue» y J es «jot»",
      "arte": "documento"
-    },
-    {
-     "t": "clave",
-     "titulo": "El patrón del presente",
-     "texto": "A la raíz se agregan las terminaciones e, ese te, te, e ene, te, e ene. Ich wohne, du wohnst, er wohnt, wir wohnen, ihr wohnt, sie wohnen."
-    },
-    {
-     "t": "pregunta",
-     "texto": "¿Cómo se dice tú vives en alemán?",
-     "opciones": [
-      "du wohne",
-      "du wohnt",
-      "du wohnst",
-      "du wohnen"
-     ],
-     "correcta": 2,
-     "explicacion": "Con du la terminación es ese te: du wohnst."
-    },
-    {
-     "t": "vf",
-     "texto": "Wir, sie y Sie usan siempre la misma forma del verbo, igual al infinitivo.",
-     "v": true,
-     "explicacion": "Wir wohnen, sie wohnen, Sie wohnen: las tres formas coinciden."
-    },
-    {
-     "t": "clave",
-     "titulo": "Dos ajustes",
-     "texto": "Si la raíz termina en te o de, se agrega una e: du arbeitest, er arbeitet. Si termina en ese o eszett, a du solo se le pone te: du heißt."
-    },
-    {
-     "t": "pregunta",
-     "texto": "¿Cuál es la forma correcta de arbeiten con er?",
-     "opciones": [
-      "er arbeitt",
-      "er arbeitet",
-      "er arbeit",
-      "er arbeitest"
-     ],
-     "correcta": 1,
-     "explicacion": "La raíz termina en te, así que se intercala una e: er arbeitet."
-    },
-    {
-     "t": "clave",
-     "titulo": "Studieren o lernen",
-     "texto": "Studieren es estudiar una carrera: Ich studiere Jura. Lernen es aprender o estudiar algo concreto: Ich lerne Deutsch."
-    },
-    {
-     "t": "pares",
-     "titulo": "Une cada pronombre con la forma de kommen",
-     "pares": [
-      [
-       "ich",
-       "komme"
-      ],
-      [
-       "du",
-       "kommst"
-      ],
-      [
-       "er",
-       "kommt"
-      ],
-      [
-       "wir",
-       "kommen"
-      ]
-     ]
-    },
-    {
-     "t": "vf",
-     "texto": "Para decir estudio alemán en un instituto, lo correcto es Ich studiere Deutsch.",
-     "v": false,
-     "explicacion": "Se dice Ich lerne Deutsch. Ich studiere Deutsch significa cursar la carrera de filología alemana."
     },
     {
      "t": "habla",
      "quien": "birrete",
-     "texto": "Memoriza el patrón como un ritmo: e, ese te, te. E ene, te, e ene. Sirve para cientos de verbos.",
-     "arte": "estrella"
+     "texto": "M, N, O, P, Q, R — em, en, o, pe, ku, er",
+     "arte": "documento"
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "S, T, U, V, W — es, te, u, fau, ve. Ojo: V es «fau» y W es «ve»",
+     "arte": "documento"
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "X, Y, Z — ix, üpsilon, tset",
+     "arte": "documento"
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "Ä, Ö, Ü, ß — a-Umlaut, o-Umlaut, u-Umlaut, eszett",
+     "arte": "documento"
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "Deletrear: Álvaro → A, L, V, A, R, O",
+     "arte": "documento"
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "Deletrear: Rojas → R, O, J, A, S",
+     "arte": "documento"
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "Deletrear: Weber → W, E, B, E, R",
+     "arte": "documento"
     }
    ]
   },
   {
-   "id": "u1l6",
-   "titulo": "Sein y sprechen",
-   "sub": "Unidad 1 · Ser, estar y hablar idiomas",
-   "icono": "estrella",
+   "id": "au1_2",
+   "titulo": "Audio 1,2 · Vocales largas, cortas y Umlaute",
+   "sub": "Escucha y repite cada palabra",
+   "icono": "lupa",
    "pasos": [
     {
      "t": "habla",
      "quien": "birrete",
-     "texto": "El verbo sein es el más frecuente y el más irregular. Cubre a la vez ser y estar: el alemán no los distingue.",
-     "arte": "estrella"
-    },
-    {
-     "t": "clave",
-     "titulo": "Conjugación de sein",
-     "texto": "Ich bin, du bist, er ist, wir sind, ihr seid, sie sind. Por ejemplo: Ich bin Student, soy estudiante."
-    },
-    {
-     "t": "pregunta",
-     "texto": "¿Cómo se dice nosotros somos de Chile?",
-     "opciones": [
-      "Wir seid aus Chile",
-      "Wir sind aus Chile",
-      "Wir ist aus Chile",
-      "Wir bin aus Chile"
-     ],
-     "correcta": 1,
-     "explicacion": "Con wir, sein se conjuga sind."
-    },
-    {
-     "t": "vf",
-     "texto": "Con ihr, el verbo sein se conjuga seid.",
-     "v": true,
-     "explicacion": "Ihr seid: ustedes son, en trato informal."
-    },
-    {
-     "t": "clave",
-     "titulo": "Profesión y edad",
-     "texto": "Con profesiones no se usa artículo: Ich bin Student. Y la edad se dice con sein, no con tener: Ich bin zwanzig, tengo veinte años."
+     "texto": "Staat (Estado, a larga) — Stadt (ciudad, a corta)",
+     "arte": "lupa"
     },
     {
      "t": "habla",
      "quien": "birrete",
-     "texto": "Una fórmula muy útil es das ist: este es o esta es. Sirve para presentar a cualquiera. Das ist Frau Weber. Das ist Lena.",
-     "arte": "personas"
-    },
-    {
-     "t": "clave",
-     "titulo": "El verbo sprechen",
-     "texto": "Hablar cambia la vocal con du y con er. Ich spreche, du sprichst, er spricht, wir sprechen, ihr sprecht, sie sprechen."
-    },
-    {
-     "t": "pregunta",
-     "texto": "¿Cómo se dice ella habla español?",
-     "opciones": [
-      "Sie sprecht Spanisch",
-      "Sie spreche Spanisch",
-      "Sie spricht Spanisch",
-      "Sie sprechen Spanisch"
-     ],
-     "correcta": 2,
-     "explicacion": "Con sie, ella, la vocal cambia: sie spricht."
-    },
-    {
-     "t": "dialogo",
-     "lineas": [
-      [
-       "defensa",
-       "Sprichst du Spanisch, Tomás?"
-      ],
-      [
-       "fiscal",
-       "Ja, ich spreche Spanisch. Und du?"
-      ],
-      [
-       "defensa",
-       "Ich spreche ein bisschen Spanisch."
-      ]
-     ]
-    },
-    {
-     "t": "pregunta",
-     "texto": "En el diálogo, ¿cuánto español habla Lena?",
-     "opciones": [
-      "Nada",
-      "Un poco",
-      "Muy bien",
-      "Es su lengua materna"
-     ],
-     "correcta": 1,
-     "explicacion": "Ein bisschen significa un poco."
-    },
-    {
-     "t": "pares",
-     "titulo": "Une cada pronombre con la forma de sein",
-     "pares": [
-      [
-       "ich",
-       "bin"
-      ],
-      [
-       "du",
-       "bist"
-      ],
-      [
-       "er",
-       "ist"
-      ],
-      [
-       "ihr",
-       "seid"
-      ]
-     ]
+     "texto": "Vocal larga por vocal doble: Tee, Boot, Haar",
+     "arte": "lupa"
     },
     {
      "t": "habla",
      "quien": "birrete",
-     "texto": "Sein y sprechen aparecen en casi toda presentación. Repite sus formas hasta que salgan sin pensar.",
-     "arte": "estrella"
+     "texto": "Vocal larga por hache muda: fahren, Sohn, Uhr",
+     "arte": "lupa"
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "Vocal larga por «ie»: Bier, Liebe, sie",
+     "arte": "lupa"
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "Vocal larga ante una consonante: Name, Tag, gut",
+     "arte": "lupa"
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "Vocal corta ante dos consonantes: Bett, kommen, Mann, Hand, Mutter",
+     "arte": "lupa"
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "ä suena como la e española: Mädchen, Männer",
+     "arte": "lupa"
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "ö: di «e» con los labios en «o»: schön, hören, können",
+     "arte": "lupa"
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "ü: di «i» con los labios en «u»: über, fünf, Tschüss",
+     "arte": "lupa"
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "Contraste i / ü: vier — für, Tier — Tür",
+     "arte": "lupa"
     }
    ]
   },
   {
-   "id": "u1l7",
-   "titulo": "El verbo en segundo lugar",
-   "sub": "Unidad 1 · Orden de la oración y preguntas",
-   "icono": "flecha",
+   "id": "au1_3",
+   "titulo": "Audio 1,3 · Diptongos",
+   "sub": "Escucha y repite. Atento a ei / ie",
+   "icono": "lupa",
    "pasos": [
     {
      "t": "habla",
      "quien": "birrete",
-     "texto": "Esta es la regla más importante de la sintaxis alemana. En la oración principal, el verbo conjugado va siempre en la segunda posición.",
-     "arte": "flecha"
-    },
-    {
-     "t": "clave",
-     "titulo": "Se cuentan bloques, no palabras",
-     "texto": "Delante del verbo va exactamente un bloque: el sujeto, una expresión de tiempo o un lugar. Si empiezas con otra cosa, el sujeto pasa detrás del verbo."
+     "texto": "ei / ai suenan «ai»: mein, drei, Mai",
+     "arte": "lupa"
     },
     {
      "t": "habla",
      "quien": "birrete",
-     "texto": "Ich lerne heute Deutsch. Si empiezo con heute, hoy, el verbo sigue segundo y el sujeto va después: Heute lerne ich Deutsch.",
-     "arte": "flecha"
-    },
-    {
-     "t": "pregunta",
-     "texto": "¿Cuál es la oración correcta?",
-     "opciones": [
-      "Heute ich lerne Deutsch",
-      "Heute lerne ich Deutsch",
-      "Ich heute lerne Deutsch",
-      "Lerne heute ich Deutsch"
-     ],
-     "correcta": 1,
-     "explicacion": "Heute ocupa la primera posición, el verbo la segunda y el sujeto va después."
-    },
-    {
-     "t": "vf",
-     "texto": "In Heidelberg wohnt Lena es correcta, aunque in Heidelberg tenga dos palabras.",
-     "v": true,
-     "explicacion": "In Heidelberg es un solo bloque, así que el verbo sigue en segunda posición."
-    },
-    {
-     "t": "clave",
-     "titulo": "Und, aber, oder no cuentan",
-     "texto": "Las conjunciones y, pero, o quedan fuera del conteo. Ich komme aus Chile, aber ich wohne in Deutschland."
-    },
-    {
-     "t": "clave",
-     "titulo": "Preguntas con palabra interrogativa",
-     "texto": "La palabra interrogativa va primero, el verbo segundo y el sujeto después. Wie heißt du? Woher kommst du? Wo wohnst du?"
-    },
-    {
-     "t": "clave",
-     "titulo": "Falsos amigos",
-     "texto": "Wer significa quién. Wo significa dónde. Wie significa cómo. Woher significa de dónde."
-    },
-    {
-     "t": "pregunta",
-     "texto": "¿Qué significa wer?",
-     "opciones": [
-      "Dónde",
-      "Quién",
-      "Cómo",
-      "Qué"
-     ],
-     "correcta": 1,
-     "explicacion": "Wer es quién. Dónde es wo."
-    },
-    {
-     "t": "clave",
-     "titulo": "Preguntas de sí o no",
-     "texto": "Cuando la respuesta es sí o no, el verbo pasa a la primera posición. Kommst du aus Chile? Ja, ich komme aus Chile."
-    },
-    {
-     "t": "pares",
-     "titulo": "Une cada palabra interrogativa con su significado",
-     "pares": [
-      [
-       "Wer",
-       "Quién"
-      ],
-      [
-       "Wo",
-       "Dónde"
-      ],
-      [
-       "Woher",
-       "De dónde"
-      ],
-      [
-       "Wie",
-       "Cómo"
-      ]
-     ]
-    },
-    {
-     "t": "pregunta",
-     "texto": "¿Cómo se pregunta de dónde eres, en trato informal?",
-     "opciones": [
-      "Wo kommst du?",
-      "Woher du kommst?",
-      "Woher kommst du?",
-      "Wer kommst du?"
-     ],
-     "correcta": 2,
-     "explicacion": "Woher, de dónde, va primero y el verbo segundo: Woher kommst du?"
+     "texto": "ie suena «i» larga: Bier, vier, wie",
+     "arte": "lupa"
     },
     {
      "t": "habla",
      "quien": "birrete",
-     "texto": "Cada vez que empieces una oración con tiempo o lugar, piensa: primero el verbo y después el sujeto.",
-     "arte": "estrella"
+     "texto": "eu / äu suenan «oi»: neun, Deutsch, Häuser",
+     "arte": "lupa"
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "au suena «au»: Haus, auch",
+     "arte": "lupa"
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "Contraste: Wein (vino) — Wien (Viena)",
+     "arte": "lupa"
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "Contraste: mein — Miene; drei — die",
+     "arte": "lupa"
     }
    ]
   },
   {
-   "id": "u1l8",
-   "titulo": "Presentarse",
-   "sub": "Unidad 1 · Nombre, origen, estudios e idiomas",
+   "id": "au1_4",
+   "titulo": "Audio 1,4 · Consonantes",
+   "sub": "Escucha y repite cada palabra",
+   "icono": "lupa",
+   "pasos": [
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "ach-Laut (jota española), tras a, o, u, au: acht, Buch, noch, auch",
+     "arte": "lupa"
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "ich-Laut (jota chilena de «gente»): ich, nicht, Milch, München",
+     "arte": "lupa"
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "Contraste ach / ich: Buch — Bücher, Nacht — nicht",
+     "arte": "lupa"
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "chs = ks: sechs. Final -ig = ich-Laut: zwanzig, König",
+     "arte": "lupa"
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "r uvular, al inicio de sílaba: rot, Recht, hören",
+     "arte": "lupa"
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "r vocalizada, «a» breve: der, vier, Vater, Lehrer, aber",
+     "arte": "lupa"
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "s sonora antes de vocal: sie, Sonne, lesen",
+     "arte": "lupa"
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "s sorda al final, ss y ß: Haus, das, Wasser, heißen, Straße",
+     "arte": "lupa"
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "sch = «sh»: schön, Schule, Tisch",
+     "arte": "lupa"
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "sp / st al inicio = «shp / sht»: Sport, Student, Stadt, verstehen",
+     "arte": "lupa"
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "st dentro de raíz, normal: Fenster, ist",
+     "arte": "lupa"
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "z = «ts»: zehn, Zahl, jetzt",
+     "arte": "lupa"
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "w = v real: wie, wo, Wasser",
+     "arte": "lupa"
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "v = f: Vater, vier, viel. En préstamos, v: Universität, Video",
+     "arte": "lupa"
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "j = «i»: ja, jung, Jura",
+     "arte": "lupa"
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "h aspirada al inicio: Haus, hallo, heißen. Muda tras vocal: gehen, sehr",
+     "arte": "lupa"
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "b, d, g finales suenan p, t, k: Tag, und, halb, Kind. Vuelven a sonar en: Tage, Kinder",
+     "arte": "lupa"
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "pf, qu = «kv», y la e átona: Apfel, Quelle, Name, bitte, kommen",
+     "arte": "lupa"
+    }
+   ]
+  },
+  {
+   "id": "au1_5",
+   "titulo": "Audio 1,5 · Saludos y despedidas",
+   "sub": "Escucha y repite cada expresión",
    "icono": "personas",
    "pasos": [
     {
      "t": "habla",
      "quien": "birrete",
-     "texto": "Juntemos todo en una presentación. Escucha a Tomás y Lena en la cafetería de la facultad.",
+     "texto": "Guten Morgen! — ¡Buenos días! (hasta media mañana)",
      "arte": "personas"
     },
     {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "Guten Tag! — ¡Buenos días / buenas tardes! (neutro, formal)",
+     "arte": "personas"
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "Guten Abend! — ¡Buenas tardes-noches! (al llegar)",
+     "arte": "personas"
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "Gute Nacht! — ¡Buenas noches! (solo al ir a dormir)",
+     "arte": "personas"
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "Hallo! — ¡Hola!",
+     "arte": "personas"
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "Grüß Gott! / Servus! — saludos del sur y de Austria",
+     "arte": "personas"
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "Moin! — saludo del norte",
+     "arte": "personas"
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "Auf Wiedersehen! — ¡Adiós! (formal)",
+     "arte": "personas"
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "Tschüss! — ¡Chao!",
+     "arte": "personas"
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "Bis morgen! Bis später! Bis bald! — ¡Hasta mañana / luego / pronto!",
+     "arte": "personas"
+    }
+   ]
+  },
+  {
+   "id": "au1_6",
+   "titulo": "Audio 1,6 · ¿Cómo estás?",
+   "sub": "Escucha los diálogos y repite las respuestas",
+   "icono": "personas",
+   "pasos": [
+    {
      "t": "dialogo",
      "lineas": [
       [
        "defensa",
-       "Hallo! Ich bin Lena. Wer bist du?"
+       "Hallo, Tomás! Wie geht's? — ¡Hola, Tomás! ¿Cómo estás?"
       ],
       [
        "fiscal",
-       "Hallo, ich heiße Tomás. Ich komme aus Chile."
+       "Gut, danke! Und dir? — ¡Bien, gracias! ¿Y tú?"
       ],
       [
        "defensa",
-       "Ich komme aus Hamburg, aber jetzt wohne ich hier."
+       "Es geht. — Más o menos."
       ]
      ]
-    },
-    {
-     "t": "pregunta",
-     "texto": "¿De dónde es Lena?",
-     "opciones": [
-      "De Chile",
-      "De Heidelberg",
-      "De Hamburgo",
-      "De Viena"
-     ],
-     "correcta": 2,
-     "explicacion": "Lena dice Ich komme aus Hamburg."
-    },
-    {
-     "t": "clave",
-     "titulo": "Aus o in",
-     "texto": "Aus indica de dónde vienes: Ich komme aus Chile. In indica dónde vives: Ich wohne in Santiago."
     },
     {
      "t": "dialogo",
      "lineas": [
       [
-       "defensa",
-       "Was studierst du?"
+       "fiscal",
+       "Guten Tag, Herr Weber! Wie geht es Ihnen? — ¡Buenos días, señor Weber! ¿Cómo está usted?"
+      ],
+      [
+       "juez",
+       "Sehr gut, danke! Und Ihnen? — ¡Muy bien, gracias! ¿Y usted?"
       ],
       [
        "fiscal",
-       "Ich studiere Jura. Und du?"
-      ],
-      [
-       "defensa",
-       "Ich studiere auch Jura!"
-      ]
-     ]
-    },
-    {
-     "t": "vf",
-     "texto": "Lena y Tomás estudian la misma carrera.",
-     "v": true,
-     "explicacion": "Tomás estudia Jura, Derecho, y Lena dice Ich studiere auch Jura: también estudia Derecho."
-    },
-    {
-     "t": "clave",
-     "titulo": "Las preguntas de presentación",
-     "texto": "Wie heißt du? Woher kommst du? Wo wohnst du? Was studierst du? Welche Sprachen sprichst du? Wie alt bist du?"
-    },
-    {
-     "t": "clave",
-     "titulo": "Países e idiomas",
-     "texto": "Chile, Deutschland, Österreich y Spanien se usan sin artículo. Los idiomas van con mayúscula y sin artículo: Ich spreche Spanisch. Ich lerne Deutsch."
-    },
-    {
-     "t": "pregunta",
-     "texto": "¿Cómo se dice vivo en Santiago?",
-     "opciones": [
-      "Ich komme aus Santiago",
-      "Ich wohne in Santiago",
-      "Ich wohne aus Santiago",
-      "Ich bin aus Santiago wohnen"
-     ],
-     "correcta": 1,
-     "explicacion": "Para el lugar donde vives se usa wohnen con in."
-    },
-    {
-     "t": "clave",
-     "titulo": "Frases de supervivencia",
-     "texto": "Wie bitte? es cómo, para que repitan. Langsamer, bitte: más lento, por favor. Ich verstehe das nicht: no entiendo eso."
-    },
-    {
-     "t": "pares",
-     "titulo": "Une cada pregunta con su respuesta",
-     "pares": [
-      [
-       "Wie heißt du?",
-       "Ich heiße Tomás"
-      ],
-      [
-       "Woher kommst du?",
-       "Aus Chile"
-      ],
-      [
-       "Was studierst du?",
-       "Jura"
-      ],
-      [
-       "Wo wohnst du?",
-       "In Santiago"
+       "Auch gut, danke. — También bien, gracias."
       ]
      ]
     },
     {
      "t": "habla",
      "quien": "birrete",
-     "texto": "Ahora preséntate tú en voz alta: tu nombre, de dónde vienes, dónde vives, qué estudias y qué idiomas hablas.",
+     "texto": "Respuestas de mejor a peor: Sehr gut, danke! · Gut, danke. · Es geht. · Nicht so gut. · Schlecht.",
+     "arte": "personas"
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "Devolver la pregunta: Und dir? (informal) · Und Ihnen? (formal)",
+     "arte": "personas"
+    }
+   ]
+  },
+  {
+   "id": "au1_7",
+   "titulo": "Audio 1,7 · El presente de los verbos",
+   "sub": "Escucha y repite la conjugación",
+   "icono": "documento",
+   "pasos": [
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "wohnen: ich wohne, du wohnst, er wohnt, wir wohnen, ihr wohnt, sie wohnen",
+     "arte": "documento"
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "kommen: ich komme, du kommst, er kommt, wir kommen, ihr kommt, sie kommen",
+     "arte": "documento"
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "lernen: ich lerne, du lernst, er lernt, wir lernen, ihr lernt, sie lernen",
+     "arte": "documento"
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "arbeiten (raíz en -t): ich arbeite, du arbeitest, er arbeitet, wir arbeiten, ihr arbeitet, sie arbeiten",
+     "arte": "documento"
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "heißen (raíz en ß): ich heiße, du heißt, er heißt, wir heißen, ihr heißt, sie heißen",
+     "arte": "documento"
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "studieren: ich studiere, du studierst, er studiert",
+     "arte": "documento"
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "sprechen (cambio vocálico): ich spreche, du sprichst, er spricht, wir sprechen, ihr sprecht, sie sprechen",
+     "arte": "documento"
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "Ejemplos: Ich wohne in Santiago. Ich studiere Jura. Ich lerne Deutsch.",
+     "arte": "documento"
+    }
+   ]
+  },
+  {
+   "id": "au1_8",
+   "titulo": "Audio 1,8 · El verbo sein",
+   "sub": "Escucha y repite",
+   "icono": "estrella",
+   "pasos": [
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "sein: ich bin, du bist, er ist, wir sind, ihr seid, sie sind",
+     "arte": "estrella"
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "Ich bin Álvaro. Ich bin Student. — Soy Álvaro. Soy estudiante.",
+     "arte": "estrella"
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "Bist du müde? — ¿Estás cansado?",
+     "arte": "estrella"
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "Das ist Frau Weber. — Esta es la señora Weber.",
+     "arte": "estrella"
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "Wir sind in Berlin. — Estamos en Berlín.",
+     "arte": "estrella"
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "Seid ihr Studenten? — ¿Son ustedes estudiantes?",
+     "arte": "estrella"
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "Sind Sie Herr Rojas? — ¿Es usted el señor Rojas?",
+     "arte": "estrella"
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "Ich bin zwanzig Jahre alt. — Tengo veinte años.",
      "arte": "estrella"
     }
    ]
   },
   {
-   "id": "u1l9",
-   "titulo": "Números del 0 al 20",
-   "sub": "Unidad 1 · Contar y dictar números",
+   "id": "au1_9",
+   "titulo": "Audio 1,9 · Preguntas",
+   "sub": "Escucha y repite cada pregunta",
+   "icono": "flecha",
+   "pasos": [
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "Wie heißt du? / Wie heißen Sie? — ¿Cómo te llamas? / ¿Cómo se llama?",
+     "arte": "flecha"
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "Wer ist das? — ¿Quién es?",
+     "arte": "flecha"
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "Was studierst du? Was machen Sie? — ¿Qué estudias? ¿Qué hace usted?",
+     "arte": "flecha"
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "Wo wohnst du? — ¿Dónde vives?",
+     "arte": "flecha"
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "Woher kommen Sie? — ¿De dónde viene usted?",
+     "arte": "flecha"
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "Wohin gehst du? — ¿Adónde vas?",
+     "arte": "flecha"
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "Wie alt bist du? — ¿Cuántos años tienes?",
+     "arte": "flecha"
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "Kommst du aus Chile? — Ja, ich komme aus Chile. / Nein, ich komme aus Peru.",
+     "arte": "flecha"
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "Studierst du Jura? — Nein, ich studiere Medizin.",
+     "arte": "flecha"
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "Orden V2: Ich lerne heute Deutsch. → Heute lerne ich Deutsch.",
+     "arte": "flecha"
+    }
+   ]
+  },
+  {
+   "id": "au1_10",
+   "titulo": "Audio 1,10 · Diálogo 1 · Formal",
+   "sub": "En la oficina del profesor Weber, en Heidelberg",
+   "icono": "tribunal",
+   "pasos": [
+    {
+     "t": "dialogo",
+     "lineas": [
+      [
+       "juez",
+       "Guten Tag! Ich bin Professor Weber. Wie heißen Sie? — ¡Buenos días! Soy el profesor Weber. ¿Cómo se llama usted?"
+      ],
+      [
+       "fiscal",
+       "Guten Tag, Herr Weber. Mein Name ist Tomás Rojas. — Buenos días, señor Weber. Mi nombre es Tomás Rojas."
+      ],
+      [
+       "juez",
+       "Wie bitte? Buchstabieren Sie bitte! — ¿Cómo dice? ¡Deletree, por favor!"
+      ],
+      [
+       "fiscal",
+       "R – O – J – A – S. Rojas."
+      ]
+     ]
+    },
+    {
+     "t": "dialogo",
+     "lineas": [
+      [
+       "juez",
+       "Danke. Woher kommen Sie, Herr Rojas? — Gracias. ¿De dónde viene, señor Rojas?"
+      ],
+      [
+       "fiscal",
+       "Ich komme aus Chile, aus Santiago. — Vengo de Chile, de Santiago."
+      ],
+      [
+       "juez",
+       "Und was studieren Sie? — ¿Y qué estudia?"
+      ],
+      [
+       "fiscal",
+       "Ich studiere Jura. Ich mache hier einen LL.M. — Estudio Derecho. Hago aquí un LL.M."
+      ],
+      [
+       "juez",
+       "Sehr gut! Herzlich willkommen in Heidelberg! — ¡Muy bien! ¡Bienvenido a Heidelberg!"
+      ],
+      [
+       "fiscal",
+       "Vielen Dank! — ¡Muchas gracias!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "au1_11",
+   "titulo": "Audio 1,11 · Diálogo 2 · Informal",
+   "sub": "En la cafetería de la facultad",
+   "icono": "personas",
+   "pasos": [
+    {
+     "t": "dialogo",
+     "lineas": [
+      [
+       "defensa",
+       "Hallo! Ich bin Lena. Und wer bist du? — ¡Hola! Soy Lena. ¿Y tú quién eres?"
+      ],
+      [
+       "fiscal",
+       "Hi, ich heiße Tomás. — Hola, me llamo Tomás."
+      ],
+      [
+       "defensa",
+       "Woher kommst du, Tomás? — ¿De dónde eres, Tomás?"
+      ],
+      [
+       "fiscal",
+       "Aus Chile. Und du? Kommst du aus Heidelberg? — De Chile. ¿Y tú? ¿Eres de Heidelberg?"
+      ]
+     ]
+    },
+    {
+     "t": "dialogo",
+     "lineas": [
+      [
+       "defensa",
+       "Nein, ich komme aus Hamburg, aber jetzt wohne ich hier. Was studierst du? — No, soy de Hamburgo, pero ahora vivo aquí. ¿Qué estudias?"
+      ],
+      [
+       "fiscal",
+       "Jura. Und du? — Derecho. ¿Y tú?"
+      ],
+      [
+       "defensa",
+       "Ich studiere auch Jura! Du sprichst schon gut Deutsch. — ¡Yo también estudio Derecho! Ya hablas bien alemán."
+      ]
+     ]
+    },
+    {
+     "t": "dialogo",
+     "lineas": [
+      [
+       "fiscal",
+       "Danke, aber ich lerne noch. Sprichst du Spanisch? — Gracias, pero todavía estoy aprendiendo. ¿Hablas español?"
+      ],
+      [
+       "defensa",
+       "Ein bisschen. Oh, es ist schon zwei Uhr. Tschüss, bis morgen! — Un poco. Oh, ya son las dos. ¡Chao, hasta mañana!"
+      ],
+      [
+       "fiscal",
+       "Tschüss, Lena!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "au1_12",
+   "titulo": "Audio 1,12 · Números del 0 al 20",
+   "sub": "Escucha y repite",
    "icono": "reloj",
    "pasos": [
     {
      "t": "habla",
      "quien": "birrete",
-     "texto": "Vamos a contar. Del cero al diez: null, eins, zwei, drei, vier, fünf, sechs, sieben, acht, neun, zehn.",
+     "texto": "0 null · 1 eins · 2 zwei · 3 drei · 4 vier · 5 fünf · 6 sechs",
      "arte": "reloj"
-    },
-    {
-     "t": "clave",
-     "titulo": "Pronunciación de los números",
-     "texto": "Zwei suena tsvai. Drei suena drai. Vier suena fia. Neun suena noin. Sechs suena seks."
-    },
-    {
-     "t": "pregunta",
-     "texto": "¿Cómo suena el número neun, nueve?",
-     "opciones": [
-      "Neun, con e y u separadas",
-      "Noin",
-      "Nun",
-      "Nein"
-     ],
-     "correcta": 1,
-     "explicacion": "E u suena oi: neun se dice noin."
-    },
-    {
-     "t": "clave",
-     "titulo": "Once y doce",
-     "texto": "Once es elf y doce es zwölf. Son irregulares, igual que en español."
-    },
-    {
-     "t": "clave",
-     "titulo": "Del trece al diecinueve",
-     "texto": "Se dice la unidad y luego zehn, diez: dreizehn, vierzehn, fünfzehn, achtzehn, neunzehn. Veinte es zwanzig."
-    },
-    {
-     "t": "clave",
-     "titulo": "Dos excepciones",
-     "texto": "Sechzehn, dieciséis, pierde la ese de sechs. Siebzehn, diecisiete, pierde el e ene de sieben."
-    },
-    {
-     "t": "pregunta",
-     "texto": "¿Cómo se escribe diecisiete?",
-     "opciones": [
-      "siebenzehn",
-      "siebzehn",
-      "sibzehn",
-      "siebzehen"
-     ],
-     "correcta": 1,
-     "explicacion": "Siebzehn pierde el e ene de sieben."
-    },
-    {
-     "t": "vf",
-     "texto": "Dieciséis se escribe sechszehn.",
-     "v": false,
-     "explicacion": "Se escribe sechzehn, sin la ese de sechs."
-    },
-    {
-     "t": "clave",
-     "titulo": "Zwo por teléfono",
-     "texto": "Al dictar números de teléfono se dice a menudo zwo en vez de zwei, para no confundirlo con drei."
-    },
-    {
-     "t": "pares",
-     "titulo": "Une cada número con su nombre",
-     "pares": [
-      [
-       "12",
-       "zwölf"
-      ],
-      [
-       "16",
-       "sechzehn"
-      ],
-      [
-       "17",
-       "siebzehn"
-      ],
-      [
-       "20",
-       "zwanzig"
-      ]
-     ]
-    },
-    {
-     "t": "pregunta",
-     "texto": "¿Qué número es vierzehn?",
-     "opciones": [
-      "Cuatro",
-      "Cuarenta",
-      "Catorce",
-      "Diecinueve"
-     ],
-     "correcta": 2,
-     "explicacion": "Vier, cuatro, más zehn, diez: catorce."
     },
     {
      "t": "habla",
      "quien": "birrete",
-     "texto": "Cuenta del cero al veinte en voz alta, ida y vuelta, hasta que salga sin detenerte.",
-     "arte": "estrella"
+     "texto": "7 sieben · 8 acht · 9 neun · 10 zehn",
+     "arte": "reloj"
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "11 elf · 12 zwölf · 13 dreizehn",
+     "arte": "reloj"
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "14 vierzehn · 15 fünfzehn · 16 sechzehn · 17 siebzehn",
+     "arte": "reloj"
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "18 achtzehn · 19 neunzehn · 20 zwanzig",
+     "arte": "reloj"
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "Por teléfono: zwei → zwo. 0 30 – 2 4 7 → null drei null – zwo vier sieben",
+     "arte": "reloj"
+    },
+    {
+     "t": "habla",
+     "quien": "birrete",
+     "texto": "Wie ist deine Telefonnummer? — ¿Cuál es tu número de teléfono?",
+     "arte": "reloj"
     }
    ]
   },
   {
-   "id": "u1l10",
-   "titulo": "Sustantivos y género",
-   "sub": "Unidad 1 · Mayúsculas, der, die, das y plural",
-   "icono": "balanza",
+   "id": "au1_13",
+   "titulo": "Audio 1,13 · Lectura: Neu in Heidelberg",
+   "sub": "Escucha el texto completo mientras lo lees",
+   "icono": "libro",
    "pasos": [
     {
-     "t": "habla",
-     "quien": "birrete",
-     "texto": "En alemán, todos los sustantivos se escriben con mayúscula, no solo los nombres propios. Así los reconoces de inmediato en un texto.",
-     "arte": "documento"
-    },
-    {
-     "t": "clave",
-     "titulo": "Aprende el artículo con la palabra",
-     "texto": "Nunca anotes Tisch igual a mesa. Anota der Tisch, la mesa. El artículo es parte de la palabra."
-    },
-    {
-     "t": "clave",
-     "titulo": "Personas",
-     "texto": "El masculino lleva der y el femenino se forma con i ene y lleva die. Der Student y die Studentin. Der Lehrer y die Lehrerin."
-    },
-    {
-     "t": "pregunta",
-     "texto": "¿Cuál es el femenino de der Professor?",
-     "opciones": [
-      "das Professor",
-      "die Professorin",
-      "der Professorin",
-      "die Professora"
-     ],
-     "correcta": 1,
-     "explicacion": "El femenino se forma con i ene y lleva die: die Professorin."
-    },
-    {
-     "t": "clave",
-     "titulo": "Terminaciones femeninas",
-     "texto": "Las palabras que terminan en ung, heit, keit, ion o tät son femeninas. Die Wohnung, die Freiheit, die Nation, die Universität."
-    },
-    {
-     "t": "clave",
-     "titulo": "Terminaciones neutras",
-     "texto": "Los diminutivos en chen son neutros. Das Mädchen, la niña. Das Brötchen, el pancito."
-    },
-    {
-     "t": "pregunta",
-     "texto": "¿Qué artículo lleva Universität?",
-     "opciones": [
-      "der",
-      "die",
-      "das",
-      "No lleva artículo"
-     ],
-     "correcta": 1,
-     "explicacion": "Las palabras en tät son femeninas: die Universität."
-    },
-    {
-     "t": "vf",
-     "texto": "Das Mädchen, la niña, es neutro porque termina en chen.",
-     "v": true,
-     "explicacion": "Los diminutivos en chen son siempre neutros."
-    },
-    {
-     "t": "clave",
-     "titulo": "El plural",
-     "texto": "En plural, el artículo es die para los tres géneros. La forma del sustantivo varía: das Buch, die Bücher. Los plurales se estudian en la unidad tres."
-    },
-    {
-     "t": "pares",
-     "titulo": "Une cada palabra con su artículo",
-     "pares": [
+     "t": "dialogo",
+     "lineas": [
       [
-       "Wohnung",
-       "die"
-      ],
-      [
-       "Mädchen",
-       "das"
-      ],
-      [
-       "Student",
-       "der"
-      ],
-      [
-       "Freiheit",
-       "die"
+       "victima",
+       "Hallo! Ich heiße Sofía Morales. Ich bin vierundzwanzig — nein, das ist falsch: Ich bin zweiundzwanzig. Zahlen auf Deutsch sind schwer!"
       ]
      ]
     },
     {
-     "t": "clave",
-     "titulo": "Las compuestas",
-     "texto": "En una palabra compuesta, el género lo fija la última palabra. Das Recht, el derecho, da das Strafrecht. Die Ordnung da die Strafprozessordnung."
+     "t": "dialogo",
+     "lineas": [
+      [
+       "victima",
+       "Ich komme aus Chile, aus Valparaíso. Jetzt wohne ich in Heidelberg. Heidelberg ist eine Stadt in Deutschland. Sie ist klein, aber sehr schön."
+      ]
+     ]
     },
     {
-     "t": "pregunta",
-     "texto": "¿Qué artículo lleva Strafrecht, derecho penal?",
-     "opciones": [
-      "der, porque Straf es masculino",
-      "die, porque es una disciplina",
-      "das, porque manda das Recht",
-      "die, porque termina en t"
-     ],
-     "correcta": 2,
-     "explicacion": "En las compuestas manda la última palabra: das Recht, das Strafrecht."
+     "t": "dialogo",
+     "lineas": [
+      [
+       "victima",
+       "Ich studiere Jura an der Universität Heidelberg. Mein Professor heißt Herr Becker. Er ist sehr nett, aber er spricht schnell. Oft sage ich: „Wie bitte? Langsamer, bitte!“"
+      ]
+     ]
     },
     {
-     "t": "habla",
-     "quien": "birrete",
-     "texto": "Terminaste la unidad uno. Repasa con las evaluaciones y las tarjetas, y vuelve a cualquier lección cuando dudes.",
-     "arte": "estrella"
+     "t": "dialogo",
+     "lineas": [
+      [
+       "victima",
+       "Ich spreche Spanisch, Englisch und ein bisschen Deutsch. Ich lerne jeden Tag. Meine Freundin heißt Anna. Sie kommt aus Österreich, aus Wien."
+      ]
+     ]
+    },
+    {
+     "t": "dialogo",
+     "lineas": [
+      [
+       "victima",
+       "Anna studiert auch Jura. Sie spricht kein Spanisch, aber sie lernt jetzt Spanisch. Heute lernen wir zusammen: Ich lerne Deutsch und sie lernt Spanisch. Das ist perfekt!"
+      ]
+     ]
     }
    ]
   }
@@ -2436,5 +2111,129 @@
     ]
    ]
   }
- ]
+ ],
+ "audio": {
+  "base": "audio/aleman/",
+  "keys": [
+   "105g2cp",
+   "10myllh",
+   "10q7jq1",
+   "110aukm",
+   "112ydhw",
+   "114ysq2",
+   "11ebbl8",
+   "122t5uh",
+   "12k1aql",
+   "12wni9o",
+   "1305nh9",
+   "13hey05",
+   "13ng6hr",
+   "13twoem",
+   "13ugpn8",
+   "13uhkub",
+   "14gx8it",
+   "14ibll",
+   "15drq1j",
+   "15h06f6",
+   "164vbsp",
+   "16er8o4",
+   "1774w7b",
+   "17bp278",
+   "17imegh",
+   "18beat8",
+   "1aa0nvz",
+   "1alau1s",
+   "1ayc5eg",
+   "1ckkgxt",
+   "1cwq0bq",
+   "1d506dd",
+   "1e1ux7i",
+   "1ebd3al",
+   "1efatuz",
+   "1f5d2k",
+   "1f6h80w",
+   "1fcuv9c",
+   "1g8qttx",
+   "1iepvcu",
+   "1imq2l4",
+   "1io9tmb",
+   "1jrcnjl",
+   "1kcx02v",
+   "1ke48mk",
+   "1laibpg",
+   "1libyib",
+   "1lj8am7",
+   "1mcploa",
+   "1mpv8r7",
+   "1obji56",
+   "1ogxw62",
+   "1q0sk0f",
+   "1qdoa3m",
+   "1qr3wue",
+   "1qzrrci",
+   "1rlux9i",
+   "1sbocao",
+   "1sz0yr2",
+   "1t6cff1",
+   "1uv8yb6",
+   "1v4rkvl",
+   "1wuni9a",
+   "1wwrtxp",
+   "1y3ky0k",
+   "1yo3nih",
+   "2675td",
+   "28h9p5",
+   "2egv9b",
+   "30lubk",
+   "34evfs",
+   "38948b",
+   "3bhtiv",
+   "484g0o",
+   "5pbb1g",
+   "5uif1p",
+   "64twh2",
+   "6wt6gf",
+   "7ghh6c",
+   "8fmr90",
+   "95eujr",
+   "9klgs5",
+   "a1w9al",
+   "c7xcdd",
+   "cf7ej",
+   "cihbae",
+   "clh58b",
+   "clup4r",
+   "dp6c6x",
+   "dyzirg",
+   "e8nkmt",
+   "ennj3r",
+   "fh10l1",
+   "ia8fcc",
+   "k30ex4",
+   "kfdpk5",
+   "kz8ex9",
+   "la0lzq",
+   "lh32en",
+   "lhscb6",
+   "m63j0p",
+   "mjzb9k",
+   "mkhabu",
+   "nmv49a",
+   "oa1shp",
+   "p1alj4",
+   "pnfrbm",
+   "rp4vwl",
+   "s0dtp7",
+   "swpiw9",
+   "t7p4bd",
+   "vqtn2a",
+   "vyqcal",
+   "x0d1br",
+   "xzdvlb",
+   "ycm8ff",
+   "ywm1od",
+   "zdwe47",
+   "zuv81n"
+  ]
+ }
 }
