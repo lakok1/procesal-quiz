@@ -2,8 +2,8 @@
  "formato": 1,
  "id": "aleman",
  "nombre": "Alemán · A1",
- "version": 2,
- "actualizado": "2026-12-20",
+ "version": 3,
+ "actualizado": "2026-12-26",
  "color": "#1b1b1b",
  "acento": "#ffce00",
  "icono": "estrella",
@@ -2113,7 +2113,7 @@
   }
  ],
  "audio": {
-  "base": "audio/aleman/",
+  "base": "audio/aleman_v3/",
   "keys": [
    "105g2cp",
    "10myllh",
